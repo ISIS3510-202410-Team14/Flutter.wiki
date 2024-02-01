@@ -6,5 +6,5 @@ Subgrupo Flutter:
 * Juan Camilo Pacheco Carvajal - jc.pacheco@uniandes.edu.co
 
 1. Sprint 1
-   * [MS1]
-   * [MS2]
+   * [MS1](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS1)
+   * [MS2](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS2)
