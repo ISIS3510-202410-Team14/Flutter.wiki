@@ -34,6 +34,7 @@ This is the team distribution for each problem.
 **Questions**
 
 1. What do you think about the idea of improving the campus experience with a project to assist with orientation and navigation?
+
 Purpose: This seeks to probe the interviewee's familiarity with the campus, which can shed light on the first hypothesis related to the use of resources by new students.
 
 2. How has your relationship with the campus and your experience here been?
