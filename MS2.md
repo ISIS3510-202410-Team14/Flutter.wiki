@@ -72,9 +72,12 @@ This is the team distribution for each problem.
 
 * University Marketplace/bartering app
 
-* Exchange app<br />
-Santiago Rodriguez interview structure:<br />
-Juan Camilo Pacheco interview structure:<br />
+* Exchange app
+
+Santiago Rodriguez interview structure:
+
+Juan Camilo Pacheco interview structure:
+
 **1. How would you describe your experience during the process of searching for exchange opportunities?**<br />
 **Purpose:** Open the interview in a way that allows the interviewee to share their experiences, emotions, and general perceptions about the process.
 
