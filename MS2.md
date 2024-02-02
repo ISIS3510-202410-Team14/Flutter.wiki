@@ -14,9 +14,8 @@ This is the team distribution for each problem.
 
 # Interviews Structure
 * Campus Interactive Map Application
-* Luis Angel Angarita Coba:
 
-*/Hypotheses*/
+**Hypotheses**
 
 1. Newcomers to the campus may not be utilizing existing orientation resources because they are not intuitive or accessible to individuals without prior knowledge of the campus.
 
@@ -31,6 +30,35 @@ This is the team distribution for each problem.
 6. Users might avoid exploring new areas of the campus due to uncertainty about the location and lack of information about what they can expect to find in those areas.
 
 7. Including social interaction functionalities in the application, such as the ability to see where friends are or to share locations, could increase the adoption and continued use of the application.
+
+**Questions**
+
+1. What do you think about the idea of improving the campus experience with a project to assist with orientation and navigation?
+Purpose: This seeks to probe the interviewee's familiarity with the campus, which can shed light on the first hypothesis related to the use of resources by new students.
+
+2. How has your relationship with the campus and your experience here been?
+Purpose: This helps to understand if the existing resources are intuitive or accessible, relating to the first and fourth hypotheses.
+
+3. What comes to mind when you hear "interactive campus map," and have you used similar tools?
+Purpose: To uncover the interviewee's familiarity with digital navigation tools and their expectations for a similar implementation on campus, relating to hypotheses 3 and 4.
+
+4. Tell me about your first experience in finding your way around the campus.
+Purpose: To identify the specific challenges faced initially and the effectiveness of the available orientation resources, supporting the evaluation of hypotheses 1 and 4.
+
+5. How has been your overall perception of the campus, and how do orientation difficulties influence it?
+Purpose: To determine how navigation and orientation difficulties might have influenced the interviewee's overall perception of the campus, connecting with hypothesis 2.
+
+6. What process do you follow to find places to eat or study, and how could an app improve your experience?
+Purpose: To explore current methods of locating essential services and assess how an app could enhance this search, linking to hypothesis 5.
+
+7. Would you be interested in a feature in the app to connect with friends or know the location of others on campus?
+Purpose: To inquire about interest in social interaction features and their potential effect on the use of the app, which is related to hypothesis 7.
+
+8. Do you feel reluctant to explore new areas of the campus that you are not familiar with? What kind of additional information would encourage you to do so?
+Purpose: This question seeks to understand if there is a reluctance to explore unknown areas of the campus and, if so, what kind of information would facilitate and motivate students to venture into these new spaces. It is directly related to hypothesis 6.
+
+9. Is there anything else you would like to add or share about your experience on campus?
+Purpose: To provide an opportunity to uncover aspects not previously addressed in the interview, which could reveal information related to any of the hypotheses.
 
 * University Marketplace/bartering app
 * Juan Pablo Lora
