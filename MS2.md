@@ -6,9 +6,9 @@
 
 This is the team distribution for each problem.
 
-* Exchange : Santiago Rodriguez & Juan Camilo Pacheco
-* Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
+* Marketplace: Juan Pablo Lora
+* Exchange : Santiago Rodriguez & Juan Camilo Pacheco
 * Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
 > Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal problems
 
@@ -80,56 +80,55 @@ This is the team distribution for each problem.
 4. The interviewee faces challenges in searching for suitable places to eat or study, indicating an opportunity to provide updated and accessible information about these spaces on campus.
 
 * University Marketplace/bartering app
-* Juan Pablo Lora
 
 * Exchange app
-* Santiago Rodriguez & Juan Camilo Pacheco
+Santiago Rodriguez interview structure:
+Juan Camilo Pacheco interview structure:
 
 * Meetings uniandes app
-* Juan Camilo Gonzales & Santiago Vela
 
 # Interviews Summary
 
 # Situations For each interview
+Luis Ángel Angarita
+| Situation | What | How | why | who | insight |
+| --------- | --------- | --------- | --------- | --------- | --------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+Juan Pablo Lora 
+| Situation | What | How | why | who | insight |
+| --------- | --------- | --------- | --------- | --------- | --------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 Santiago Rodriguez
-| Situation | What | How | why | who |
-| --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Situation | What | How | why | who | insight |
+| --------- | --------- | --------- | --------- | --------- | --------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Juan Camilo Pacheco
-| Situation | What | How | why | who|
-| --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-
-Juan Pablo Lora
-| Situation | What | How | why | who|
-| --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-
-Luis Ángel Angarita
-| Situation | What | How | why | who|
-| --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Situation | What | How | why | who | insight |
+| --------- | --------- | --------- | --------- | --------- | --------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Santiago Vela
-| Situation | What | How | why | who|
-| --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Situation | What | How | why | who | insight |
+| --------- | --------- | --------- | --------- | --------- | --------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 # Journey Maps
 
