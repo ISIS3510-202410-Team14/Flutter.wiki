@@ -55,7 +55,7 @@ This is the team distribution for each problem.
   **Purpose:** To explore current methods of locating essential services and assess how an app could enhance this search, linking to hypothesis 5.
 
 **7. Would you be interested in a feature in the app to connect with friends or know the location of others on campus?**<br />
-  **Purpose:** To inquire about interest in social interaction features and their potential effect on the use of the app, which is related to hypothesis 
+  **Purpose:** To inquire about interest in social interaction features and their potential effect on the use of the app, which is related to hypothesis 7.
 
 **8. Do you feel reluctant to explore new areas of the campus that you are not familiar with? What kind of additional information would encourage you to do so?**<br />
   **Purpose:** This question seeks to understand if there is a reluctance to explore unknown areas of the campus and, if so, what kind of information would facilitate and motivate students to venture into these new spaces. It is directly related to hypothesis 6.
