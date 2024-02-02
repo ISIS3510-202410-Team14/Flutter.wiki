@@ -109,42 +109,42 @@ Juan Camilo Pacheco interview structure:
 Campus Map: Luis Ángel Angarita
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Marketplace: Juan Pablo Lora
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Exchange : Santiago Rodriguez
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Exchange : Juan Camilo Pacheco
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Meetings uniandes: Santiago Vela
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 # Journey Maps
 
