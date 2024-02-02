@@ -72,7 +72,11 @@ This is the team distribution for each problem.
 
 * University Marketplace/bartering app
 
+**Hypotheses**
+
 * Exchange app
+
+**Hypotheses**
 
 Santiago Rodriguez interview structure:
 
@@ -95,6 +99,8 @@ Juan Camilo Pacheco interview structure:
 
 
 * Meetings uniandes app
+
+**Hypotheses**
 
 # Interviews Summary
 
