@@ -55,7 +55,7 @@ This is the team distribution for each problem.
   **Purpose:** To explore current methods of locating essential services and assess how an app could enhance this search, linking to hypothesis 5.
 
 **7. Would you be interested in a feature in the app to connect with friends or know the location of others on campus?**<br />
-  **Purpose:** To inquire about interest in social interaction features and their potential effect on the use of the app, which is related to hypothesis 7.
+  **Purpose:** To inquire about interest in social interaction features and their potential effect on the use of the app, which is related to hypothesis 
 
 **8. Do you feel reluctant to explore new areas of the campus that you are not familiar with? What kind of additional information would encourage you to do so?**<br />
   **Purpose:** This question seeks to understand if there is a reluctance to explore unknown areas of the campus and, if so, what kind of information would facilitate and motivate students to venture into these new spaces. It is directly related to hypothesis 6.
@@ -94,6 +94,41 @@ This is the team distribution for each problem.
 
 **2. Would you be willing to share your used academic materials with other students if you could do so easily through an app?** <br />
 **Purpose:** To assess the interviewee's willingness to participate in the exchange of materials, indicating the adoption potential of the application.
+
+**3. Have you ever used social media groups to try to get or sell academic materials?** <br />
+**Purpose:** To know the interviewee's experience with current alternatives, which highlights the limitations of existing methods.
+
+**4. What difficulties have you experienced when trying to use social media groups for this purpose?** <br />
+**Purpose:** Identify specific limitations and challenges associated with current alternatives, validating the need for a more reliable solution.
+
+**5. Are you concerned about the sustainability and environmental impact of academic materials waste?** <br />
+**Purpose:** Understand the sensitivity of the interviewee towards environmental issues, which is essential to validate the sustainable aspect of the proposal.
+
+**6. Would you be more inclined to use used academic materials if it would help reduce your environmental footprint?** <br />
+**Purpose:** To assess the interviewee's willingness to adopt sustainable practices, indicating the potential attractiveness of the application.
+
+**7. Do you think that a platform that facilitates the exchange of academic materials could strengthen the sense of community among students at your university?** <br />
+**Purpose:** To evaluate the interviewee's perception of the impact of the application on community cohesion, validating the social aspect of the proposal.
+
+**8. Would you like to participate in events or activities related to the university community through this application?** <br />
+**Purpose:** Explore the interviewee's interest in participating in community activities, suggesting the app's potential to strengthen connection between students.
+
+**9. Do you feel there is enough interaction between students from different courses at your university?** <br />
+**Purpose:** Obtain information about the current dynamics of interaction between students from different courses, identifying possible areas of improvement.
+
+**10. Would you like to have more opportunities to collaborate or interact with students from other disciplines through a platform like this?** <br />
+**Purpose:** To evaluate the interviewee's interest in the diversity of interactions, validating the potential of the application to promote interdisciplinary collaboration.
+
+**Insights**
+
+1. Alternatives such as social networks or groups in these are not as well known and therefore it is difficult to measure their capacity.
+
+2. The interaction between students from different courses can become very minimal and complicated as one progresses in the degree.
+
+3. The environmental footprint of academic materials that are not reused is not taken into account and is an important point to motivate these actions.
+
+4. Students would like to have a deeper sense of the university community by improving forms of interaction and fellowship.
+
 * Exchange app
 
 **Hypotheses**
@@ -123,6 +158,14 @@ This is the team distribution for each problem.
 **Hypotheses**
 
 # Interviews Summary
+
+**1. Interview by Luis Angel Angarita:** 
+
+**2. Interview by Juan Pablo Lora:** https://uniandes-my.sharepoint.com/:f:/g/personal/j_lora_uniandes_edu_co/EsXdR00mo5RJkKgtqD6WZ68B05Y67jRyJSTzTU-deqdsLg?e=B2DIhH 
+
+In the link are two files one named "Marketplace Interview Summary" that is the summary and another one called "Marketplace Full Interview" that is the complete interview
+
+**3. Interview by :**
 
 # Situations For each interview
 
