@@ -11,7 +11,7 @@ This is the team distribution for each problem.
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
 
-Hipótesis
+*Hipótesis
 
 1.⁠ ⁠Los recién llegados al campus pueden no estar utilizando los recursos de orientación existentes porque estos no son intuitivos o accesibles para personas sin conocimiento previo del campus.
 
