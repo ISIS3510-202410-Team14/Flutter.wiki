@@ -33,41 +33,41 @@ This is the team distribution for each problem.
 
 **Questions**
 
-_**1. What do you think about the idea of improving the campus experience with a project to assist with orientation and navigation?**
+1.** What do you think about the idea of improving the campus experience with a project to assist with orientation and navigation?**
 
- _**Purpose:** This seeks to probe the interviewee's familiarity with the campus, which can shed light on the first hypothesis related to the use of resources by new students.
+  **Purpose:** This seeks to probe the interviewee's familiarity with the campus, which can shed light on the first hypothesis related to the use of resources by new students.
 
-_**2. How has your relationship with the campus and your experience here been?**
+2.** How has your relationship with the campus and your experience here been?**
 
- _**Purpose:** This helps to understand if the existing resources are intuitive or accessible, relating to the first and fourth hypotheses.
+  **Purpose:** This helps to understand if the existing resources are intuitive or accessible, relating to the first and fourth hypotheses.
 
-_**3. What comes to mind when you hear "interactive campus map," and have you used similar tools?**
+3.** What comes to mind when you hear "interactive campus map," and have you used similar tools?**
 
- _**Purpose:** To uncover the interviewee's familiarity with digital navigation tools and their expectations for a similar implementation on campus, relating to hypotheses 3 and 4.
+  **Purpose:** To uncover the interviewee's familiarity with digital navigation tools and their expectations for a similar implementation on campus, relating to hypotheses 3 and 4.
 
-_**4. Tell me about your first experience in finding your way around the campus.**
+4.**Tell me about your first experience in finding your way around the campus.**
 
- _**Purpose:** To identify the specific challenges faced initially and the effectiveness of the available orientation resources, supporting the evaluation of hypotheses 1 and 4.
+  **Purpose:** To identify the specific challenges faced initially and the effectiveness of the available orientation resources, supporting the evaluation of hypotheses 1 and 4.
 
-_**5. How has been your overall perception of the campus, and how do orientation difficulties influence it?**
+5.**How has been your overall perception of the campus, and how do orientation difficulties influence it?**
 
- _**Purpose:** To determine how navigation and orientation difficulties might have influenced the interviewee's overall perception of the campus, connecting with hypothesis 2.
+  **Purpose:** To determine how navigation and orientation difficulties might have influenced the interviewee's overall perception of the campus, connecting with hypothesis 2.
 
-_**6. What process do you follow to find places to eat or study, and how could an app improve your experience?**
+6.**What process do you follow to find places to eat or study, and how could an app improve your experience?**
 
- _**Purpose:** To explore current methods of locating essential services and assess how an app could enhance this search, linking to hypothesis 5.
+  **Purpose:** To explore current methods of locating essential services and assess how an app could enhance this search, linking to hypothesis 5.
 
-_**7. Would you be interested in a feature in the app to connect with friends or know the location of others on campus?**
+7.** Would you be interested in a feature in the app to connect with friends or know the location of others on campus?**
 
- _**Purpose:** To inquire about interest in social interaction features and their potential effect on the use of the app, which is related to hypothesis 
+  **Purpose:** To inquire about interest in social interaction features and their potential effect on the use of the app, which is related to hypothesis 
 
-_**8. Do you feel reluctant to explore new areas of the campus that you are not familiar with? What kind of additional information would encourage you to do so?**
+8.** Do you feel reluctant to explore new areas of the campus that you are not familiar with? What kind of additional information would encourage you to do so?**
 
- _**Purpose:** This question seeks to understand if there is a reluctance to explore unknown areas of the campus and, if so, what kind of information would facilitate and motivate students to venture into these new spaces. It is directly related to hypothesis 6.
+  **Purpose:** This question seeks to understand if there is a reluctance to explore unknown areas of the campus and, if so, what kind of information would facilitate and motivate students to venture into these new spaces. It is directly related to hypothesis 6.
 
-_**9. Is there anything else you would like to add or share about your experience on campus?**
+9.** Is there anything else you would like to add or share about your experience on campus?**
 
- _**Purpose:** To provide an opportunity to uncover aspects not previously addressed in the interview, which could reveal information related to any of the hypotheses.
+  **Purpose:** To provide an opportunity to uncover aspects not previously addressed in the interview, which could reveal information related to any of the hypotheses.
 
 **Insights**
 
