@@ -135,7 +135,7 @@ Exchange : Juan Camilo Pacheco
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | 1 | The student is navigating through the university's exchange opportunity website | He seems frustrated, clicking on multiple pages without finding relevant information  | The website layout is confusing, with unclear navigation paths | A 22-year-old student in his last semester using his personal computer  | Content Cell  |
 | 2 | The student is standing in the crowded internationalization office of the university. He seems overwhelmed and tired, trying to find someone to assist him. | The office is full of students seeking assistance, which is given in certain hours every day, leading to long wait times. | A diverse group of students from various backgrounds, some of them appear impatient  | Content Cell  |
-| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | The student is looking for testimonies from past exchange students.  | He is disappointed and unsure about taking the opportunity. | The university's website lacks a dedicated section for exchange student testimonials, leaving the student feeling frustrated and lost without insights and reassurance from the experiences of their peers. | A hopeful student, eager to learn from the experiences of others and make informed decisions. | Content Cell  |
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Meetings uniandes: Santiago Vela
