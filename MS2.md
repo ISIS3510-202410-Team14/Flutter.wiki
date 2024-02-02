@@ -34,10 +34,11 @@ This is the team distribution for each problem.
 **Questions**
 
 **1. What do you think about the idea of improving the campus experience with a project to assist with orientation and navigation?**
-Purpose: This seeks to probe the interviewee's familiarity with the campus, which can shed light on the first hypothesis related to the use of resources by new students.
 
-2. How has your relationship with the campus and your experience here been?
-Purpose: This helps to understand if the existing resources are intuitive or accessible, relating to the first and fourth hypotheses.
+**Purpose:** This seeks to probe the interviewee's familiarity with the campus, which can shed light on the first hypothesis related to the use of resources by new students.
+
+**2. How has your relationship with the campus and your experience here been?**
+**Purpose:** This helps to understand if the existing resources are intuitive or accessible, relating to the first and fourth hypotheses.
 
 3. What comes to mind when you hear "interactive campus map," and have you used similar tools?
 Purpose: To uncover the interviewee's familiarity with digital navigation tools and their expectations for a similar implementation on campus, relating to hypotheses 3 and 4.
