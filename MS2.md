@@ -10,6 +10,8 @@ This is the team distribution for each problem.
 * Exchange : Santiago Rodriguez & Juan Camilo Pacheco
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
+
+
 * Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
 
 
