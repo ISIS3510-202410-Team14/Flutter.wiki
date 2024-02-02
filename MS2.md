@@ -13,7 +13,7 @@ This is the team distribution for each problem.
 > Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal inconvenients
 
 # Interviews Structure
-* Campus Interactive Map Application
+**Luis Angel Angarita Interview**
 
 **Hypotheses**
 
@@ -78,9 +78,9 @@ This is the team distribution for each problem.
 
 **Hypotheses**
 
-Santiago Rodriguez interview structure:
+**Santiago Rodriguez interview structure:**
 
-Juan Camilo Pacheco interview structure:
+**Juan Camilo Pacheco interview structure:**
 
 **1. How would you describe your experience during the process of searching for exchange opportunities?**<br />
 **Purpose:** Open the interview in a way that allows the interviewee to share their experiences, emotions, and general perceptions about the process.
