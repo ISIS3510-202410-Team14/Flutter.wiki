@@ -10,6 +10,9 @@ This is the team distribution for each problem.
 * Exchange : Santiago Rodriguez & Juan Camilo Pacheco
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/692ee58d-974a-4558-b1be-b335fc7d8706)
+
 * Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
 Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal problems
 
