@@ -15,6 +15,7 @@ This is the team distribution for each problem.
 # Interviews Structure
 
 * Campus Map Application
+
 **Luis Angel Angarita Interview structure:**
 
 **Hypotheses**
