@@ -13,7 +13,9 @@ This is the team distribution for each problem.
 > Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal inconvenients
 
 # Interviews Structure
-**Luis Angel Angarita Interview**
+
+* Campus Map Application
+**Luis Angel Angarita Interview structure:**
 
 **Hypotheses**
 
@@ -72,8 +74,25 @@ This is the team distribution for each problem.
 
 * University Marketplace/bartering app
 
+**Juan Pablo Lora interview structure:**
+
 **Hypotheses**
 
+1. The application will facilitate the exchange of academic materials between students of the same university.
+
+2. The application will be more reliable and organized than current alternatives, such as groups on social networks.
+
+3. The app will encourage sustainability by reducing waste of academic materials.
+
+4. The application will drive the formation of a stronger and more connected community within the university.
+
+**Questions**
+
+**1. Have you ever needed to get specific academic materials for a course and had trouble finding them?** <br />
+**Purpose:** Understand if the individual has experienced difficulties obtaining specific academic materials, validating the need for a solution.
+
+**2. Would you be willing to share your used academic materials with other students if you could do so easily through an app?** <br />
+**Purpose:** To assess the interviewee's willingness to participate in the exchange of materials, indicating the adoption potential of the application.
 * Exchange app
 
 **Hypotheses**
