@@ -220,6 +220,7 @@ In the case of The rational choice, the established solution was the development
 ![WhatsApp Image 2024-01-31 at 9 25 18 AM (2)](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/b200a77c-d953-4bef-9b0b-c8f9b6593de0)
 
 In the case of the most likely to delight, we organized feedback solutions for the experiences of former exchange users, a forum where this communication could be made, videos made explaining their experiences, and a network of alumni who offered advice. This is because we thought there were some crucial things that could attract attention.
+![WhatsApp Image 2024-01-31 at 9 25 18 AM](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/a88ab6e3-db03-44c4-8a3a-fe06cc1e3df8)
 
 In the case of the darling, we assigned the development of an interactive map of possible exchange sites, adding information on culture and costs of living, all the main navigation options and a classification by color using machine learning. This idea is our favorite because we believe it is a didactic way of showing the exchange options in the case of each student.
 
