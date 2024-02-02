@@ -107,44 +107,44 @@ Juan Camilo Pacheco interview structure:
 # Situations For each interview
 
 Campus Map: Luis Ángel Angarita
-| Situation | What | How | why | who | insight |
-| --------- | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Situation | What | How | why | who |
+| --------- | --------- | --------- | --------- | --------- |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Marketplace: Juan Pablo Lora
-| Situation | What | How | why | who | insight |
-| --------- | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Situation | What | How | why | who |
+| --------- | --------- | --------- | --------- | --------- |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Exchange : Santiago Rodriguez
-| Situation | What | How | why | who | insight |
-| --------- | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Situation | What | How | why | who |
+| --------- | --------- | --------- | --------- | --------- |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 Exchange : Juan Camilo Pacheco
-| Situation | What | How | why | who | insight |
-| --------- | --------- | --------- | --------- | --------- | --------- |
-| 1 | The student is navigating through the university's exchange opportunity website | He seems frustrated, clicking on multiple pages without finding relevant information  | The website layout is confusing, with unclear navigation paths | A 22-year-old student in his last semester using his personal computer  | Content Cell  |
-| 2 | The student is standing in the crowded internationalization office of the university. He seems overwhelmed and tired, trying to find someone to assist him. | The office is full of students seeking assistance, which is given in certain hours every day, leading to long wait times. | A diverse group of students from various backgrounds, some of them appear impatient  | Content Cell  |
-| 3 | The student is looking for testimonies from past exchange students.  | He is disappointed and unsure about taking the opportunity. | The university's website lacks a dedicated section for exchange student testimonials, leaving the student feeling frustrated and lost without insights and reassurance from the experiences of their peers. | A hopeful student, eager to learn from the experiences of others and make informed decisions. | Content Cell  |
-| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Situation | What | How | why | who |
+| --------- | --------- | --------- | --------- | --------- |
+| 1 | The student is navigating through the university's exchange opportunity website | He seems frustrated, clicking on multiple pages without finding relevant information  | The website layout is confusing, with unclear navigation paths | A 22-year-old student in his last semester using his personal computer  |
+| 2 | The student is standing in the crowded internationalization office of the university. He seems overwhelmed and tired, trying to find someone to assist him. | The office is full of students seeking assistance, which is given in certain hours every day, leading to long wait times. | A diverse group of students from various backgrounds, some of them appear impatient  |
+| 3 | The student is looking for testimonies from past exchange students.  | He is disappointed and unsure about taking the opportunity. | The university's website lacks a dedicated section for exchange student testimonials, leaving the student feeling frustrated and lost without insights and reassurance from the experiences of their peers. | A hopeful student, eager to learn from the experiences of others and make informed decisions. |
+| 4 | The student recieves a rejection letter from the university for their exchange applocation to a specific institution due to not meeting the minimum requirements.  | He looks extremely sad with the feeling of not being capable of accomplishing his dreams, along with frstation and disappointment. | The student may have overlooked or misunderstood the minimum requirements for the exchange program due to inconsistencies or difficult access to information from the documents provided by the university, leading to their application being rejected. | A hopeful student, now facing the disappointment of rejection while reading the application results sended to his mail. |
 
 Meetings uniandes: Santiago Vela
-| Situation | What | How | why | who | insight |
-| --------- | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Situation | What | How | why | who |
+| --------- | --------- | --------- | --------- | --------- |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 # Journey Maps
 
