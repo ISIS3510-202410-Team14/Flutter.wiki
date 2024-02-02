@@ -15,7 +15,7 @@ Para este caso decidimos separar los problemas entre los miembros del grupo y se
 # Interviews Summary
 
 # Situations For each interview
-
+|Situation|What|How|why|who|
 # Journey Maps
 
 # Brainstorming Process
