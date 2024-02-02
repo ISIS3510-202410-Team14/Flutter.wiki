@@ -133,8 +133,8 @@ Exchange : Santiago Rodriguez
 Exchange : Juan Camilo Pacheco
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | The student is navigating through the university's exchange opportunity website | He seems frustrated, clicking on multiple pages without finding relevant information  | The website layout is confusing, with unclear navigation paths | A 22-year-old student in his last semester using his personal computer  | Content Cell  |
+| 2 | The student is standing in the crowded internationalization office of the university. He seems overwhelmed and tired, trying to find someone to assist him. | The office is full of students seeking assistance, which is given in certain hours every day, leading to long wait times. | A diverse group of students from various backgrounds, some of them appear impatient  | Content Cell  |
 | 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
