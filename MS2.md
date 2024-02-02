@@ -11,7 +11,15 @@ This is the team distribution for each problem.
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
 
-![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/692ee58d-974a-4558-b1be-b335fc7d8706)
+Hipótesis
+
+1.⁠ ⁠Los recién llegados al campus pueden no estar utilizando los recursos de orientación existentes porque estos no son intuitivos o accesibles para personas sin conocimiento previo del campus.
+2.⁠ ⁠Es posible que las dificultades de orientación en el campus resulten en una percepción negativa del campus, lo que podría afectar la experiencia general del estudiante o visitante.
+3.⁠ ⁠Los nuevos estudiantes y visitantes podrían beneficiarse de un sistema de mapeo interactivo que ofrezca rutas personalizadas basadas en su ubicación actual y destino deseado.
+4.⁠ ⁠La falta de un mapa interactivo podría estar llevando a los estudiantes y visitantes a depender excesivamente de la ayuda personal de los demás, lo que es un uso ineficiente de los recursos humanos en el campus.
+5.⁠ ⁠La integración de opciones de comida y bebida, así como lugares de estudio en el mapa, podría incrementar la satisfacción del usuario al proveer una solución integral que abarque varias de sus necesidades diarias.
+6.⁠ ⁠Los usuarios podrían evitar explorar nuevas áreas del campus debido a la incertidumbre sobre la ubicación y la falta de información sobre lo que pueden esperar encontrar en esas áreas.
+7.⁠ ⁠La inclusión de funcionalidades de interacción social en la aplicación, como la posibilidad de ver dónde están los amigos o compartir ubicaciones, podría aumentar la adopción y uso continuo de la aplicación.
 
 * Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
 Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal problems
