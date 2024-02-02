@@ -160,6 +160,9 @@ This is the team distribution for each problem.
 # Interviews Summary
 
 **1. Interview by Luis Angel Angarita:** 
+https://uniandes-my.sharepoint.com/:f:/g/personal/la_angarita_uniandes_edu_co/ElgSBw7YWU1KspBC7fXOHroBpWEoJz_8k1VQ4BNI4SKDYg?e=0FbKEX
+
+In the link are two files one named "SummaryAudio" that is the summary and another one called "Extended" that is the complete interview
 
 **2. Interview by Juan Pablo Lora:** https://uniandes-my.sharepoint.com/:f:/g/personal/j_lora_uniandes_edu_co/EsXdR00mo5RJkKgtqD6WZ68B05Y67jRyJSTzTU-deqdsLg?e=B2DIhH 
 
