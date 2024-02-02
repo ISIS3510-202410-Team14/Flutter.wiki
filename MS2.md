@@ -10,6 +10,10 @@ This is the team distribution for each problem.
 * Exchange : Santiago Rodriguez & Juan Camilo Pacheco
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
+* Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
+Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal problems
+
+* Luis Angel Angarita Coba:
 
 *Hipótesis*
 
@@ -27,8 +31,10 @@ This is the team distribution for each problem.
 
 7.⁠ ⁠La inclusión de funcionalidades de interacción social en la aplicación, como la posibilidad de ver dónde están los amigos o compartir ubicaciones, podría aumentar la adopción y uso continuo de la aplicación.
 
-* Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
-Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal problems
+
+
+
+
 
 # Interviews Summary
 
