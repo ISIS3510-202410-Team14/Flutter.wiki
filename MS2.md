@@ -1,11 +1,11 @@
 # Problems Selected
 * Campus Interactive Map Application
 * University Marketplace/bartering app
-* Idea página de intercambio
-* Idea página de encuentros uniandes
+* Exchange app
+* Meetings uniandes app
 
 # Interviews Structure
-Para este caso decidimos separar los problemas entre los miembros del grupo y se distribuyeron de la siguiente manera: 
+This is the team distribution for each problem.
 
 * Intercambio: Santiago Rodriguez y Juan Camilo Pacheco
 * Marketplace: Juan Pablo Lora
