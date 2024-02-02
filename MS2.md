@@ -180,8 +180,8 @@ Campus Map: Luis Ángel Angarita
 Marketplace: Juan Pablo Lora
 | Situation | What | How | why | who |
 | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | The student is browsing social networks in search of academic material | He look to be stressed, because he has searched in a lot of groups but the specific material he needs isnt there  | There are some groups of the students from Universidad de los Andes but they are not organized and there is not a fixed contact to ask about  | A 19-year-old student in his fourth semester that is using his personal computer to get the book for an english class  |
+| 2 | A student in a classroom where an exam has just been taken is observing how the other students leave supporting photocopies of the topic that was evaluated lying on the table. | He looks sad because he is a caretaker of the environment and knows that all that academic material could have been used by other people in the future. | There is no way to take all that academic material and save it so that future students of the course can use it, so it will go to the trash, generating a large environmental footprint | A 23-year-old student in his final semester of Biology and he is the monitor of the class. Looks sad and stressed |
 | 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
