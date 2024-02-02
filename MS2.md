@@ -7,10 +7,10 @@
 # Interviews Structure
 This is the team distribution for each problem.
 
-* Intercambio: Santiago Rodriguez y Juan Camilo Pacheco
+* Exchange : Santiago Rodriguez & Juan Camilo Pacheco
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
-* Encuentros uniandes: Juan Camilo Gonzales y Santiago Vela
+* Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
 
 # Interviews Summary
 
