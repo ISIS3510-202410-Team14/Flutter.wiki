@@ -4,15 +4,16 @@
 * Exchange app
 * Meetings uniandes app
 
-# Interviews Structure
 This is the team distribution for each problem.
 
 * Exchange : Santiago Rodriguez & Juan Camilo Pacheco
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
 * Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
-Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal problems
+> Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal problems
 
+# Interviews Structure
+* Campus Interactive Map Application
 * Luis Angel Angarita Coba:
 
 */Hypotheses*/
@@ -31,10 +32,14 @@ Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal p
 
 7. Including social interaction functionalities in the application, such as the ability to see where friends are or to share locations, could increase the adoption and continued use of the application.
 
+* University Marketplace/bartering app
+* Juan Pablo Lora
 
+* Exchange app
+* Santiago Rodriguez & Juan Camilo Pacheco
 
-
-
+* Meetings uniandes app
+* Juan Camilo Gonzales & Santiago Vela
 
 # Interviews Summary
 
