@@ -12,6 +12,7 @@ This is the team distribution for each problem.
 * Campus Map: Luis Ángel Angarita
 * Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
 
+
 # Interviews Summary
 
 # Situations For each interview
