@@ -223,6 +223,7 @@ In the case of the most likely to delight, we organized feedback solutions for t
 ![WhatsApp Image 2024-01-31 at 9 25 18 AM](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/a88ab6e3-db03-44c4-8a3a-fe06cc1e3df8)
 
 In the case of the darling, we assigned the development of an interactive map of possible exchange sites, adding information on culture and costs of living, all the main navigation options and a classification by color using machine learning. This idea is our favorite because we believe it is a didactic way of showing the exchange options in the case of each student.
+![WhatsApp Image 2024-01-31 at 9 25 19 AM](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/760c3bb8-9170-4026-b518-ac006512c900)
 
 Finally, in the case of the long shot, the solutions that we organized here were the use of a chatbox and an artificial intelligence virtual advisor that offered any type of help. These two solutions sound challenging in their development but at the same time we know that they would be very good at amortizing the problem and improving the user experience.
 
