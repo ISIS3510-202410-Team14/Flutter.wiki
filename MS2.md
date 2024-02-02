@@ -10,7 +10,7 @@ This is the team distribution for each problem.
 * Marketplace: Juan Pablo Lora
 * Exchange : Santiago Rodriguez & Juan Camilo Pacheco
 * Meetings uniandes: Juan Camilo Gonzales & Santiago Vela
-> Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal problems
+> Note: Juan Camilo Gonzales presented the excuse to the teacher due to personal inconvenients
 
 # Interviews Structure
 * Campus Interactive Map Application
@@ -105,7 +105,8 @@ Juan Camilo Pacheco interview structure:
 # Interviews Summary
 
 # Situations For each interview
-Luis Ángel Angarita
+
+Campus Map: Luis Ángel Angarita
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
@@ -113,7 +114,7 @@ Luis Ángel Angarita
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-Juan Pablo Lora 
+Marketplace: Juan Pablo Lora
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
@@ -121,7 +122,7 @@ Juan Pablo Lora
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-Santiago Rodriguez
+Exchange : Santiago Rodriguez
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
@@ -129,7 +130,7 @@ Santiago Rodriguez
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-Juan Camilo Pacheco
+Exchange : Juan Camilo Pacheco
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
@@ -137,7 +138,7 @@ Juan Camilo Pacheco
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-Santiago Vela
+Meetings uniandes: Santiago Vela
 | Situation | What | How | why | who | insight |
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
