@@ -69,6 +69,16 @@ This is the team distribution for each problem.
 
 **Purpose:** To provide an opportunity to uncover aspects not previously addressed in the interview, which could reveal information related to any of the hypotheses.
 
+**Insights**
+
+1. There is a clear difficulty in locating specific places due to inadequate signage and the confusing layout of the campus.
+
+2. The interviewee expresses a strong interest in an interactive mapping system similar to Google Maps, indicating a need for modern digital tools for campus navigation.
+
+3. The interviewee's past experiences with existing orientation resources were not satisfactory, suggesting a need to improve these resources.
+
+4. The interviewee faces challenges in searching for suitable places to eat or study, indicating an opportunity to provide updated and accessible information about these spaces on campus.
+
 * University Marketplace/bartering app
 * Juan Pablo Lora
 
