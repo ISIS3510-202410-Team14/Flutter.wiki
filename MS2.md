@@ -195,10 +195,10 @@ The University of Los Andes has a large number of students, both undergraduate a
 
 Hypothesis:
 
-**1. Students at the University of Los Andes lack tools to explore and take advantage of the university campus.
-**2. Attendance at university activities does not meet expectations regarding capacity.
-**2. University students would like to have tools to interact with more members of the community.
-**3. The lack of clear communication from the university is due to having multiple transmission channels.
+**1. Students at the University of Los Andes lack tools to explore and take advantage of the university campus.**<br />
+**2. Attendance at university activities does not meet expectations regarding capacity.**<br />
+**2. University students would like to have tools to interact with more members of the community.**<br />
+**3. The lack of clear communication from the university is due to having multiple transmission channels.**<br />
 
 ### Interview
 
