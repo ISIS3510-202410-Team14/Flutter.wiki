@@ -138,8 +138,11 @@ This is the team distribution for each problem.
 2. It is not possible to see previous opinions or obtain information that only people who have participated in the exchange program know.
 
 **Santiago Rodriguez interview structure:**
+**1. How was the entire exchange process?**<br /> 
+**Purpose:** The purpose of this question is to open up the interview, break the ice a bit, and learn more about the structure of this exchange search. Additionally, it aims to understand the reasons behind the individual's decision to participate in an exchange and to inquire about their experience during this search process.
 
-
+**2. What things posed challenges for you or seemed straightforward?<br />  
+**Purpose:** Previously, we inquired about the overall experience of the exchange process. The purpose of this question is to delve deeper into the specifics of the process and validate hypotheses related to the identified problem in which the search for an exchange becomes tedious.
 
 
 **Juan Camilo Pacheco interview structure:**
