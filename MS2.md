@@ -183,6 +183,14 @@ This is the team distribution for each problem.
 **5. Did you use any resources provided by the university, such as testimonials from students who had already completed exchanges, to help you in your decision? How did it influence your choice?**<br />
 **Purpose:** Evaluate the usefulness and influence of specific resources provided by the university in the interviewee's decision-making process, as well as their effectiveness in providing relevant information and perspectives on the exchange experience.
 
+**Insights**
+1. Some students express enthusiasm and eagerness, reflecting positive engagement with the process. Conversely, others articulate frustration or uncertainty, revealing potential challenges or areas requiring improvement. This emotional spectrum provides essential context for tailoring support systems and resources, addressing the diverse needs and experiences of students embarking on the exchange journey.
+
+2. A lack of information about the culture and daily life abroad provided by the university
+
+3. Despite the university's efforts to communicate the application process, students find it challenging to keep track, and have all the dates in mind
+
+4. Many students highlight the pivotal role played by advice and experiences shared by peers, friends, or mentors who had previously participated in an exchange
 
 * Meetings uniandes app
 
