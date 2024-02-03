@@ -176,7 +176,7 @@ Campus Map: Luis Ángel Angarita
 | Situation | What | How | why | who |
 | --------- | --------- | --------- | --------- | --------- |
 | 1 | Students are often seen standing in front of campus maps, looking around in a confused manner, or walking back and forth across the campus. | Their actions demonstrate a mix of frustration and determination. They stare at signs, double-check their surroundings, and frequently ask for directions, which shows the inadequacy of the signage and campus layout in guiding them.  | They struggle with navigation because the campus's current signage system and layout are not user-friendly or informative enough to facilitate easy movement from one location to another. | New students, visitors, and even some returning students who have not yet familiarized themselves with the entire campus are most affected by this issue. |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 2 | Students are using their mobile devices on the go, pinching and zooming on their screens, likely on mapping applications, indicating a reliance on digital means for navigation.  | They seem engaged and reliant on their technology, often stopping in their tracks to focus on the information presented on their screens, which suggests a preference for digital navigation tools. | They do this because they are seeking a more efficient, reliable way to navigate the campus, which they hope to achieve through an interactive, up-to-date mapping system. | Tech-savvy students who are accustomed to digital solutions for everyday problems, including navigation, are the primary users here. |
 | 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
