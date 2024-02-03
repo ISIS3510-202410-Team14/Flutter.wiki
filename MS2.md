@@ -138,6 +138,9 @@ This is the team distribution for each problem.
 2. It is not possible to see previous opinions or obtain information that only people who have participated in the exchange program know.
 
 **Santiago Rodriguez interview structure:**
+
+**Questions**
+
 **1. How was the entire exchange process?**<br /> 
 **Purpose:** The purpose of this question is to open up the interview, break the ice a bit, and learn more about the structure of this exchange search. Additionally, it aims to understand the reasons behind the individual's decision to participate in an exchange and to inquire about their experience during this search process.
 
