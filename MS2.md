@@ -228,8 +228,8 @@ Marketplace: Juan Pablo Lora
 Exchange : Santiago Rodriguez
 | Situation | What | How | why | who |
 | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | The student realizes they forgot to upload a required document for their Exchange application before the deadline  | They panic, frantically searching through their computer files in a desperate attept to find the missing document Their heart sinks as they realice their mistake and the consequences of missing the deadline  | The student may have been overwhelmed with the application process or simply overlooked the requirement to upload the document. They are likely feeling a mix of regret a frustration at their oversight, wishing they had received a reminder or checklist to ensure they didnt miss any crucial steps  | A stressed out student, feelig the weight of their mistakes  |
+| 2 | the student receives acceptance into an Exchange program but lacks information about the host country and necessary preparations| They appear excited yet overwhelmed scrolling through pages of search results in attempt to gather information about the host country. Their entusiasm is tempered by a sense of uncertainty and apprehension about hwat lies ahead  | The student  may be unfamiliar with the host country and unsure where to start in terms of researching important detauls such as accomodation, transportation, and cultural norms. They are likely feeling a mix of excitement and anxiety as they prepare for this new adventure.  | An adventurous student eager to explore a new country and culture but feeling daunted because of the prospecto f navigating an unfamiliar territory  |
 | 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
@@ -276,3 +276,12 @@ Finally, in the case of the long shot, the solutions that we organized here were
 In this way, we decided that the solution we were going to prototype was going to be the interactive map with customization functionalities for each student's case, providing information apart from the academic, focused on the cultural and with the possibility of viewing the forum.
 
 # Prototype
+**Video Link**
+https://drive.google.com/file/d/1Sx7bVdCfqGicQ9sGo2PBgvXz6TpC9Iv2/view?usp=sharing
+**Description**
+
+We conducted a dramatization to highlight the challenges students face when searching for an academic exchange at the university, based on the insights gained during our brainstorming sessions. Our presentation depicted the difficulties encountered during this process. However, we also proposed a solution that involves a change in the way information is presented. This modification aims to make it easier for students to determine the universities where they meet the requirements for acceptance.
+
+In our dramatization, we emphasized the importance of restructuring information to provide clarity and streamline the decision-making process for students. Additionally, we showcased a forum designed to facilitate communication and collaboration among students. This forum was presented as a key tool in navigating the complexities of the academic exchange process.
+
+The roles in our presentation were as follows: Juan Lora, Juan Camilo Pacheco, and Santiago Rodriguez portrayed the characters, while Santiago Vela handled the recording and editing. Luis Angel took on the responsibilities of scripting and sourcing the images that illustrated the prototype. Together, our team worked cohesively to bring this solution-oriented presentation to life.
