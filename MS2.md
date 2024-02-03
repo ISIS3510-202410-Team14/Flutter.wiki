@@ -214,6 +214,11 @@ Meetings uniandes: Santiago Vela
 
 # Journey Maps
 
+* Campus Map:
+
+![CampusMap](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/2fdbbcbc-5008-4dd9-851f-3f0ae183bb9a)
+
+
 # Brainstorming Process
 
 Taking into account the stages of defining and empathizing, we begin the brainstorming process in the step of ideating guided by creativity and generating many ideas.
