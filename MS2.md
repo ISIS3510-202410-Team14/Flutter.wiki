@@ -250,12 +250,16 @@ Meetings uniandes: Santiago Vela
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 # Journey Maps
+* Exchange Bliss:
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/0c592ef8-16e5-40b7-bf98-94705cd0a202)
+
 
 * Campus Map:
 
 ![CampusMap](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/2fdbbcbc-5008-4dd9-851f-3f0ae183bb9a)
 
-
+**Folder with both PDFs**: https://uniandes-my.sharepoint.com/:f:/g/personal/s_rodriguez63_uniandes_edu_co/EinVevDHMOJGkbjxgxGsFLUBBLCr5zzCQMV84Pv9AFQu3A
 # Brainstorming Process
 
 Taking into account the stages of defining and empathizing, we begin the brainstorming process in the step of ideating guided by creativity and generating many ideas.
