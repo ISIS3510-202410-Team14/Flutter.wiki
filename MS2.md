@@ -186,7 +186,47 @@ This is the team distribution for each problem.
 
 * Meetings uniandes app
 
-**Hypotheses**
+**Santiago Andres Vela**
+202026767
+
+Problem:
+The University of Los Andes has a large number of students, both undergraduate and graduate. The programs offered by the university are very diverse, making it very difficult for the university to establish relationships among all members of the community. Although it is known that the most commonly used institutional channel for communication is the institutional email, it lacks effectiveness because most of the time it does not contain relevant information for the entire community but only for a specific interested group. On the other hand, it is important to note that the lack of student dynamics and the absence of spaces for the community have led to their misuse nowadays. This is because the educational community lacks the tools to engage in encounters within the university for the use of institutional spaces, leading to students losing interest due to lack of support from their peers.
+
+
+Hypothesis:
+
+**1. Students at the University of Los Andes lack tools to explore and take advantage of the university campus.
+**2. Attendance at university activities does not meet expectations regarding capacity.
+**2. University students would like to have tools to interact with more members of the community.
+**3. The lack of clear communication from the university is due to having multiple transmission channels.
+
+### Interview
+
+* **Question 1:** Have you ever experienced wanting to try a new sport, perhaps being in your first semester at university, and not finding anyone to do it with?
+  * *The objective of this question is to understand the student's perception of this issue, trying to empathize with moments they may have experienced.*
+
+* **Question 2:** So, to confirm, do you feel that these kinds of situations (where you don't have anyone to do something with) are something that has happened to you often?
+  * *The reason for this question is to ascertain the student's thoughts and to determine if these situations have indeed occurred to them.*
+
+* **Question 3:** Do you believe that a tool should be implemented to prevent this from continuing to happen at the university?
+  * *This question is asked to understand the interviewee's belief, to determine if the problem can be solved or not.*
+
+* **Question 4:** Do you feel that the university lacks tools/spaces for students to get to know each other?
+  * *This question is asked to understand the student's perception of who is responsible for the issue.*
+
+* **Question 5:** Do you think the university needs to promote the use of its spaces more?
+  * *This question is asked to understand the student's perspective on the use of university spaces and their stance on the matter.*
+
+* **Question 6:** Would you like all information regarding university events and activities promoted by students to be centralized in one place?
+  * *Through this question, we indirectly propose a solution and would like to know the student's stance on it.*
+
+### Insights
+
+1. Students would like to have all university information such as events and activities centralized in one place.
+2. Despite the university creating spaces like CBUs for student interaction, this space is insufficient for building better relationships.
+3. The university needs to promote its different spaces more for the benefit of the entire uniandina community.
+4. Students would like to engage in more activities that allow them to meet new people.
+
 
 # Interviews Summary
 
