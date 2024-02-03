@@ -131,13 +131,13 @@ This is the team distribution for each problem.
 
 * Exchange app
 
+**Santiago Rodriguez interview structure:**
+
 **Hypotheses**
 
 1. The information exists, but it is presented in a rather tedious way to navigate, making the university search process challenging.
 
 2. It is not possible to see previous opinions or obtain information that only people who have participated in the exchange program know.
-
-**Santiago Rodriguez interview structure:**
 
 **Questions**
 
