@@ -175,7 +175,7 @@ In the link are two files one named "Marketplace Interview Summary" that is the 
 Campus Map: Luis Ángel Angarita
 | Situation | What | How | why | who |
 | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | Students are often seen standing in front of campus maps, looking around in a confused manner, or walking back and forth across the campus. | Their actions demonstrate a mix of frustration and determination. They stare at signs, double-check their surroundings, and frequently ask for directions, which shows the inadequacy of the signage and campus layout in guiding them.  | They struggle with navigation because the campus's current signage system and layout are not user-friendly or informative enough to facilitate easy movement from one location to another. | New students, visitors, and even some returning students who have not yet familiarized themselves with the entire campus are most affected by this issue. |
 | 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
