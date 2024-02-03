@@ -156,6 +156,16 @@ This is the team distribution for each problem.
 **5. I understand that the university provides you with an Excel file containing information about individuals who have previously participated in exchanges. Were these useful?**<br /> 
 **Purpose:** This question aims to assess the effectiveness of the tools provided by the university to help individuals learn more about the exchange experience through the experiences of others.
 
+**Insights**
+
+1.A decisive factor is not only the academic information but also the cultural information of the country one is planning to visit.
+
+2.It is a challenging task to find individuals from the university who have previously attended the destination university, resulting in limited information about what it is like to live in that country.
+
+3.Often, the decision to participate in an exchange is made not with the amount of time one would expect but rather in a short period or very close to the deadline.
+
+4.Many useful tips about exchanges are known only to professors or individuals who have already participated in the exchange, and this information is not consolidated in one place. Additionally, sometimes the fact sheets are outdated.
+
 **Juan Camilo Pacheco interview structure:**
 
 **1. How would you describe your experience during the process of searching for exchange opportunities?**<br />
