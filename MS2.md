@@ -144,6 +144,14 @@ This is the team distribution for each problem.
 **2. What things posed challenges for you or seemed straightforward?<br />  
 **Purpose:** Previously, we inquired about the overall experience of the exchange process. The purpose of this question is to delve deeper into the specifics of the process and validate hypotheses related to the identified problem in which the search for an exchange becomes tedious.
 
+**3. Did the exchange program website provide the information you obtained from other sources to make this process easier?<br /> 
+**Purpose:** The purpose of this question is to determine whether the exchange program website offers the valuable information often shared through word of mouth. This information may not be readily available in written form and might be inaccessible to some individuals.
+
+**4. Is academic information available on the website, albeit with difficulty, while information about the cultural aspect is lacking?<br />
+**Purpose:** The purpose of this question is to validate an insight, indicating that in an exchange process, the determining factor is not only academic but also cultural. It addresses the observation that there is a lack of information regarding the cultural aspect on the website.
+
+**5. I understand that the university provides you with an Excel file containing information about individuals who have previously participated in exchanges. Were these useful?<br /> 
+**Purpose:** This question aims to assess the effectiveness of the tools provided by the university to help individuals learn more about the exchange experience through the experiences of others.
 
 **Juan Camilo Pacheco interview structure:**
 
