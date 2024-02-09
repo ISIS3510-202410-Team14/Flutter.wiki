@@ -38,6 +38,7 @@ Thirdly, as a group we voted between this idea of the exchange problem and the i
 # Empathy Maps
 
 We made five empathy maps because we are a group of six people, below they are:
+To see them better, they are all found at the following link: https://www.canva.com/design/DAF8HnlQlek/wz5rycS5h6XsVi27l5girQ/edit?utm_content=DAF8HnlQlek&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ![Tomas Empathy Map](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/979b2049-eb8f-49a4-a019-d66e19d62d6d)
 
