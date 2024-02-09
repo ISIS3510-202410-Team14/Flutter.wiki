@@ -2,7 +2,7 @@
 
 **Selected Problem: Exchange app**
 
-Taking into account the development of empathy maps and the definition of people, we find new pain points that we had not considered before, as is the case of master's students who are looking for an exchange, doctoral students who have an obligation to do so and those undergraduate courses that have an exchange as a degree requirement. These gave rise to a new brainstorming process carried out as follows:
+Taking into account the development of empathy maps and the definition of persona, we find new pain points that we had not considered before, as is the case of master's students who are looking for an exchange, doctoral students who have an obligation to do so and those undergraduate courses that have an exchange as a degree requirement. These gave rise to a new brainstorming process carried out as follows:
 
 Firstly, the methodology seen in class was followed again to generate new solutions around these added pain points. In this way, during the brainstorming we decided to also include the previously proposed ideas to have a much broader and more complete divergence. This result is reflected in the colors of the post-its, with the pink ones being the ideas generated during the previous iteration and the colored ones being those of this new one. In total we obtained 21 solutions that we began to distribute around the board.
 
