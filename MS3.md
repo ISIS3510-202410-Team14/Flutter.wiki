@@ -26,8 +26,13 @@ Finally, in the case of the long shot, the ideas of designing a chatbot, the int
 
 # Decision Process
 
+For the idea selection process, we took a long look at the first four problems that we had preselected.
 
+Firstly, the interview process allowed us to realize the reality of each problem seen from the perspective of a student outside the course, which made some situations seem more necessary than others. Among them is that of exchange towards which we oriented our first prototype.
 
+Secondly, thanks to the empathy maps and the definition of people, we were able to visualize new pain points existing within this problem of exchange that we had not found in the first stage. Therefore, we decided to stick with this idea and generate new solutions pointing towards these needs presented from the perspective of empathizing.
+
+Thirdly, as a group we voted between this idea of the exchange problem and the interactive map of the university campus, obtaining greater interest from the members to attack this exchange situation since it made us a more interesting and a much more grounded idea with the reality of a need behind it.
 
 
 # Empathy Maps
