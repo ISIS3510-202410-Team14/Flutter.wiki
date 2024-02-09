@@ -10,13 +10,19 @@ Once the ideation process was completed, with the new and old solutions, converg
 
 In the case of The rational choice, we kept the solution of developing an application since without a doubt it is the most achievable and in this case, one of the main functions or ideas of the solution was added, which consists of centralizing the entire exchange information in a simple way.
 
+![Rational Choice](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/24bca36e-3c86-4da6-82dc-dfb16fbf2a7c)
+
 In the case of the most likely to delight, all the solutions made were organized with the contribution that former students who have already gone on an exchange can give, through their experiences in forums, videos and even personalized advice by career. Likewise, the ideas of being able to directly filter exchange options for each major were also added here, a way to classify the cost of living in a certain country, the necessary information about the benefits they may have for being students and for promoting the university in the internalization events that are held. This is because we think that there are some things that could attract attention and also fulfill crucial roles.
+
+![Most Likely](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/e1ced66e-6ee2-4d22-ba69-8c7d20089f0d)
 
 In the case of darling, we assigned the development of an interactive map guided by the possibility of selecting the student's favorite options for the exchange, a way to compare two universities and the idea of color classification was also maintained according to the requirements that the student meets. Additionally, we proposed the idea of showing information about residency either within the same university or outside it and the development of specific exchange plans for those majors that need it as a degree requirement.
 
+![Darling](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/09cd553a-92d2-4811-9a1f-17be241bbda8)
+
 Finally, in the case of the long shot, the ideas of designing a chatbot, the integration of chatGPT as a virtual assistant, the development of a 3D map of each of the destination universities, the personalization for doctorates looking for background information were grouped together. theme by country and also the customization of filters for those careers that have a specific requirement to make the exchange. This is mainly because, despite being ideas that are difficult to execute, they have great solution value for some evident pain points.
 
-
+![Long Shot](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/2c5a5cbd-afb6-4ab0-9fa8-d8826a1d5069)
 
 # Decision Process
 
