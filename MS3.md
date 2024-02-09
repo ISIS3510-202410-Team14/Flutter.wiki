@@ -1,6 +1,6 @@
 # Brainstorming Process
 
-Selected Problem: Exchange app
+**Selected Problem: Exchange app**
 
 Taking into account the development of empathy maps and the definition of people, we find new pain points that we had not considered before, as is the case of master's students who are looking for an exchange, doctoral students who have an obligation to do so and those undergraduate courses that have an exchange as a degree requirement. These gave rise to a new brainstorming process carried out as follows:
 
