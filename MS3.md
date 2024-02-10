@@ -41,7 +41,7 @@ To see them better, they are all found at the following link: https://www.canva.
 
 ![Juan Empathy Map](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/38f95b91-7b21-4597-91db-c97905b870c7)
 
-![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/60239401/1ae08b2d-f6a6-4ed3-b77f-213ce410633c)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/60239401/75eda8b7-34f5-47b1-98b5-1138ef14c9f0)
 
 ![image](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/69637252/5b59cf7d-2a0f-46f9-9064-19b071105aa3)
 
