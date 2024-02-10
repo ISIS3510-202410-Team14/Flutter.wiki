@@ -46,8 +46,7 @@ To see them better, they are all found at the following link: https://www.canva.
 ![Tomas Empathy Map](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/979b2049-eb8f-49a4-a019-d66e19d62d6d)
 
 
-<img width="794" alt="Captura de pantalla 2024-02-09 a la(s) 10 57 42 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/6e1993df-8b3b-470c-99cf-e588275b35ae">
-
+<img width="889" alt="Captura de pantalla 2024-02-10 a la(s) 12 04 20 a  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/aa5db5f7-32a7-48e0-8ea8-361c498bdec7">
 
 # Personas Definition
 
