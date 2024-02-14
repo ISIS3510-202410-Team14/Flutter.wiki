@@ -1,3 +1,5 @@
 # App Report Activity 
 
-Selected App:
+Selected App: openfoodfacts
+
+Link: https://github.com/openfoodfacts/smooth-app
