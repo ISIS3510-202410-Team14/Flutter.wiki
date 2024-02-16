@@ -59,4 +59,11 @@ Solution:
 
 "Which features in the exchange program app are students using most, and how can we streamline their navigation to enhance their daily interaction with the app?"
 
+**Type 2 - Direct User Experience Improvement:**
+"How can be simplify the process of searching for exanche opportunities in the app, in order to enhance the user experience?"
+
+**Type 2 - Direct User Experience Improvement:**
+"What are the main reasons for users abandoning the app during the account creation process, and how can we improve user retention by simplifying registration?"
+
+
 # VD Map
