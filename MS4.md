@@ -26,7 +26,27 @@ Alternatives:
 Solution:
 "An app with a dedicated exchange program budget planner that includes typical costs like tuition, living expenses, and travel would make financial planning much more straightforward and reliable."
 
+PAS 3:
 
+Problem:
+"The student struggles to keep track of important deadlines and requirements through the exchange application process"
+
+Alternatives:
+"He relys on reminders from emails, calendar, and sticky notes, but it's challenging to stay organized and he must do it manually"
+
+Solution:
+"A platform could consolidate all deadlines, requirements, and task automatically, sending reminders that helps the student to stay on top of his application process"
+
+PAS 4:
+
+Problem:
+""
+
+Alternatives:
+""
+
+Solution:
+""
 
 # Context Canvas
 # Business questions
