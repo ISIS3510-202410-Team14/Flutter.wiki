@@ -40,13 +40,13 @@ Solution:
 PAS 4:
 
 Problem:
-""
+"The student feels overwhelmed by the lack of relevant information and support when preparing for his exchange experience in a new country"
 
 Alternatives:
-""
+"He tries to contact by email the students that already went to the same university or asking his friend if they know someone that went to the country. However, the other students ignore emails from someone that they dont know or provide the student information that leaves him more confused."
 
 Solution:
-""
+"A dedicated online community or forum specifically for exchange students could provide a reliable source of information, support and guidance. The platform could offer insights from cultral adaptation to housing options, helping the student feel more prepared and confindent about hos upcoming exange"
 
 # Context Canvas
 # Business questions
