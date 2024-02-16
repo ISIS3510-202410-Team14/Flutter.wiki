@@ -50,7 +50,7 @@ Solution:
 
 PAS 5:
 
-Problem: "Finding suitable accommodation in the host country during the exchange program is a major concern for the student."
+Problem: "She is trying to find suitable accommodation in the host country during the exchange program is a major concern for the student."
 
 Alternatives: "She has been browsing various accommodation websites and forums, but it's challenging to gauge the safety, affordability, and proximity to the university."
 
