@@ -67,13 +67,13 @@ Solution: "Incorporating a cultural preparation module into the app that offers 
 # Context Canvas
 # Business questions
 
-Type 1 - App's Telemetry:
+**Type 1 - App's Telemetry:**
 
 "How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices?"
 
 This question is about the technical performance of the app. Understanding and resolving crashes and performance issues are purely technical tasks that typically concern the development team, who need to monitor and improve the app’s stability and efficiency.
 
-Type 2 - Direct User Experience Improvement:
+**Type 2 - Direct User Experience Improvement:**
 
 "Which features in the exchange program app are students using most, and how can we streamline their navigation to enhance their daily interaction with the app?"
 
