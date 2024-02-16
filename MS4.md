@@ -84,4 +84,29 @@ Solution: "Incorporating a cultural preparation module into the app that offers 
 "What are the main reasons for users abandoning the app during the account creation process, and how can we improve user retention by simplifying registration?"
 
 
+**Type 2 - Direct User Experience Improvement:**
+
+"The map of available universities is synchronized according to the availability of exchange offers ?"
+
+This question is type 2 since with this we evaluate the interaction that the user is having with the application and also the performance it has depending on the user's requests.
+
+
+**Type 3 - Features analysis:**
+
+"Which sections of the main page are the most used by users?"
+
+This question is type 2 and type 3, firstly because we want to know the interaction that users have with the page and to also know the sections that are least used to think about ways to improve accessibility to these sections, and finally it is type 3 since based on the information obtained about the most used sections we will be able to evaluate adding new functionalities
+
+**Type 3 - Features analysis:**
+
+"What impact would implementing a student rating and review system for universities have on the platform?"
+
+This question belongs to Type 3 because it focuses on evaluating a specific feature of the application, in this case, the university ratings and reviews system. When analyzing the feasibility and impact of this feature, the need to implement it as a new feature and the benefits it could bring to the user are being evaluated.
+
+**Type 3 - Features analysis:** 
+"What are the most requested or popular functionalities in the current solutions available in the university exchange market?"
+
+This question belongs to type 3 because it uses external data to evaluate the possibility and/or decision of adding a new functionality to the application according to the popularity of a specific function managed in another solution.
+
+
 # VD Map
