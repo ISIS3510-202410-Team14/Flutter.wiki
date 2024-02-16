@@ -11,6 +11,17 @@ Alternatives: "I spend hours checking different university websites, consulting 
 
 Solution: "An app that compiles and personalizes exchange program data would be perfect. It would automatically filter programs based on my preferences, showing me the best options at a glance."
 
+PAS 2:
+
+Problem:
+"She is not sure how to budget for her exchange semester and find it difficult to track all the potential costs involved."
+
+Alternatives:
+"She has been using a mix of spreadsheet templates and generic budgeting apps to estimate costs, but they don't cover all the unique expenses of studying abroad."
+
+Solution:
+"An app with a dedicated exchange program budget planner that includes typical costs like tuition, living expenses, and travel would make financial planning much more straightforward and reliable."
+
 
 
 # Context Canvas
