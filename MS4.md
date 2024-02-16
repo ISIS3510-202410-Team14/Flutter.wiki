@@ -7,7 +7,7 @@
 
 # Problems-Alternative-Solutions
 
-PAS 1:
+**PAS 1:**
 
 Problem: "I find it overwhelming to search and match exchange programs with my specific academic focus and personal interests."
 
@@ -15,7 +15,7 @@ Alternatives: "I spend hours checking different university websites, consulting 
 
 Solution: "An app that compiles and personalizes exchange program data would be perfect. It would automatically filter programs based on my preferences, showing me the best options at a glance."
 
-PAS 2:
+**PAS 2:**
 
 Problem:
 "She is not sure how to budget for her exchange semester and find it difficult to track all the potential costs involved."
@@ -26,7 +26,7 @@ Alternatives:
 Solution:
 "An app with a dedicated exchange program budget planner that includes typical costs like tuition, living expenses, and travel would make financial planning much more straightforward and reliable."
 
-PAS 3:
+**PAS 3:**
 
 Problem:
 "The student struggles to keep track of important deadlines and requirements through the exchange application process"
@@ -37,7 +37,7 @@ Alternatives:
 Solution:
 "A platform could consolidate all deadlines, requirements, and task automatically, sending reminders that helps the student to stay on top of his application process"
 
-PAS 4:
+**PAS 4:**
 
 Problem:
 "The student feels overwhelmed by the lack of relevant information and support when preparing for his exchange experience in a new country"
@@ -51,11 +51,11 @@ Solution:
 # Context Canvas
 # Business questions
 
-Type 1 - App's Telemetry:
+**Type 1 - App's Telemetry:**
 
 "How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices?"
 
-Type 2 - Direct User Experience Improvement:
+**Type 2 - Direct User Experience Improvement:**
 
 "Which features in the exchange program app are students using most, and how can we streamline their navigation to enhance their daily interaction with the app?"
 
