@@ -1,6 +1,10 @@
 # Problem Selected
 # Proposed Solution
 # Analytics persona
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/3ac69ff3-063e-4163-90c8-905eac800a38)
+
+
 # Problems-Alternative-Solutions
 
 PAS 1:
