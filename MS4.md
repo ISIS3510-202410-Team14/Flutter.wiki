@@ -30,4 +30,13 @@ Solution:
 
 # Context Canvas
 # Business questions
+
+Type 1 - App's Telemetry:
+
+"How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices?"
+
+Type 2 - Direct User Experience Improvement:
+
+"Which features in the exchange program app are students using most, and how can we streamline their navigation to enhance their daily interaction with the app?"
+
 # VD Map
