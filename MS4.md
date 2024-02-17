@@ -81,12 +81,15 @@ This question directly relates to how users interact with the app on a daily bas
 
 **Type 2 - Direct User Experience Improvement:**
 
-"How can be simplify the process of searching for exanche opportunities in the app, in order to enhance the user experience?"
+"How can we simplify the process of searching for exanche opportunities in the app, in order to enhance the user experience?"
+
+This question directly addresses improving user experience by focusing on simplifying the search process for exchange opportunities within the app.
 
 **Type 2 - Direct User Experience Improvement:**
 
 "What are the main reasons for users abandoning the app during the account creation process, and how can we improve user retention by simplifying registration?"
 
+This question aims to enhance user experience by identifying and addressing pain points in the account creation process to improve user retention.
 
 **Type 2 - Direct User Experience Improvement:**
 
