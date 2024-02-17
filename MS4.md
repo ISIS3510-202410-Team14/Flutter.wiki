@@ -65,7 +65,8 @@ Alternatives: "She has been relying on online articles and videos for cultural i
 Solution: "Incorporating a cultural preparation module into the app that offers interactive lessons, quizzes, and real-life scenarios to navigate cultural nuances and language challenges would equip the student with practical skills and confidence to adapt seamlessly to the new environment."
 
 # Context Canvas
-![CC](https://github.com/ISIS3510-202410-Team14/Flutter/assets/60239401/72f1d404-44c0-4405-ad6f-348e0b645e33)
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/94a5a3ac-1c73-46a8-a4bc-d70956fa2167)
 
 
 # Business questions
