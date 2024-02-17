@@ -177,8 +177,13 @@ This question belongs to type 3 because it uses external data to evaluate the po
 
 **Type 4 - Benefits from data:**
 
-Question: How can we structure the data gathered on students academic preferences, exchange destinations, and feedback to provide valuable insights to partner universities, facilitating tailored exchange programs and fostering stronger collaborations?
+" How can we structure the data gathered on students academic preferences, exchange destinations, and feedback to provide valuable insights to partner universities, facilitating tailored exchange programs and fostering stronger collaborations?"
 
-Explanation: This question aligns with Type 4 as it explores how the app's data can be utilized to benefit partner universities. By analyzing students academic preferences and exchange destinations, the app can offer valuable insights to universities, helping them tailor exchange programs to better meet the needs and preferences of incoming students. This not only enhances the educational experience but also strengthens the collaboration between the app and partner institutions, potentially leading to mutually beneficial outcomes. Taking into account this we can offer this information to the partner universities and get a benefit in return
+This question aligns with Type 4 as it explores how the app's data can be utilized to benefit partner universities. By analyzing students academic preferences and exchange destinations, the app can offer valuable insights to universities, helping them tailor exchange programs to better meet the needs and preferences of incoming students. This not only enhances the educational experience but also strengthens the collaboration between the app and partner institutions, potentially leading to mutually beneficial outcomes. Taking into account this we can offer this information to the partner universities and get a benefit in return
+
+**Type 5**
+"How can we analyze app usage data to enhance popular features, streamline the account creation process, and explore implementing a university rating system to strengthen collaborations?"
+
+This question combines elements of app telemetry analysis (Type 1), user experience improvement (Type 2), and considering potential feature additions (Type 3) to explore enhancing app functionality and fostering stronger partnerships with universities
 
 # VD Map
