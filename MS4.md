@@ -57,7 +57,7 @@ Alternatives:
 Solution:
 "A dedicated online community or forum specifically for exchange students could provide a reliable source of information, support and guidance. The platform could offer insights from cultral adaptation to housing options, helping the student feel more prepared and confindent about hos upcoming exange"
 
-PAS 5:
+**PAS 5:**
 
 Problem: "She is trying to find suitable accommodation in the host country during the exchange program is a major concern for the student."
 
@@ -65,7 +65,7 @@ Alternatives: "She has been browsing various accommodation websites and forums, 
 
 Solution: "A feature within the app that aggregates verified accommodation options near the host university, including reviews from previous exchange students, safety ratings, and rental prices, would streamline the housing search process and provide peace of mind."
 
-PAS 6:
+**PAS 6:**
 
 Problem: "The student is anxious about cultural differences and language barriers that she may encounter during her exchange program."
 
