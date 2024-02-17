@@ -73,6 +73,36 @@ Alternatives: "She has been relying on online articles and videos for cultural i
 
 Solution: "Incorporating a cultural preparation module into the app that offers interactive lessons, quizzes, and real-life scenarios to navigate cultural nuances and language challenges would equip the student with practical skills and confidence to adapt seamlessly to the new environment."
 
+**PAS 7:**
+
+Problem: “I need to know the results I have to have on the TOEFL English exam to be able to know which universities to apply to”
+Alternative: “Visit each available page eventually wasting time and not having a response all the time”
+
+Solution: “an interface that automatically answers with the requirements need it,based on the country I want to visit”
+
+**PAS 8:**
+
+Problem: “I want to know the start and end date of the exchange call for the universities I want to apply for”
+
+Alternative: “I constantly visit the university's foreign affairs office to get an answer 	about registration dates”
+
+Solution: “an interface that automatically answers with the requirements need it,based on the country I want to visit”
+
+**PAS 9:**
+
+Problem: "Navigating Visa Requirements is a Daunting Task for Exchange Students"
+
+Alternatives: "The student has been scouring embassy websites and legal documents, often receiving complex and confusing information. The process is time-consuming and lacks user-friendly guidance."
+
+Solution: "Integrating a Visa Assistance feature into the app that provides step-by-step guidance on visa requirements, application procedures, and necessary documentation. This streamlined approach ensures that students can easily understand and fulfill visa requirements, reducing stress and confusion."
+
+**PAS 10:**
+
+Problem: "Ensuring Health and Safety Abroad Poses a Challenge for Exchange Students"
+
+Alternatives: "The student has been researching healthcare systems and safety tips through online forums, but the information is scattered, and it's challenging to assess the reliability of various sources."
+
+Solution: "Incorporating a Health and Safety Hub within the app, offering comprehensive information on local healthcare services, emergency contacts, safety protocols, and tips for maintaining well-being abroad. This centralized resource ensures that students have reliable and relevant health and safety information at their fingertips."
 # Context Canvas
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/94a5a3ac-1c73-46a8-a4bc-d70956fa2167)
