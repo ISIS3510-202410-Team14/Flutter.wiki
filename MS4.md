@@ -103,6 +103,23 @@ Problem: "Ensuring Health and Safety Abroad Poses a Challenge for Exchange Stude
 Alternatives: "The student has been researching healthcare systems and safety tips through online forums, but the information is scattered, and it's challenging to assess the reliability of various sources."
 
 Solution: "Incorporating a Health and Safety Hub within the app, offering comprehensive information on local healthcare services, emergency contacts, safety protocols, and tips for maintaining well-being abroad. This centralized resource ensures that students have reliable and relevant health and safety information at their fingertips."
+
+
+**PAS 11:**
+
+Problem: "Cultural Integration and Social Connections Are a Concern for Exchange Students"
+
+Alternatives: "The student attempts to connect with local communities through social media and attends university events, but forming meaningful connections proves challenging, impacting their cultural integration."
+
+Solution: "Introducing a Cultural Exchange Buddy Program within the app, allowing students to connect with local counterparts or fellow exchange students for cultural exchange, language practice, and social interactions. This initiative enhances cultural integration, fosters friendships, and provides a support system for students navigating a new cultural environment."
+
+**PAS 12:**
+
+Problem: "Difficulty in Document Verification for Exchange Program Applications"
+
+Alternatives: "The student faces challenges in verifying and submitting necessary documents for the exchange application, often encountering delays and uncertainties."
+
+Solution: "Implementing a Document Verification Assistant within the app that guides students through the document submission process, checks for completeness, and ensures compliance with specific requirements. This feature aims to streamline the document verification process, reducing errors and expediting the application timeline."
 # Context Canvas
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/94a5a3ac-1c73-46a8-a4bc-d70956fa2167)
