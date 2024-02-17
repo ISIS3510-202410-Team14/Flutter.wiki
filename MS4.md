@@ -117,7 +117,7 @@ Solution: "Introducing a Cultural Exchange Buddy Program within the app, allowin
 
 Problem: "Difficulty in Document Verification for Exchange Program Applications"
 
-Alternatives: "The student faces challenges in verifying and submitting necessary documents for the exchange application, often encountering delays and uncertainties."
+Alternatives: "The student faces challenges in verifying and submitting necessary documents for the exchange application, so he go to the internationalization office or send and email to get his doubts answer. But he face delays or doesnt have time to go to the office in their attention hours."
 
 Solution: "Implementing a Document Verification Assistant within the app that guides students through the document submission process, checks for completeness, and ensures compliance with specific requirements. This feature aims to streamline the document verification process, reducing errors and expediting the application timeline."
 # Context Canvas
