@@ -11,6 +11,111 @@ The proposed solution for enhancing the internationalization university platform
 
 # Problems-Alternative-Solutions
 
+**PAS 1:**
+
+Problem: "I find it overwhelming to search and match exchange programs with my specific academic focus and personal interests."
+
+Alternatives: "I spend hours checking different university websites, consulting brochures, and trying to manually compare programs, which is really confusing and takes a lot of time."
+
+Solution: "An app that compiles and personalizes exchange program data would be perfect. It would automatically filter programs based on my preferences, showing me the best options at a glance."
+
+**PAS 2:**
+
+Problem:
+"She is not sure how to budget for her exchange semester and find it difficult to track all the potential costs involved."
+
+Alternatives:
+"She has been using a mix of spreadsheet templates and generic budgeting apps to estimate costs, but they don't cover all the unique expenses of studying abroad."
+
+Solution:
+"An app with a dedicated exchange program budget planner that includes typical costs like tuition, living expenses, and travel would make financial planning much more straightforward and reliable."
+
+**PAS 3:**
+
+Problem:
+"The student struggles to keep track of important deadlines and requirements through the exchange application process"
+
+Alternatives:
+"He relys on reminders from emails, calendar, and sticky notes, but it's challenging to stay organized and he must do it manually"
+
+Solution:
+"A platform could consolidate all deadlines, requirements, and task automatically, sending reminders that helps the student to stay on top of his application process"
+
+**PAS 4:**
+
+Problem:
+"The student feels overwhelmed by the lack of relevant information and support when preparing for his exchange experience in a new country"
+
+Alternatives:
+"He tries to contact by email the students that already went to the same university or asking his friend if they know someone that went to the country. However, the other students ignore emails from someone that they dont know or provide the student information that leaves him more confused."
+
+Solution:
+"A dedicated online community or forum specifically for exchange students could provide a reliable source of information, support and guidance. The platform could offer insights from cultral adaptation to housing options, helping the student feel more prepared and confindent about hos upcoming exange"
+
+**PAS 5:**
+
+Problem: "She is trying to find suitable accommodation in the host country during the exchange program is a major concern for the student."
+
+Alternatives: "She has been browsing various accommodation websites and forums, but it's challenging to gauge the safety, affordability, and proximity to the university."
+
+Solution: "A feature within the app that aggregates verified accommodation options near the host university, including reviews from previous exchange students, safety ratings, and rental prices, would streamline the housing search process and provide peace of mind."
+
+**PAS 6:**
+
+Problem: "The student is anxious about cultural differences and language barriers that she may encounter during her exchange program."
+
+Alternatives: "She has been relying on online articles and videos for cultural insights and language learning apps for basic communication skills, but it's difficult to assess their relevance and effectiveness."
+
+Solution: "Incorporating a cultural preparation module into the app that offers interactive lessons, quizzes, and real-life scenarios to navigate cultural nuances and language challenges would equip the student with practical skills and confidence to adapt seamlessly to the new environment."
+
+**PAS 7:**
+
+Problem: “I need to know the results I have to have on the TOEFL English exam to be able to know which universities to apply to”
+Alternative: “Visit each available page eventually wasting time and not having a response all the time”
+
+Solution: “an interface that automatically answers with the requirements need it,based on the country I want to visit”
+
+**PAS 8:**
+
+Problem: “I want to know the start and end date of the exchange call for the universities I want to apply for”
+
+Alternative: “I constantly visit the university's foreign affairs office to get an answer 	about registration dates”
+
+Solution: “an interface that automatically answers with the requirements need it,based on the country I want to visit”
+
+**PAS 9:**
+
+Problem: "Navigating Visa Requirements is a Daunting Task for Exchange Students"
+
+Alternatives: "The student has been scouring embassy websites and legal documents, often receiving complex and confusing information. The process is time-consuming and lacks user-friendly guidance."
+
+Solution: "Integrating a Visa Assistance feature into the app that provides step-by-step guidance on visa requirements, application procedures, and necessary documentation. This streamlined approach ensures that students can easily understand and fulfill visa requirements, reducing stress and confusion."
+
+**PAS 10:**
+
+Problem: "Ensuring Health and Safety Abroad Poses a Challenge for Exchange Students"
+
+Alternatives: "The student has been researching healthcare systems and safety tips through online forums, but the information is scattered, and it's challenging to assess the reliability of various sources."
+
+Solution: "Incorporating a Health and Safety Hub within the app, offering comprehensive information on local healthcare services, emergency contacts, safety protocols, and tips for maintaining well-being abroad. This centralized resource ensures that students have reliable and relevant health and safety information at their fingertips."
+
+
+**PAS 11:**
+
+Problem: "Cultural Integration and Social Connections Are a Concern for Exchange Students"
+
+Alternatives: "The student attempts to connect with local communities through social media and attends university events, but forming meaningful connections proves challenging, impacting their cultural integration."
+
+Solution: "Introducing a Cultural Exchange Buddy Program within the app, allowing students to connect with local counterparts or fellow exchange students for cultural exchange, language practice, and social interactions. This initiative enhances cultural integration, fosters friendships, and provides a support system for students navigating a new cultural environment."
+
+**PAS 12:**
+
+Problem: "Difficulty in Document Verification for Exchange Program Applications"
+
+Alternatives: "The student faces challenges in verifying and submitting necessary documents for the exchange application, so he go to the internationalization office or send and email to get his doubts answer. But he face delays or doesnt have time to go to the office in their attention hours."
+
+Solution: "Implementing a Document Verification Assistant within the app that guides students through the document submission process, checks for completeness, and ensures compliance with specific requirements. This feature aims to streamline the document verification process, reducing errors and expediting the application timeline."
+
 # Context Canvas
 
 # Personas
