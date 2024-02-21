@@ -9,5 +9,5 @@ Subgroup Flutter:
    * [MS1](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS1)
    * [MS2](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS2)
    * [MS3](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS3)
-   * [MS4](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS4
-)
+   * [MS4](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS4)
+   * [Sprint 1 - Deliverable](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/Sprint 1 - Deliverable)
