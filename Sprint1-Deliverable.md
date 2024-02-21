@@ -132,6 +132,8 @@ Solution: "Implementing a Document Verification Assistant within the app that gu
 
 This question is about the technical performance of the app. Understanding and resolving crashes and performance issues are purely technical tasks that typically concern the development team, who need to monitor and improve the app’s stability and efficiency.
 
+**Type 1 -**
+
 **Type 2 - Direct User Experience Improvement:**
 
 "Which features in the exchange program app are students using most, and how can we streamline their navigation to enhance their daily interaction with the app?"
@@ -180,10 +182,14 @@ This question belongs to type 3 because it uses external data to evaluate the po
 
 This question aligns with Type 4 as it explores how the app's data can be utilized to benefit partner universities. By analyzing students academic preferences and exchange destinations, the app can offer valuable insights to universities, helping them tailor exchange programs to better meet the needs and preferences of incoming students. This not only enhances the educational experience but also strengthens the collaboration between the app and partner institutions, potentially leading to mutually beneficial outcomes. Taking into account this we can offer this information to the partner universities and get a benefit in return
 
+**Type 4 -**
+
 **Type 5**
 "How can we analyze app usage data to enhance popular features, streamline the account creation process, and explore implementing a university rating system to strengthen collaborations?"
 
 This question combines elements of app telemetry analysis (Type 1), user experience improvement (Type 2), and considering potential feature additions (Type 3) to explore enhancing app functionality and fostering stronger partnerships with universities
+
+**Type 5 -**
 
 # VD Map
 
