@@ -118,11 +118,72 @@ Solution: "Implementing a Document Verification Assistant within the app that gu
 
 # Context Canvas
 
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/94a5a3ac-1c73-46a8-a4bc-d70956fa2167)
+
 # Personas
 
 # Empathy Maps
 
 # Bussiness Questions
+
+**Type 1 - App's Telemetry:**
+
+"How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices?"
+
+This question is about the technical performance of the app. Understanding and resolving crashes and performance issues are purely technical tasks that typically concern the development team, who need to monitor and improve the app’s stability and efficiency.
+
+**Type 2 - Direct User Experience Improvement:**
+
+"Which features in the exchange program app are students using most, and how can we streamline their navigation to enhance their daily interaction with the app?"
+
+This question directly relates to how users interact with the app on a daily basis. It aims to improve the user experience by focusing on feature utilization and navigation—critical components of daily app usage.
+
+**Type 2 - Direct User Experience Improvement:**
+
+"How can we simplify the process of searching for exanche opportunities in the app, in order to enhance the user experience?"
+
+This question directly addresses improving user experience by focusing on simplifying the search process for exchange opportunities within the app.
+
+**Type 2 - Direct User Experience Improvement:**
+
+"What are the main reasons for users abandoning the app during the account creation process, and how can we improve user retention by simplifying registration?"
+
+This question aims to enhance user experience by identifying and addressing pain points in the account creation process to improve user retention.
+
+**Type 2 - Direct User Experience Improvement:**
+
+"The map of available universities is synchronized according to the availability of exchange offers ?"
+
+This question is type 2 since with this we evaluate the interaction that the user is having with the application and also the performance it has depending on the user's requests.
+
+
+**Type 3 - Features analysis:**
+
+"Which sections of the main page are the most used by users?"
+
+This question is type 2 and type 3, firstly because we want to know the interaction that users have with the page and to also know the sections that are least used to think about ways to improve accessibility to these sections, and finally it is type 3 since based on the information obtained about the most used sections we will be able to evaluate adding new functionalities
+
+**Type 3 - Features analysis:**
+
+"What impact would implementing a student rating and review system for universities have on the platform?"
+
+This question belongs to Type 3 because it focuses on evaluating a specific feature of the application, in this case, the university ratings and reviews system. When analyzing the feasibility and impact of this feature, the need to implement it as a new feature and the benefits it could bring to the user are being evaluated.
+
+**Type 3 - Features analysis:** 
+"What are the most requested or popular functionalities in the current solutions available in the university exchange market?"
+
+This question belongs to type 3 because it uses external data to evaluate the possibility and/or decision of adding a new functionality to the application according to the popularity of a specific function managed in another solution.
+
+**Type 4 - Benefits from data:**
+
+" How can we structure the data gathered on students academic preferences, exchange destinations, and feedback to provide valuable insights to partner universities, facilitating tailored exchange programs and fostering stronger collaborations?"
+
+This question aligns with Type 4 as it explores how the app's data can be utilized to benefit partner universities. By analyzing students academic preferences and exchange destinations, the app can offer valuable insights to universities, helping them tailor exchange programs to better meet the needs and preferences of incoming students. This not only enhances the educational experience but also strengthens the collaboration between the app and partner institutions, potentially leading to mutually beneficial outcomes. Taking into account this we can offer this information to the partner universities and get a benefit in return
+
+**Type 5**
+"How can we analyze app usage data to enhance popular features, streamline the account creation process, and explore implementing a university rating system to strengthen collaborations?"
+
+This question combines elements of app telemetry analysis (Type 1), user experience improvement (Type 2), and considering potential feature additions (Type 3) to explore enhancing app functionality and fostering stronger partnerships with universities
 
 # VD Map
 
