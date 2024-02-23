@@ -195,4 +195,10 @@ This question combines elements of app telemetry analysis (Type 1), user experie
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | 1 | Using the App in Low Light Conditions | Usability, Accessibility | Sophie is using the app in the evening with low ambient light. | The app detects low light conditions. | The app automatically switches to a 'dark mode' to reduce eye strain and improve visibility. |
 
+| 3 | Ensuring Responsive Compatibility | Portability, Compatibility | 
+Juan is using the app on his Samsung tablet. | The app needs to ensure consistent performance and functionality across different devices. | The app employs development frameworks and responsive design principles to ensure seamless compatibility and consistent user experience across various device types. |
+
+
+
+
 
