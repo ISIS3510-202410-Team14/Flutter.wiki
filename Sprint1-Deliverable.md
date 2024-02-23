@@ -134,30 +134,13 @@ This question is about the technical performance of the app. Understanding and r
 
 **Type 1 -**
 
-**Type 2 - Direct User Experience Improvement:**
+**Type 2 - **
 
-"Which features in the exchange program app are students using most, and how can we streamline their navigation to enhance their daily interaction with the app?"
+**Type 2 - **
 
-This question directly relates to how users interact with the app on a daily basis. It aims to improve the user experience by focusing on feature utilization and navigation—critical components of daily app usage.
+**Type 2 - **
 
-**Type 2 - Direct User Experience Improvement:**
-
-"How can we simplify the process of searching for exanche opportunities in the app, in order to enhance the user experience?"
-
-This question directly addresses improving user experience by focusing on simplifying the search process for exchange opportunities within the app.
-
-**Type 2 - Direct User Experience Improvement:**
-
-"What are the main reasons for users abandoning the app during the account creation process, and how can we improve user retention by simplifying registration?"
-
-This question aims to enhance user experience by identifying and addressing pain points in the account creation process to improve user retention.
-
-**Type 2 - Direct User Experience Improvement:**
-
-"The map of available universities is synchronized according to the availability of exchange offers ?"
-
-This question is type 2 since with this we evaluate the interaction that the user is having with the application and also the performance it has depending on the user's requests.
-
+**Type 2 - **
 
 **Type 3 - Features analysis:**
 
