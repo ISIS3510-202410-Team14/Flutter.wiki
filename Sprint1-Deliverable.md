@@ -157,7 +157,7 @@ This question is about the technical performance of the app. Understanding and r
 
 **Type 1 -**
 
-**Type 2 - **
+**Type 2**
 
 "How many times the user has abandoned the exchange program search process before completion?"
 
