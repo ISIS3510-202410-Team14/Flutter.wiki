@@ -136,6 +136,15 @@ Solution: "Implementing a Document Verification Assistant within the app that gu
 
 # Personas
 
+![image](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/69637252/5b761565-a38f-4d72-bd27-9210d1925205)
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/a5a1d38e-62cb-4b0d-8e23-b277bc04d442)
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c51c5b82-19cb-4f86-ab4e-fb6f7727bce1)
+
+**Analytics persona**
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/3ac69ff3-063e-4163-90c8-905eac800a38)
 # Empathy Maps
 
 # Bussiness Questions
