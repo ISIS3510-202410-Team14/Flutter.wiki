@@ -201,6 +201,7 @@ This question combines elements of app telemetry analysis (Type 1), user experie
 
 
 
+
 # Quality scenarios
 
 | # | Scenario Name | Quality Attributes | App status and context | Changes in the context | System Reaction |
@@ -208,6 +209,9 @@ This question combines elements of app telemetry analysis (Type 1), user experie
 | 1 | Using the App in Low Light Conditions | Usability, Accessibility | Sophie is using the app in the evening with low ambient light. | The app detects low light conditions. | The app automatically switches to a 'dark mode' to reduce eye strain and improve visibility. |
 | 2 | Respecting User Privacy Preferences | Privacy, Security | Maria has configured her privacy settings in the app to restrict data sharing with third-party services. | The app attempts to access location data for personalized recommendations. | The app respects Maria's privacy preferences and notifies her of the location data request, seeking explicit consent before accessing her location information. If Maria declines, the app refrains from accessing her location data and adjusts its recommendation, ensuring adherence to user privacy preferences and maintaining data security. |
 | 3 | Ensuring Responsive Compatibility | Portability, Compatibility | Juan is using the app on his Samsung tablet. | The app needs to ensure consistent performance and functionality across different devices. | The app employs responsive design principles to ensure seamless compatibility and consistent user experience across various device types. |
+| 4 | Battery Optimization during Continuous App Usage | Usability, Energy Efficiency |Laura is using the application on her smartphone while traveling on a long-distance bus journey. | Laura notices her device's battery level decreasing rapidly during prolonged app usage. | The application activates a power-saving mode, minimizing background processes and reducing screen brightness to conserve battery life. Additionally, it prompts Laura with a notification suggesting she takes a break from app usage to conserve battery power. |
+| 5 | Handling Network Disruptions during Data Synchronization | Resilience, Eventual Connectivity | Alejandro is using the application on his smartphone while commuting on a TransMilenio bus with intermittent network connectivity. | The network signal weakens and eventually drops as Alejandro enters a tunnel or passes through areas with poor network coverage along the TransMilenio route, causing interruptions in data synchronization.. |The application detects the network disruption and buffers pending data synchronization tasks until Alejandro regains network connectivity upon exiting the subway tunnel. Once the network connection is restored, the application resumes data synchronization seamlessly without data loss or errors. |
+
 
 
 
