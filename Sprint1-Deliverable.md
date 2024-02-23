@@ -184,7 +184,8 @@ This question combines elements of app telemetry analysis (Type 1), user experie
 | --------- | --------- | --------- | --------- |
 | 1 | Camila uses the app's filtering feature to sort exchange programs by cost and academic relevance. | The app displays a sorted list based on the chosen filters and allows for further detailed views on selection. | Camila is at home with stable Wi-Fi, researching on her tablet for a quiet evening study session. |
 | 2 | Juan accesses the student-led forum to read about accommodation experiences in different cities. | The app loads the latest forum posts, enables Juan to interact with posts, and offers the ability to save useful threads. |  Juan is on a bus using intermittent mobile data, trying to make the most of his commute time. |
-
+| 3 | Sofia accesses the app and engages with the chatbot feature to seek guidance on her exchange program application process. | The chatbot welcomes Sofia and asks how it can assist her. Sofia types her query regarding the application deadlines and requirements. The chatbot promptly responds with a detailed breakdown of the upcoming deadlines and necessary documentation, providing links to relevant resources for further information. | Sofia is at the university with her smartphone, feeling overwhelmed by the exchange program application process. She opens the app and initiates a conversation with the chatbot, seeking clarification on the upcoming deadlines and required documents. The chatbot responds instantly, guiding Sofia through the necessary steps and offering valuable assistance to ease her concerns. |
+| 4 |  |  |  |
 
 
 # Quality scenarios
