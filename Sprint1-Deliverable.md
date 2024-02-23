@@ -150,6 +150,10 @@ This question is about the technical performance of the app. Understanding and r
 
 **Type 2 - **
 
+"How many times the user has abandoned the exchange program search process before completion?"
+
+This question helps us identify key points where users disengage during the search process, allowing us to refine the app's design and functionality to enhance user retention and improve the overall experience.
+
 **Type 2 - **
 
 **Type 2 - **
