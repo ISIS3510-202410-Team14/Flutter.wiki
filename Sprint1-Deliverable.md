@@ -9,6 +9,8 @@ The proposed solution for enhancing the internationalization university platform
 
 # Value Proposal
 
+The app offers a revolutionary approach to simplifying the process of exploring and selecting international exchange opportunities for students. With our app, students no longer need to navigate through infinite university platforms and documents. The app provides a centralized hub where students can effortlessly access comprehensive information about exchange programs, accommodations, and cultural experiences. By addressing the pain points of scattered information and overwhelming search processes, the ap stands out as the smartest way for students to discover their ideal international study opportunity. Unlike the existent platform, our app offers personalized recommendations to each student's preferences, streamlining the search process and saving valuable time. With us, students can tap into a wealth of insights and experiences shared by past exchange students in our innovative forum section, empowering them to make informed decisions about their academic and cultural journey abroad. Say goodbye to confusion and frustration, embark on an enriching exchange experience where your day truly belongs to you.
+
 # Problems-Alternative-Solutions
 
 **PAS 1:**
