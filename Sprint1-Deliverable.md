@@ -189,7 +189,7 @@ This question combines elements of app telemetry analysis (Type 1), user experie
 
 # Quality scenarios
 
-| # | Scenario Name | Quality Atrribute | App status and context | Changes in the context | System Reaction |
+| # | Scenario Name | Quality Attributes | App status and context | Changes in the context | System Reaction |
 | --------- | --------- | --------- | --------- | --------- | --------- |
 | 1 | Using the App in Low Light Conditions | Usability, Accessibility | Sophie is using the app in the evening with low ambient light. | The app detects low light conditions. | The app automatically switches to a 'dark mode' to reduce eye strain and improve visibility. |
 
