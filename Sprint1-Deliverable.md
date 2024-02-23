@@ -181,6 +181,7 @@ This question combines elements of app telemetry analysis (Type 1), user experie
 | # | User Action | System Response | Execution Context |
 | --------- | --------- | --------- | --------- |
 | 1 | Camila uses the app's filtering feature to sort exchange programs by cost and academic relevance. | The app displays a sorted list based on the chosen filters and allows for further detailed views on selection. | Camila is at home with stable Wi-Fi, researching on her tablet for a quiet evening study session. |
+| 2 | Juan accesses the student-led forum to read about accommodation experiences in different cities. | The app loads the latest forum posts, enables Juan to interact with posts, and offers the ability to save useful threads. |  Juan is on a bus using intermittent mobile data, trying to make the most of his commute time. |
 
 
 
