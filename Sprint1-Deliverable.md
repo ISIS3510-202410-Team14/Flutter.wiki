@@ -181,6 +181,10 @@ This type 2 question delves into the user's interactions with the app by inquiri
 
 **Type 2 - **
 
+By analyzing the user's preferred filters and past interactions, can the app provide personalized notifications or reminders about upcoming application deadlines or relevant events for their chosen universities?
+
+This type 2 question focuses on the user's context, taking into account their preferred filters and past interactions within the app. It involves personal information related to the user's choices and preferences. The question relies on internal data, such as the user's filter selections and interactions, and could potentially be extended with external information about application deadlines or events. The answer to this question could be presented to the user as personalized notifications or reminders within the app, assisting them by keeping them informed about crucial deadlines and events for their chosen universities. This approach aims to enhance user engagement and guide them through the exchange application process more effectively.
+
 **Type 2 - **
 
 **Type 3 - Features analysis:**
