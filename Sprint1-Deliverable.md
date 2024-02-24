@@ -188,6 +188,10 @@ This type 2 question focuses on the user's context, taking into account their pr
 
 **Type 2 - Direct user experience improvement:**
 
+Based on a user's past engagement with the app's interactive map, can the app offer personalized recommendations on universities with similar characteristics, creating a more tailored exploration experience?
+
+Explanation: This type 2 question involves the user's context by referencing their past engagement with the app's interactive map. It involves personal information related to the user's preferences in exploring universities. The question relies on internal data, such as the user's interactions with the interactive map, and could potentially be extended with external information to refine recommendations. The answer to this question could be presented to the user as a feature within the app, providing personalized recommendations on universities with similar characteristics based on their past exploration patterns. This approach aims to create a more tailored and enjoyable exploration experience for the user.
+
 **Type 3 - Features analysis:**
 
 "Which sections of the main page are the most used by users?"
