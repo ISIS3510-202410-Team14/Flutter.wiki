@@ -236,6 +236,7 @@ How can the app support users not only in their exchange program preparations bu
 This questions begins has a Type 2 focus, addressing user needs and experiences, contemplating how the app can provide support not only during exchange program preparations but also in post-exchange phases. This implies an understanding of the user's journey and context, aligning with Type 2 questions. Simultaneously, the question delves into a Type 3 analysis by considering how the app's features can be tailored or expanded to accommodate users in both pre and post-exchange scenarios, showcasing a concern for ongoing functionality and optimization. 
 
 # VD Map
+![VD MAP drawio](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/684d8912-5fa0-430e-92d4-27338643eed4)
 
 # Functional scenarios
 
