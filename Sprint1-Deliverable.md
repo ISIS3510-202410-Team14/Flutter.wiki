@@ -7,17 +7,11 @@ The proposed solution for enhancing the internationalization university platform
 
 # Revenue Model
 
-1. Partnership with the University: The app could partner with the university to become the official platform for international exchange programs. The university could pay a licensing fee or subscription fee to use the app for their students.
+In our meticulously planned solution, we strategically embrace a business-to-business (B2B) licensing model, redirecting the monetization from individual students to the universities themselves. This deliberate decision underscores our commitment to ensuring accessibility and inclusivity, allowing students to leverage the exchange platform without incurring any financial burden. Our rationale is substantiated by a thorough study conducted by the Universidad Nacional, revealing that each software licensing for a student imposes an average cost of 1,000,000 Colombian Pesos on the university.
 
-2. Freemium Model: Offer basic features of the app for free, while premium features, such as advanced search filters, personalized recommendations, and access to exclusive content, are available through a subscription or one-time purchase.
+The significance of our approach is further accentuated by the substantial market potential in Colombia. With 109 universities certified for high quality and an additional 20 private institutions meeting stringent criteria, our solution has the capacity to impact a diverse array of educational entities. These universities, already grappling with substantial annual costs, stand to benefit from our B2B model that not only addresses financial constraints but also aligns with the budgetary considerations highlighted in the study.
 
-3. Commission for a Service: The app could earn a commission for facilitating certain services, such as booking accommodations or arranging transportation for students participating in exchange programs.
-
-4. Donations: Allow users who find value in the app to make voluntary donations to support its development and maintenance.
-
-5. Data Monetization: Aggregate anonymized data collected from user interactions within the app and sell insights or analytics to the university.
-
-6. In addition to potential revenue streams such as partnerships and subscriptions, the app can generate income through advertising, including native ads seamlessly integrated into the user experience and strategically placed banner ads. These advertising opportunities provide a way to monetize the app's platform while ensuring that advertisements are relevant and non-intrusive, enhancing the overall user experience.
+By targeting this extensive pool of 129 potential clients, our B2B licensing model emerges as a solution that not only caters to the financial needs of universities but also propels our commitment to equitable access to enhanced exchange program management. Through this strategic approach, we aspire to create a positive and transformative impact on the education sector, fostering collaboration, transparency, and financial sustainability for universities and their students alike.
 
 # Value Proposal
 
