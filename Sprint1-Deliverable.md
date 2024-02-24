@@ -162,7 +162,11 @@ To see them better, they are all found at the following link: https://www.canva.
 
 This question is about the technical performance of the app. Understanding and resolving crashes and performance issues are purely technical tasks that typically concern the development team, who need to monitor and improve the app’s stability and efficiency.
 
-**Type 1 -**
+**Type 1 - App's Telemetry:**
+
+What is the average response time for the app when users access the interactive map, and does it meet the predefined goal of providing a swift and seamless experience?
+
+Evaluating the average response time for critical features, such as accessing the interactive map, is integral to assessing the exchange app's performance. This telemetry question focuses on internal data to determine if the app is meeting its predefined goal of a quick and efficient user experience. If the average response time aligns with the set goal, it indicates a positive user interaction. However, if there's a deviation, such as increased loading times, it prompts the development team to investigate and optimize the app's performance. Ensuring the app meets or exceeds response time expectations contributes to a high-quality user experience and reinforces the app's reliability for students exploring exchange opportunities.
 
 **Type 2**
 
