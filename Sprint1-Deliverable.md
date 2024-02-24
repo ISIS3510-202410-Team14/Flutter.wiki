@@ -158,7 +158,7 @@ To see them better, they are all found at the following link: https://www.canva.
 
 **Type 1 - App's Telemetry:**
 
-"How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices?"
+How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices?
 
 This question is about the technical performance of the app. Understanding and resolving crashes and performance issues are purely technical tasks that typically concern the development team, who need to monitor and improve the app’s stability and efficiency.
 
@@ -170,7 +170,7 @@ Evaluating the average response time for critical features, such as accessing th
 
 **Type 2 - Direct user experience improvement:**
 
-"How many times the user has abandoned the exchange program search process before completion?"
+How many times the user has abandoned the exchange program search process before completion?"
 
 This question helps us identify key points where users disengage during the search process, allowing us to refine the app's design and functionality to enhance user retention and improve the overall experience.
 
@@ -194,31 +194,31 @@ Explanation: This type 2 question involves the user's context by referencing the
 
 **Type 3 - Features analysis:**
 
-"Which sections of the main page are the most used by users?"
+Which sections of the main page are the most used by users?
 
 This question is type 2 and type 3, firstly because we want to know the interaction that users have with the page and to also know the sections that are least used to think about ways to improve accessibility to these sections, and finally it is type 3 since based on the information obtained about the most used sections we will be able to evaluate adding new functionalities
 
 **Type 3 - Features analysis:**
 
-"What impact would implementing a student rating and review system for universities have on the platform?"
+What impact would implementing a student rating and review system for universities have on the platform?
 
 This question belongs to Type 3 because it focuses on evaluating a specific feature of the application, in this case, the university ratings and reviews system. When analyzing the feasibility and impact of this feature, the need to implement it as a new feature and the benefits it could bring to the user are being evaluated.
 
 **Type 3 - Features analysis:** 
-"What are the most requested or popular functionalities in the current solutions available in the university exchange market?"
+What are the most requested or popular functionalities in the current solutions available in the university exchange market?
 
 This question belongs to type 3 because it uses external data to evaluate the possibility and/or decision of adding a new functionality to the application according to the popularity of a specific function managed in another solution.
 
 **Type 4 - Benefits from data:**
 
-" How can we structure the data gathered on students academic preferences, exchange destinations, and feedback to provide valuable insights to partner universities, facilitating tailored exchange programs and fostering stronger collaborations?"
+How can we structure the data gathered on students academic preferences, exchange destinations, and feedback to provide valuable insights to partner universities, facilitating tailored exchange programs and fostering stronger collaborations?
 
 This question aligns with Type 4 as it explores how the app's data can be utilized to benefit partner universities. By analyzing students academic preferences and exchange destinations, the app can offer valuable insights to universities, helping them tailor exchange programs to better meet the needs and preferences of incoming students. This not only enhances the educational experience but also strengthens the collaboration between the app and partner institutions, potentially leading to mutually beneficial outcomes. Taking into account this we can offer this information to the partner universities and get a benefit in return
 
 **Type 4 -**
 
 **Type 5**
-"How can we analyze app usage data to enhance popular features, streamline the account creation process, and explore implementing a university rating system to strengthen collaborations?"
+How can we analyze app usage data to enhance popular features, streamline the account creation process, and explore implementing a university rating system to strengthen collaborations?
 
 This question combines elements of app telemetry analysis (Type 1), user experience improvement (Type 2), and considering potential feature additions (Type 3) to explore enhancing app functionality and fostering stronger partnerships with universities
 
