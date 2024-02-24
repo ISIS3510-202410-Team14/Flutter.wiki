@@ -175,6 +175,9 @@ Evaluating the average response time for critical features, such as accessing th
 This question helps us identify key points where users disengage during the search process, allowing us to refine the app's design and functionality to enhance user retention and improve the overall experience.
 
 **Type 2 - **
+How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates?
+
+This type 2 question delves into the user's interactions with the app by inquiring about the number of universities they have favorited. It involves personal information related to the user's preferences and interests in specific universities. The question relies on internal data, specifically the user's favorited selections, and could potentially be extended with external information to enhance recommendations. The answer to this question could be presented to the user as a personalized feature, guiding them with tailored recommendations based on their favorited universities or providing updates related to those specific choices. This approach aims to enhance user engagement and satisfaction by offering a more personalized experience within the exchange app.
 
 **Type 2 - **
 
