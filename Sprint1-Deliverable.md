@@ -225,12 +225,15 @@ How can the data collected through the app be leveraged to provide valuable insi
 
 The Type 4 question focuses on optimizing profit through the app's data by exploring potential collaborations with third-party entities interested in exchange program insights. It emphasizes the strategic utilization of internal data sources, including user interactions and exchange program data, with a clear intention of monetization. The question suggests possibilities of selling or providing access to the app's data, aligning with the aim of generating revenue. Additionally, there's an implicit connection to advertising or publicity opportunities, indicating a broader perspective on potential collaborations. The proactive approach of investigating external entities beforehand highlights a strategic consideration of partners who could benefit from the app's valuable data, reinforcing the Type 4 categorization.
 
-**Type 5**
+**Type * - Type 1 - Type 2**
 How can we analyze app usage data to enhance popular features, streamline the account creation process, and explore implementing a university rating system to strengthen collaborations?
 
 This question combines elements of app telemetry analysis (Type 1), user experience improvement (Type 2), and considering potential feature additions (Type 3) to explore enhancing app functionality and fostering stronger partnerships with universities
 
-**Type 5 -**
+**Type * - Type 2 - Type 3**
+How can the app support users not only in their exchange program preparations but also in post-exchange phases, fostering a long-term connection and serving as a valuable resource for alumni?
+
+This questions begins has a Type 2 focus, addressing user needs and experiences, contemplating how the app can provide support not only during exchange program preparations but also in post-exchange phases. This implies an understanding of the user's journey and context, aligning with Type 2 questions. Simultaneously, the question delves into a Type 3 analysis by considering how the app's features can be tailored or expanded to accommodate users in both pre and post-exchange scenarios, showcasing a concern for ongoing functionality and optimization. 
 
 # VD Map
 
