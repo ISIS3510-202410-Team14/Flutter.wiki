@@ -141,6 +141,19 @@ Solution: "Implementing a Document Verification Assistant within the app that gu
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/3ac69ff3-063e-4163-90c8-905eac800a38)
 # Empathy Maps
 
+To see them better, they are all found at the following link: https://www.canva.com/design/DAF8HnlQlek/wz5rycS5h6XsVi27l5girQ/edit?utm_content=DAF8HnlQlek&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+![Juan Empathy Map](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/38f95b91-7b21-4597-91db-c97905b870c7)
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/60239401/75eda8b7-34f5-47b1-98b5-1138ef14c9f0)
+
+![image](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/69637252/5b59cf7d-2a0f-46f9-9064-19b071105aa3)
+
+![Tomas Empathy Map](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/979b2049-eb8f-49a4-a019-d66e19d62d6d)
+
+
+<img width="889" alt="Captura de pantalla 2024-02-10 a la(s) 12 04 20 a  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/aa5db5f7-32a7-48e0-8ea8-361c498bdec7">
+
 # Bussiness Questions
 
 **Type 1 - App's Telemetry:**
