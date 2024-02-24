@@ -168,25 +168,25 @@ What is the average response time for the app when users access the interactive 
 
 Evaluating the average response time for critical features, such as accessing the interactive map, is integral to assessing the exchange app's performance. This telemetry question focuses on internal data to determine if the app is meeting its predefined goal of a quick and efficient user experience. If the average response time aligns with the set goal, it indicates a positive user interaction. However, if there's a deviation, such as increased loading times, it prompts the development team to investigate and optimize the app's performance. Ensuring the app meets or exceeds response time expectations contributes to a high-quality user experience and reinforces the app's reliability for students exploring exchange opportunities.
 
-**Type 2 - Direct Users Improvement Experience: **
+**Type 2 - Direct user experience improvement:**
 
 "How many times the user has abandoned the exchange program search process before completion?"
 
 This question helps us identify key points where users disengage during the search process, allowing us to refine the app's design and functionality to enhance user retention and improve the overall experience.
 
-**Type 2 - Direct Users Improvement Experience: **
+**Type 2 - Direct user experience improvement:**
 
 How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates?
 
 This type 2 question delves into the user's interactions with the app by inquiring about the number of universities they have favorited. It involves personal information related to the user's preferences and interests in specific universities. The question relies on internal data, specifically the user's favorited selections, and could potentially be extended with external information to enhance recommendations. The answer to this question could be presented to the user as a personalized feature, guiding them with tailored recommendations based on their favorited universities or providing updates related to those specific choices. This approach aims to enhance user engagement and satisfaction by offering a more personalized experience within the exchange app.
 
-**Type 2 - Direct Users Improvement Experience: **
+**Type 2 - Direct user experience improvement:**
 
 By analyzing the user's preferred filters and past interactions, can the app provide personalized notifications or reminders about upcoming application deadlines or relevant events for their chosen universities?
 
 This type 2 question focuses on the user's context, taking into account their preferred filters and past interactions within the app. It involves personal information related to the user's choices and preferences. The question relies on internal data, such as the user's filter selections and interactions, and could potentially be extended with external information about application deadlines or events. The answer to this question could be presented to the user as personalized notifications or reminders within the app, assisting them by keeping them informed about crucial deadlines and events for their chosen universities. This approach aims to enhance user engagement and guide them through the exchange application process more effectively.
 
-**Type 2 - Direct Users Improvement Experience: **
+**Type 2 - Direct user experience improvement:**
 
 **Type 3 - Features analysis:**
 
