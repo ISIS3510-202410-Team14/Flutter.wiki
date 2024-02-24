@@ -209,6 +209,11 @@ What are the most requested or popular functionalities in the current solutions 
 
 This question belongs to type 3 because it uses external data to evaluate the possibility and/or decision of adding a new functionality to the application according to the popularity of a specific function managed in another solution.
 
+**Type 3 - Features analysis:** 
+Which specific functionalities related to the interactive map, such as university comparisons, filtering options, or favorites management, are experiencing lower-than-desired weekly engagement ?
+
+This type 3 question zooms in on functionalities related to the interactive map within the app. It involves an analysis of user engagement with specific features, considering the frequency of use. The question integrates internal data on user interactions with the interactive map. The goal is to identify specific map-related functionalities that may need adjustment or improvement based on user preferences. The answer to this question may influence decisions on refining these functionalities to enhance overall user satisfaction and maintain competitiveness in the market.
+
 **Type 4 - Benefits from data:**
 
 How can we structure the data gathered on students academic preferences, exchange destinations, and feedback to provide valuable insights to partner universities, facilitating tailored exchange programs and fostering stronger collaborations?
