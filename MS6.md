@@ -2,12 +2,12 @@
 
 
 # UI/UX design
- * Colour palette and its rationale
+ * **Colour palette and its rationale**
 
- * Fonts
+ * **Fonts**
 
- * Icons and Images
+ * **Icons and Images**
 
- * UI prototype
+ * **UI prototype**
 
- * Navigational patterns
+ * **Navigational patterns**
