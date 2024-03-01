@@ -11,3 +11,7 @@ Subgroup Flutter:
    * [MS3](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS3)
    * [MS4](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS4)
    * [Sprint 1 - Deliverable](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/Sprint1-Deliverable)
+
+2. Sprint 2 
+   * [MS6](https://github.com/ISIS3510-202410-Team14/Flutter/wiki/MS6)
+ 
