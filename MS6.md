@@ -28,4 +28,5 @@ Poppins and Roboto
 
 
  * **Navigational patterns**
-![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/0837a708-84b4-4db3-be70-deb4a49ad1d8)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c657c1af-4e13-4ad2-832f-97c185004958)
+
