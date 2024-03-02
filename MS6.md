@@ -5,10 +5,26 @@ This innovative app redefines the internationalization university platform by sy
 # UI/UX design
  * **Colour palette and its rationale**
 
+The choice of an orange and white color palette for the exchange app is strategically made to evoke specific emotional and psychological responses, aligning with the app's goals and enhancing user experience. Orange is often associated with energy, enthusiasm, and creativity. In the context of the app, this vibrant color can create a sense of excitement and motivation, encouraging users to explore opportunities with a positive mindset. Additionally, orange is known to stimulate mental activity, which can be beneficial for decision-making processes related to university choices. Complemented by a clean and neutral white, the color scheme promotes clarity, simplicity, and a modern aesthetic. White signifies purity, simplicity, and transparency, aligning with the app's commitment to providing clear and unbiased information. The combination of orange and white creates a visually appealing interface that is not only engaging but also conducive to a focused and user-friendly experience, contributing to the overall success and usability of the exchange app.
+
  * **Fonts**
+
+Poppins and Roboto
 
  * **Icons and Images**
 
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/86df198c-f881-4ec0-8c99-a5437c10aa7b)
+
+
  * **UI prototype**
+Login
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/983d2bc6-33b7-4704-8efe-59098d987f84)
+Home
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/7c02c878-44d6-4ae9-8560-6992bc2ecec7)
+Map and filters
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5f7e23ea-bc45-44d9-8777-deefcaa74037)
+University Info
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5608ed82-5151-4063-ba29-8fed4dd397bd)
+
 
  * **Navigational patterns**
