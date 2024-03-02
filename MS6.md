@@ -17,14 +17,15 @@ Poppins and Roboto
 
 
  * **UI prototype**
-* Login
+# Login
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/983d2bc6-33b7-4704-8efe-59098d987f84)
-* Home
+# Home
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/7c02c878-44d6-4ae9-8560-6992bc2ecec7)
-* Map and filters
+# Map and filters
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5f7e23ea-bc45-44d9-8777-deefcaa74037)
-* University Info
+# University Info
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5608ed82-5151-4063-ba29-8fed4dd397bd)
 
 
  * **Navigational patterns**
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/0837a708-84b4-4db3-be70-deb4a49ad1d8)
