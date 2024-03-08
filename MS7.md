@@ -17,6 +17,13 @@ The choice of Poppins and Roboto fonts for the exchange application is based on 
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/86df198c-f881-4ec0-8c99-a5437c10aa7b)
 
+First of all, we have the home icon, which allows us to return to the main view of the application. This design was chosen for its simplicity and modernity, allowing the user to intuitively recognize its function and giving the application a continuation of clarity, simplicity and modern aesthetics.
+
+Sencondly, The location icon serves as a gateway to access the map of universities and their associated filters within the application. Its selection was based on simplicity and recognizability, ensuring ease of use for the user. Additionally, the icon's popularity and widespread recognition contribute to its suitability for the app's interface. By maintaining a white color against an orange background transparency, we uphold the application's commitment to simplicity and clarity, ensuring a cohesive visual experience for users.
+
+In third place, The documents icon facilitates the application process for exchanges by allowing users to upload necessary documents for each specific case. Its selection was based on ease of recognition and intuitive functionality from the user's perspective. Maintaining a white color over an orange background promotes ease of navigation and ensures clarity in the provided functionalities. This design choice aims to streamline the user experience and make the application's features easily accessible.
+
+Finally, we have the classic user or profile icon, which allows access to the user's basic settings and all their personal information that they have provided to the application. This icon was selected for its simplicity and since it is part of such a basic function, we know that it is present in many other applications so its functionality is almost obvious to the user.
 
 
 ![Icons](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/fa25ee5a-8e88-454a-ace1-66d8692392de)
