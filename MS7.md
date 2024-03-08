@@ -13,9 +13,13 @@ Poppins and Roboto
 
 The choice of Poppins and Roboto fonts for the exchange application is based on several key factors that enhance the user experience. Firstly, both fonts are widely recognized for their readability and versatility across a variety of devices and screen sizes. This ensures a consistent and pleasant experience for users, regardless of the device they use. Additionally, Poppins and Roboto feature a modern and clean aesthetic that aligns perfectly with the application's image, conveying a sense of professionalism and reliability. Their clean and minimalist design complements the user interface, facilitating the reading and understanding of content. Furthermore, the combination of these two fonts offers a balance between the elegance of Poppins and the clarity of Roboto, creating a harmonious and appealing reading experience for users.
 
- * **Icons and Images**
+ * **Icons and its rationale**
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/86df198c-f881-4ec0-8c99-a5437c10aa7b)
+
+
+
+![Icons](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/fa25ee5a-8e88-454a-ace1-66d8692392de)
 
 
  * **UI prototype**
