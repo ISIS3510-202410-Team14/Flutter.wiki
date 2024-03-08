@@ -7,9 +7,11 @@ This innovative app redefines the internationalization university platform by sy
 
 The choice of an orange and white color palette for the exchange app is strategically made to evoke specific emotional and psychological responses, aligning with the app's goals and enhancing user experience. Orange is often associated with energy, enthusiasm, and creativity. In the context of the app, this vibrant color can create a sense of excitement and motivation, encouraging users to explore opportunities with a positive mindset. Additionally, orange is known to stimulate mental activity, which can be beneficial for decision-making processes related to university choices. Complemented by a clean and neutral white, the color scheme promotes clarity, simplicity, and a modern aesthetic. White signifies purity, simplicity, and transparency, aligning with the app's commitment to providing clear and unbiased information. The combination of orange and white creates a visually appealing interface that is not only engaging but also conducive to a focused and user-friendly experience, contributing to the overall success and usability of the exchange app.
 
- * **Fonts**
+ * **Fonts and its rationale**
 
 Poppins and Roboto
+
+The choice of Poppins and Roboto fonts for the exchange application is based on several key factors that enhance the user experience. Firstly, both fonts are widely recognized for their readability and versatility across a variety of devices and screen sizes. This ensures a consistent and pleasant experience for users, regardless of the device they use. Additionally, Poppins and Roboto feature a modern and clean aesthetic that aligns perfectly with the application's image, conveying a sense of professionalism and reliability. Their clean and minimalist design complements the user interface, facilitating the reading and understanding of content. Furthermore, the combination of these two fonts offers a balance between the elegance of Poppins and the clarity of Roboto, creating a harmonious and appealing reading experience for users.
 
  * **Icons and Images**
 
