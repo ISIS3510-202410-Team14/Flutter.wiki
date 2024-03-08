@@ -23,11 +23,17 @@ Secondly, The location icon serves as a gateway to access the map of universitie
 
 In third place, The documents icon facilitates the application process for exchanges by allowing users to upload necessary documents for each specific case. Its selection was based on ease of recognition and intuitive functionality from the user's perspective. Maintaining a white color over an orange background promotes ease of navigation and ensures clarity in the provided functionalities. This design choice aims to streamline the user experience and make the application's features easily accessible.
 
-Finally, we have the classic user or profile icon, which allows access to the user's basic settings and all their personal information that they have provided to the application. This icon was selected for its simplicity and since it is part of such a basic function, we know that it is present in many other applications so its functionality is almost obvious to the user.
+Finally, we have the icon of a person, which allows the user to access the forum of experiences of former exchange students. This icon was chosen for its simplicity and the possibility for the user to intuitively understand its functionality. This closes the main bar of functions offered by the application.
 
 
 ![Icons](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/fa25ee5a-8e88-454a-ace1-66d8692392de)
 
+This is the other section of icons, found when opening a university in detail.
+The first icon allows the user to access basic information about the university related to the exchange, having a simple form and accompanied by text, allowing easy recognition of the options.
+
+The second icon allows access to the requirements to apply for the exchange of that university, it is a classic document design and accompanied by text again, it allows easy visualization and encounter for the user.
+
+Finally, the third icon is the modern representation of a world globe, this was selected together with its "internationalization" text to offer the user the possibility of visiting the official website of the university in search of much more specific information about its infrastructure. and else. This icon was selected because it communicates a way of going beyond and therefore symbolizes the world.
 
  * **UI prototype**
 # Login
