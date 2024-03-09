@@ -35,6 +35,22 @@ The second icon allows access to the requirements to apply for the exchange of t
 
 Finally, the third icon is the modern representation of a world globe, this was selected together with its "internationalization" text to offer the user the possibility of visiting the official website of the university in search of much more specific information about its infrastructure. and else. This icon was selected because it communicates a way of going beyond and therefore symbolizes the world.
 
+ * **Images and Ilustrations with their rationale**
+
+For this section, the images selected for the application basically consist of photographs of each of the universities that offer exchanges within the Uniandes ecosystem, mainly showing the campus of each of the universities and details of their infrastructure.
+
+![universidad](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/8d0e00b2-e100-4f17-9d49-74a55f611bee)
+
+In the case of illustrations, the most important within the application is the map, in this case it is a world map that, based on colors, allows you to filter possible exchanges by country or by user requirements. This was chosen for its minimalist design but with great clarity of each of the areas of the world.
+
+![mapa](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/bd4ff5f4-0312-4964-9d02-3c02bd28b469)
+
+The other two selected are on the home screens and first consist of the application logo which is a simple mix between a globe and some airplanes, symbolizing the main theme of the exchanges with a simple allusion.
+The other is also an image of a traveler in a distant landscape, allowing the user to be invited to explore the application with the different exchange destinations offered, either by recommendation or by their own exploration.
+
+![logo](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/8e301e9f-2a7f-4e45-b017-003e969e2459)
+![viajero](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/964b192d-6d46-4157-9aa1-38d01f32f4ea)
+
  * **UI prototype**
 # Login
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/983d2bc6-33b7-4704-8efe-59098d987f84)
