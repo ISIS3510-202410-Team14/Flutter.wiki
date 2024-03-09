@@ -92,12 +92,12 @@ The Favorites screen is a simple page displaying all the universities marked as 
 # Chatbot Screen
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/84b48534-9da4-4ccc-95e4-9d738a2bfb41)
 
+Here, users can interact with the Chatbot, an exchange assistant designed to provide information. Users can inquire about the universities that offer international experience for students in specific countries or request summaries of forum discussions on particular topics. from this view the user can navigate back with the main buttons of the application.
+
 # Forum Screen
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/c763b24d-f393-4a69-8b7b-513812550c66)
 
-
-
-
+In this section, users can explore a repository of exchange experiences and recommendations shared by other students that allready made an international exchange. Users can search for posts about specific preferences, such as a particular country or topic. Sort posts by newest or most popular to stay updated with the latest discussions. Users can also engage with the community by asking questions or sharing insights. For more assistance, users can transition to the Chatbot view.
 
  * **Navigational patterns**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c657c1af-4e13-4ad2-832f-97c185004958)
