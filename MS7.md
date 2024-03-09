@@ -42,6 +42,10 @@ The second icon allows access to the requirements to apply for the exchange of t
 
 Finally, the third icon is the modern representation of a world globe, this was selected together with its "internationalization" text to offer the user the possibility of visiting the official website of the university in search of much more specific information about its infrastructure. and else. This icon was selected because it communicates a way of going beyond and therefore symbolizes the world.
 
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/950fda01-1d39-4542-8e85-970451d78208)
+
+We also add icons refering to each contry flag in order to give the user visual fast information, so he doesnt have to read that much but directly search a country flag
+
  * **Images and Ilustrations with their rationale**
 
 ![universidad](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/8d0e00b2-e100-4f17-9d49-74a55f611bee)
