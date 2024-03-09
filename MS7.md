@@ -25,7 +25,6 @@ In third place, The documents icon facilitates the application process for excha
 
 Finally, we have the icon of a person, which allows the user to access the forum of experiences of former exchange students. This icon was chosen for its simplicity and the possibility for the user to intuitively understand its functionality. This closes the main bar of functions offered by the application.
 
-
 ![Icons](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/fa25ee5a-8e88-454a-ace1-66d8692392de)
 
 This is the other section of icons, found when opening a university in detail.
@@ -37,23 +36,34 @@ Finally, the third icon is the modern representation of a world globe, this was 
 
  * **Images and Ilustrations with their rationale**
 
-For this section, the images selected for the application basically consist of photographs of each of the universities that offer exchanges within the Uniandes ecosystem, mainly showing the campus of each of the universities and details of their infrastructure.
-
 ![universidad](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/8d0e00b2-e100-4f17-9d49-74a55f611bee)
 
-In the case of illustrations, the most important within the application is the map, in this case it is a world map that, based on colors, allows you to filter possible exchanges by country or by user requirements. This was chosen for its minimalist design but with great clarity of each of the areas of the world.
+For this section, the images selected for the application basically consist of photographs of each of the universities that offer exchanges within the Uniandes ecosystem, mainly showing the campus of each of the universities and details of their infrastructure.
 
 ![mapa](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/bd4ff5f4-0312-4964-9d02-3c02bd28b469)
 
-The other two selected are on the home screens and first consist of the application logo which is a simple mix between a globe and some airplanes, symbolizing the main theme of the exchanges with a simple allusion.
-The other is also an image of a traveler in a distant landscape, allowing the user to be invited to explore the application with the different exchange destinations offered, either by recommendation or by their own exploration.
+In the case of illustrations, the most important within the application is the map, in this case it is a world map that, based on colors, allows you to filter possible exchanges by country or by user requirements. This was chosen for its minimalist design but with great clarity of each of the areas of the world.
 
 ![logo](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/8e301e9f-2a7f-4e45-b017-003e969e2459)
 ![viajero](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/964b192d-6d46-4157-9aa1-38d01f32f4ea)
 
+The other two selected are on the home screens and first consist of the application logo which is a simple mix between a globe and some airplanes, symbolizing the main theme of the exchanges with a simple allusion.
+The other is also an image of a traveler in a distant landscape, allowing the user to be invited to explore the application with the different exchange destinations offered, either by recommendation or by their own exploration.
+
  * **UI prototype**
 # Login
+
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/983d2bc6-33b7-4704-8efe-59098d987f84)
+
+This first group of views is made up of four screens referring to the entire Login aspect.
+
+The first screen would be the home screen when opening the application, this is intended to present the logo and the name of the application and also introduce the color palette immediately to the user.
+
+On the second screen we find the welcome to the user, giving them a brief invitation to explore the application and also the different destinations that they can access if they remain motivated with their exchange. Here you are offered two options, the first is to access a personalized recommendation by completing a form with some data, this is seen in depth on screen four. The second option gives the user the option to explore on their own and allows them to go directly to the main menu of the application to look at universities and countries.
+
+On the third screen, we have the official user registration form, here the basic information of name, email and password is requested so that the user can access the application and the data that is saved about its exchange within the same.
+
+On the fourth screen, we find the basic settings of a profile, in this case beyond the first and last name, the user is asked for information such as their PGA and if they have an English certificate, this in order to apply the recommendations filter and offer you universities to which you can apply with your own characteristics.
 # Home
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/7c02c878-44d6-4ae9-8560-6992bc2ecec7)
 # Map and filters
