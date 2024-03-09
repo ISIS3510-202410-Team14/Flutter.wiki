@@ -106,6 +106,21 @@ Here, users can interact with the Chatbot, an exchange assistant designed to pro
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/c763b24d-f393-4a69-8b7b-513812550c66)
 
 In this section, users can explore a repository of exchange experiences and recommendations shared by other students that allready made an international exchange. Users can search for posts about specific preferences, such as a particular country or topic. Sort posts by newest or most popular to stay updated with the latest discussions. Users can also engage with the community by asking questions or sharing insights. For more assistance, users can transition to the Chatbot view.
+# Application Screen
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/25d54797-4f9d-4454-a4c5-adc80c25c8fb)
+
+On this screen, users have the capability to upload their application documents essential for initiating the exchange process. This functionality empowers them to seamlessly apply for an exchange opportunity by submitting the required documents through the platform. The user-friendly interface ensures a straightforward document upload process, streamlining the application procedure and enhancing the overall accessibility and convenience for individuals seeking international exchange experiences.
+
+# Search by country
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/2bf979e8-1bb1-4063-8ee5-0f40f45fd5b2)
+
+In this view, students have the ability to conduct a search based on countries. This feature allows users to explore exchange opportunities specific to a particular country, streamlining the search process and providing a focused view of available programs and universities. The user-friendly interface ensures an efficient and straightforward country-based search, empowering students to discover and evaluate potential international exchange options tailored to their preferences and academic goals.
+
+#Country Information
+
+Upon selecting a country in this view, students gain the ability to explore detailed information about universities, budget considerations, and additional relevant details. This feature allows users to delve deeper into the available options within the chosen country, providing a comprehensive overview of the universities, associated costs, and other pertinent information. The user-friendly design ensures a seamless transition, enabling students to make informed decisions by accessing valuable insights about each university and considering budgetary factors, thereby enhancing their overall experience in navigating international exchange 
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/bdc8105a-cb62-4e90-b544-fc53393aa666)
 
  * **Navigational patterns**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c657c1af-4e13-4ad2-832f-97c185004958)
