@@ -88,6 +88,17 @@ The second option called requirements takes us to the second screen shown, where
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/09301530-2830-4c43-a59f-ff6cabd9237f)
 
 The Favorites screen is a simple page displaying all the universities marked as favorites by the user. Identified by a star icon, it symbolizes a selected favorite university. Clicking anywhere on a university card takes the user to the detailed University Info screen. This screen maintains the app's bottom menu for easy navigation, ensuring a straightforward and user-friendly experience
+
+# Chatbot Screen
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/84b48534-9da4-4ccc-95e4-9d738a2bfb41)
+
+#Forum Screen
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/1086402d-99e5-45ca-ab64-845b791c5697)
+
+
+
+
+
  * **Navigational patterns**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c657c1af-4e13-4ad2-832f-97c185004958)
 
