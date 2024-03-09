@@ -84,10 +84,10 @@ The next section of screens was named University Info and basically consists of 
 
 The second option called requirements takes us to the second screen shown, where we have a checklist of those specific requirements that the university requires to apply for its exchange program, this is done in order to give the user a quick possibility to know if they meet with them and be able to start the application process.
 
-# Favorites
+# Favorites Screen 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/09301530-2830-4c43-a59f-ff6cabd9237f)
 
-
+The Favorites screen is a simple page displaying all the universities marked as favorites by the user. Identified by a star icon, it symbolizes a selected favorite university. Clicking anywhere on a university card takes the user to the detailed University Info screen. This screen maintains the app's bottom menu for easy navigation, ensuring a straightforward and user-friendly experience
  * **Navigational patterns**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c657c1af-4e13-4ad2-832f-97c185004958)
 
