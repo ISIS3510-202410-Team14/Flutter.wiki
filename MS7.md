@@ -93,7 +93,7 @@ The Favorites screen is a simple page displaying all the universities marked as 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/84b48534-9da4-4ccc-95e4-9d738a2bfb41)
 
 # Forum Screen
-![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/1086402d-99e5-45ca-ab64-845b791c5697)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/c763b24d-f393-4a69-8b7b-513812550c66)
 
 
 
