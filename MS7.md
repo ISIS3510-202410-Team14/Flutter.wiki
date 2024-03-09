@@ -64,11 +64,16 @@ On the second screen we find the welcome to the user, giving them a brief invita
 On the third screen, we have the official user registration form, here the basic information of name, email and password is requested so that the user can access the application and the data that is saved about its exchange within the same.
 
 On the fourth screen, we find the basic settings of a profile, in this case beyond the first and last name, the user is asked for information such as their PGA and if they have an English certificate, this in order to apply the recommendations filter and offer you universities to which you can apply with your own characteristics.
+
 # Home
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/7c02c878-44d6-4ae9-8560-6992bc2ecec7)
+
+This Home screen is the main view of the application, here we find access to all the functionalities of the application, from configuring our profile to uploading documents to apply for an exchange. On this screen we find a search bar at the top that allows you to search for a specific university or country. Likewise, we can see that the main places that offer exchanges are shown and from the middle down we have the ranking of universities, allowing the user to filter them by popularity, recommendations, most views, among others. At the end of this screen are the four main buttons to go to the map, upload documents or the internalization experiences forum
 # Map and filters
+
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5f7e23ea-bc45-44d9-8777-deefcaa74037)
 # University Info
+
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5608ed82-5151-4063-ba29-8fed4dd397bd)
 
 
