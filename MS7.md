@@ -84,6 +84,10 @@ The next section of screens was named University Info and basically consists of 
 
 The second option called requirements takes us to the second screen shown, where we have a checklist of those specific requirements that the university requires to apply for its exchange program, this is done in order to give the user a quick possibility to know if they meet with them and be able to start the application process.
 
+# Favorites
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/09301530-2830-4c43-a59f-ff6cabd9237f)
+
+
  * **Navigational patterns**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c657c1af-4e13-4ad2-832f-97c185004958)
 
