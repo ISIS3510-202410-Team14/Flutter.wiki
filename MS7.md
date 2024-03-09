@@ -72,9 +72,14 @@ This Home screen is the main view of the application, here we find access to all
 # Map and filters
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5f7e23ea-bc45-44d9-8777-deefcaa74037)
+
+The next section of screens was named Map and filters, it is accessed through the location icon in the lower menu.
+In the case of the first screen, we find the map display to which filters can be assigned and its colors will change according to the characteristics entered by the user. Likewise, when you click on the search bar, the second screen will be displayed where you can enter other types of filters such as the country, the region, the level of studies you are looking for, among others. These are requested as a form and the user has the possibility of applying them or resetting the map with zero filters.
+
 # University Info
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5608ed82-5151-4063-ba29-8fed4dd397bd)
+
 
 
  * **Navigational patterns**
