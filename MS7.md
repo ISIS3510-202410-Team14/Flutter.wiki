@@ -80,7 +80,9 @@ In the case of the first screen, we find the map display to which filters can be
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5608ed82-5151-4063-ba29-8fed4dd397bd)
 
+The next section of screens was named University Info and basically consists of displaying the details of a university selected by the user. In this case we have the University of Melbourne and as you can see we have three options below the image. First of all, we have univeristy info which basically consists of the basic information that the university offers, what program is being offered, what is the academic program they manage, the fees and additional content that may be relevant to the user.
 
+The second option called requirements takes us to the second screen shown, where we have a checklist of those specific requirements that the university requires to apply for its exchange program, this is done in order to give the user a quick possibility to know if they meet with them and be able to start the application process.
 
  * **Navigational patterns**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c657c1af-4e13-4ad2-832f-97c185004958)
