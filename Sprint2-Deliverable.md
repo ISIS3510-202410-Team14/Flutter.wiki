@@ -12,7 +12,7 @@ Business Questions A Implementar:
 
 This question aims to identify and address any technical issues impacting user experience. By understanding the frequency and conditions of crashes or slowdowns, we can prioritize bug fixes and performance improvements. This is crucial for ensuring a smooth and reliable experience for students, fostering trust and satisfaction with our app.
 
-- What is the average response time for the app when users access universities through home, and does it meet the predefined goal of providing a swift and seamless experience? - Juan Lora (Luis Angel)
+- What is the average response time for the app when users access universities through home, and does it meet the predefined goal of providing a swift and seamless experience? - Juan Lora 
 
 Measuring the average response time helps assess the app's efficiency. The goal is to ensure that the app provides quick access to university information, which is essential for a good user experience. If response times are longer than desired, we might need to optimize our server or app performance to meet our speed goals.
 
