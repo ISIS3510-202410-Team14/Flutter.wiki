@@ -61,11 +61,14 @@ The app can feature a context-aware dark mode, which switches the app's theme to
 
 **Smart Features Functionality:**
 
-
+Rather than analyzing extensive browsing history, this functionality could simply ask students to select their interests from a list of options and then immediately display exchange programs that match those interests. This is a user-driven approach that doesn't require predictive analytics but still personalizes the search experience.
 
 **User Authentication Functionality:**
 
 For enhanced security and convenience, the app uses Firebase Authentication on Android to seamlessly integrate with Google accounts. Offering a robust authentication system while catering to the nuances of each platform.
 
 **Functionality Using External Services:**
+
+This feature could connect to an external API that cross-references a student’s GPA and area of study with a database of exchange programs to quickly indicate which programs the student is eligible for. It’s a straightforward check against set criteria, providing immediate results without any complex computations.
+
 
