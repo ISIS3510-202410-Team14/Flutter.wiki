@@ -42,7 +42,7 @@ This question aims to identify the most valued aspects of the University view. U
 
 Diagrama en proceso....
 
-The client-server architecture is fundamental to this application, as it provides a clear separation between the frontend (client) that students use to search and compare exchange programs, and the backend (server) which manages the data of universities and programs. This not only makes the application more scalable and easier to maintain, but it also ensures that students have real-time access to the most up-to-date information without the burden of processing or storing large volumes of data on their devices.
+**Client-server** architecture is fundamental to this application, as it provides a clear separation between the frontend (client) that students use to search and compare exchange programs, and the backend (server) which manages the data of universities and programs. This not only makes the application more scalable and easier to maintain, but it also ensures that students have real-time access to the most up-to-date information without the burden of processing or storing large volumes of data on their devices.
 
 The MVVM architecture (Model-View-ViewModel) is ideally suited for developing the client side of the application. Within MVVM, the Model represents the exchange programs and university data, the View is the interface where students interact with the application, and the ViewModel acts as a bridge between the Model and View, handling presentation logic. This separation facilitates state management and data presentation, which is crucial for showing students a simple and clear comparison of the exchange program requirements.
 
