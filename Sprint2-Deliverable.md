@@ -38,5 +38,15 @@ This question aims to identify the most valued aspects of the University view. U
 
 # Architectural Design (AD)
 
+<img width="1017" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/9b0f0bfb-f7d2-43f3-ad9b-0361c53b45ad">
+
+Diagrama en proceso....
+
+The client-server architecture is fundamental to this application, as it provides a clear separation between the frontend (client) that students use to search and compare exchange programs, and the backend (server) which manages the data of universities and programs. This not only makes the application more scalable and easier to maintain, but it also ensures that students have real-time access to the most up-to-date information without the burden of processing or storing large volumes of data on their devices.
+
+The MVVM architecture (Model-View-ViewModel) is ideally suited for developing the client side of the application. Within MVVM, the Model represents the exchange programs and university data, the View is the interface where students interact with the application, and the ViewModel acts as a bridge between the Model and View, handling presentation logic. This separation facilitates state management and data presentation, which is crucial for showing students a simple and clear comparison of the exchange program requirements.
+
+The factory pattern for the Requirement class is justified by the need to create instances of requirements that can vary greatly between different programs and universities. This factory encapsulates the complexity of instantiating Requirement objects with their specific dependencies and business rules. For example, some programs might require a certain language level or academic credits that others do not. Using a factory allows handling this complexity gracefully, keeping the code clean, modular, and easy to extend.
+
 # List of implemented features
 
