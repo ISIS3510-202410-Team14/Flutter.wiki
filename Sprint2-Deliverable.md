@@ -54,15 +54,18 @@ Diagrama en proceso....
 
 The app can feature a context-aware dark mode, which switches the app's theme to dark or light based on the local time of the device. This ensures that late-night browsing is comfortable on the eyes, which is particularly beneficial for students who might be searching for exchange program information during various hours, especially in different time zones.
 
+**Functionality that answers type 2 questions:**
+
+
+**Functionality that uses at least one sensor:**
+
 **Smart Features Functionality:**
 
-Utilizing predictive analytics, the app can analyze a student's browsing history, preferred university choices, and program requirements to suggest personalized exchange opportunities. This machine learning-driven recommendation engine can help students find programs they are more likely to qualify for and be interested in, streamlining the decision-making process.
+
 
 **User Authentication Functionality:**
 
-For enhanced security and convenience, the app uses Firebase Authentication on Android to seamlessly integrate with Google accounts. For iOS, a secure and unstructured Mongo database is employed to manage user credentials, offering a robust authentication system while catering to the nuances of each platform.
+For enhanced security and convenience, the app uses Firebase Authentication on Android to seamlessly integrate with Google accounts. Offering a robust authentication system while catering to the nuances of each platform.
 
 **Functionality Using External Services:**
-
-By connecting to an external API, the app can offer students a 'match predictor' functionality. This service could take into account a student’s academic credentials, language proficiency, and desired destinations, then run it against a database of exchange programs to predict matches with high acceptance probabilities. This not only utilizes powerful backend computation but also offers a valuable tool for students planning their exchange journey.
 
