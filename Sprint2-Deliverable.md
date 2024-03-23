@@ -89,11 +89,11 @@ The app will have a simple counter that increases every time a user starts looki
 
 **Functionality that uses at least one sensor:**
 
-The app taps into the phone's ambient light sensor. If you step into bright sunlight or a dim room while browsing exchange programs, the app auto-adjusts your screen brightness, making it easy on your eyes instantly.
+One implemented feature for the app utilizes the microphone sensor, enabling users to search for universities through audio input. This innovative functionality enhances the app's accessibility and user experience by allowing individuals to perform searches using voice commands. With this feature, users can simply speak the name of a university or specify their preferences verbally, and the app will process the audio input to generate relevant search results. By leveraging the microphone sensor, the app offers a convenient and hands-free method of interaction, catering to users who prefer voice-based interactions or have accessibility needs. This feature exemplifies the app's commitment to leveraging cutting-edge technology to enhance usability and provide diverse means of engagement for its users.
 
 **Smart Features Functionality:**
 
-Rather than analyzing extensive browsing history, this functionality could simply ask students to select their interests from a list of options and then immediately display exchange programs that match those interests. This is a user-driven approach that doesn't require predictive analytics but still personalizes the search experience.
+One implemented feature that harnesses Smart Features Functionality for the app is the integration of a chatbot designed to address students' inquiries and requests. This innovative addition enhances the app's functionality by providing users with real-time assistance and support in a conversational manner. The chatbot leverages artificial intelligence and natural language processing capabilities to understand user queries and provide relevant responses promptly. Whether users seek information about exchange program requirements, university options, or application processes, the chatbot serves as a knowledgeable and accessible resource, available 24/7 to assist users at their convenience. By employing Smart Features Functionality, such as AI-driven chatbots, the app empowers students with efficient and personalized support, streamlining their exchange program journey and enhancing their overall experience.
 
 **User Authentication Functionality:**
 
