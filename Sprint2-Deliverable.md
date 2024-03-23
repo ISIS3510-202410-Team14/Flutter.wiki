@@ -37,6 +37,8 @@ This question aims to identify the most valued aspects of the University view. U
 # Analytics Pipeline
 The following Analytics Pipeline is proposed for our application.
 
+![Analytics Pipeline drawio](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/4521a9aa-8490-456a-aae1-ee0a61020108)
+
 
 **Data Sources:**
 
