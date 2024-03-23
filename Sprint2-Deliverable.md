@@ -1,5 +1,5 @@
 # Repositories
-- Kotlin repository: [Android-App]
+- Kotlin repository: [Android-App] (https://github.com/ISIS3510-202410-Team14/Kotlin)
 
 - Flutter
 
