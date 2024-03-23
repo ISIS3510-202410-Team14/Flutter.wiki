@@ -64,6 +64,10 @@ Mobile Application: The mobile application serves as the final user interface wh
 Firebase Console: This is where processed and analyzed information is presented through Firebase Analytics, Firebase Crashlytics, and Firebase Performance Monitoring. We can access dashboards, reports, and charts to visualize data and gain insights to make informed decisions about mobile application development and optimization.
 
 # Architectural Design (AD)
+
+![DiagramaArquitec](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/d0ad8e07-d59e-4b59-a055-4c467257a22a)
+
+
 **Cliente - Servidor**: We employ a client-server architecture in our application, with the client being our app and the server being Firebase. In this architecture, our app acts as the client, responsible for interacting with the user and managing the presentation layer. On the other hand, Firebase serves as the server, handling various backend functionalities such as database management, authentication services, and file storage. Our app communicates with Firebase by sending requests or petitions to the server, which are then processed and fulfilled accordingly. This client-server architecture enables our app to seamlessly integrate with Firebase's robust backend infrastructure, facilitating efficient data management and real-time updates for our users.
 
 **MVVM** architecture (Model-View-ViewModel) is ideally suited for developing the client side of the application. Within MVVM, the Model represents the exchange programs and university data, the View is the interface where students interact with the application, and the ViewModel acts as a bridge between the Model and View, handling presentation logic. This separation facilitates state management and data presentation, which is crucial for showing students a simple and clear comparison of the exchange program requirements.
