@@ -78,6 +78,9 @@ Firebase Console: This is where processed and analyzed information is presented 
 
 **Repository pattern** Positioned as a crucial intermediary layer within our app architecture, our Repository plays a pivotal role in facilitating seamless communication between the ViewModel and external data sources, particularly Firebase, our designated external database. Tasked with a range of essential functions, the Repository serves as the central hub for managing data retrieval, storage, and modification operations. By encapsulating these functionalities, the Repository ensures efficient and organized interaction with external data sources, optimizing data handling processes and enhancing the overall robustness and reliability of our app's data management system.
 
+<img width="798" alt="Captura de pantalla 2024-03-23 a la(s) 4 00 33 a  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/5eb0aee5-8f5e-4f6a-bc00-f71cf2a6f165">
+
+
 **Provider pattern** We will be implementing the provider pattern in our app, which involves utilizing the widely-used state management.Specifically, we'll utilize the provider package to manage the state of our application, while leveraging Firebase to handle the backend layer. In this approach, Firebase will primarily handle tasks such as real-time database interactions, authentication, file storage, and other relevant functionalities. To effectively organize the management of various Firebase services, we'll incorporate dedicated providers for each, such as AuthenticationProvider, DatabaseProvider, and StorageProvider. This pattern is chosen for its scalability and ease of maintenance, as it clearly separates responsibilities and maintains a unidirectional data flow, facilitating ongoing management and evolution of our application.
 
 ![Provider pattern drawio](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/a3564d5b-5567-4405-a553-d0b407966ec7)
