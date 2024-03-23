@@ -89,6 +89,8 @@ The app will have a simple counter that increases every time a user starts looki
 
 **Functionality that uses at least one sensor:**
 
+The app taps into the phone's ambient light sensor. If you step into bright sunlight or a dim room while browsing exchange programs, the app auto-adjusts your screen brightness, making it easy on your eyes instantly.
+
 **Smart Features Functionality:**
 
 Rather than analyzing extensive browsing history, this functionality could simply ask students to select their interests from a list of options and then immediately display exchange programs that match those interests. This is a user-driven approach that doesn't require predictive analytics but still personalizes the search experience.
