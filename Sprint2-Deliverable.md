@@ -1,9 +1,8 @@
 # Repositories
 - Kotlin repository: [Android-App](https://github.com/ISIS3510-202410-Team14/Kotlin)
 
-- Flutter
+- Flutter repository: [Flutter Android App](https://github.com/ISIS3510-202410-Team14/Flutter)
 
-- Backend repository [Backend]
 # Business Questions
 
 Business Questions A Implementar:
@@ -104,5 +103,7 @@ For enhanced security and convenience, the app uses Firebase Authentication on A
 **Functionality Using External Services:**
 
 This feature could connect to an external API that cross-references a student’s GPA and area of study with a database of exchange programs to quickly indicate which programs the student is eligible for. It’s a straightforward check against set criteria, providing immediate results without any complex computations.
+
+# Ethics
 
 
