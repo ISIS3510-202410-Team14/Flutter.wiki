@@ -115,4 +115,6 @@ This feature could connect to an external API that cross-references a student’
 
 # Ethics
 
+https://uniandes-my.sharepoint.com/:v:/g/personal/s_vela_uniandes_edu_co/EbyfzLiSnDNHnQzx-0L2NRsBf3DRjp2LvuUEeekNCovoKQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aQefqL
+
 
