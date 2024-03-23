@@ -84,6 +84,8 @@ The app can feature a context-aware dark mode, which switches the app's theme to
 
 **Functionality that answers type 2 questions:**
 
+The app will have a simple counter that increases every time a user starts looking at different exchange programs. Another counter will track how many times a user clicks on the "Requirements" section of a program. If a user exits the search without clicking on "Requirements," the app considers the search abandoned. We then calculate the abandonment rate by dividing the number of abandoned searches by the total number of initiated searches. This gives us a percentage that reflects user engagement and helps identify if users are finding it difficult to get to the information they need, prompting us to make the process easier and more inviting.
+
 
 **Functionality that uses at least one sensor:**
 
