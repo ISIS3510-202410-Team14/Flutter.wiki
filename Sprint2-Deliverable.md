@@ -75,6 +75,8 @@ Firebase Console: This is where processed and analyzed information is presented 
 
 **Provider pattern** We will be implementing the provider pattern in our app, which involves utilizing the widely-used state management.Specifically, we'll utilize the provider package to manage the state of our application, while leveraging Firebase to handle the backend layer. In this approach, Firebase will primarily handle tasks such as real-time database interactions, authentication, file storage, and other relevant functionalities. To effectively organize the management of various Firebase services, we'll incorporate dedicated providers for each, such as AuthenticationProvider, DatabaseProvider, and StorageProvider. This pattern is chosen for its scalability and ease of maintenance, as it clearly separates responsibilities and maintains a unidirectional data flow, facilitating ongoing management and evolution of our application.
 
+**Singleton pattern** We will implement a User Singleton in our app, which involves maintaining a single instance of the User class throughout the application's lifecycle. This singleton instance will hold the authenticated user's information, such as username, email, profile picture, and other relevant data. By adopting this pattern, we ensure efficient management of user authentication state and consistency in accessing user-related data across different parts of the application. Additionally, the User Singleton will streamline the process of personalizing the user experience and providing relevant content based on the user's profile.
+
 
 # List of implemented features
 
