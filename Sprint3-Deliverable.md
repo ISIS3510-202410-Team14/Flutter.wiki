@@ -10,6 +10,9 @@
 ## Flutter
 
 # Business Questions
+Type 1 - App's Telemetry - Juan Pablo Lora
+
+How long is the login response time to enter the main screen of the application?
 
 # Eventual Connectivity Strategies
 
