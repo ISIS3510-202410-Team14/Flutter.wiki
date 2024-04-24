@@ -5,19 +5,32 @@
 
 # List of Implemented Features 
 ## Kotlin
-- 
+- Authentication
+- Register
+- Map with live location
+- Microphone to find the exact University
+- Data analitycs - Counting people that ingress the app and counts people that access the requirements
+- Chat
+- Add University to a list of favorites for each user
+- Storing Universities images
+
+ 
 
 ## Flutter
 
 # Business Questions
-Type 1 - App's Telemetry - Juan Pablo Lora
+**Type 2 - Direct user experience improvement:**
 
-How long is the login response time to enter the main screen of the application?
+How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates? (Angel Angarita)
 
 # Eventual Connectivity Strategies
+## Kotlin
 
 # Local Storage Strategy
+## Kotlin
 
 # Multi-threading Strategy
+## Kotlin
 
 # Caching Strategy
+## Kotlin
