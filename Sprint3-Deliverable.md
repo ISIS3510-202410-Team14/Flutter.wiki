@@ -11,6 +11,7 @@
 - Authentication: The application implements an authentication system using Firebase Authentication on Android, providing security and convenience for users. This integration guarantees a robust login process adapted to different platforms. By using Firebase Authentication, the app ensures the protection of sensitive user data and simplifies the login flow, thereby improving the overall user experience.
 - Register: The registration activity allows users to create new accounts in the application. By filling out the form with their name, email address, and password, users can register a personalized account that is uploaded to the Firebase database.
 - Map with live location: The map shows markers for various relevant locations, such as universities and educational centers in different parts of the world. In addition, the map activity incorporates functionalities related to the user's location. By activating the location option, users can see their current position on the map
+-Forms: the forms activity allows students place comments about the university's the are interested, with a login, this can activity can access by anyone, this feature is combined with caching and local storage, since it keeps the messages that the user is sending even without internet
 - Microphone - Voice Search: The voice search activity allows users to search using voice commands instead of manually entering text. By accessing this functionality, users can activate their device's microphone to dictate the search they want to perform.
 - University Information: This function allows you to enter the details of each university, observing information such as the requirements to apply for the exchange and the possibility of accessing its website.
 - Comments System:
@@ -47,11 +48,15 @@ In the event that from the beginning of the application the user does not have a
 # Local Storage Strategy
 
 ## Kotlin
--University Information: To save the information about the universities that the user has in favorites, we use the Android library called room which allows us to save the information locally on our devices. In this case, the name, image, requirements and university ID. In this way, we also guarantee that when the user does not have an internet connection they can continue using this functionality without problem.
+- University Information: To save the information about the universities that the user has in favorites, we use the Android library called room which allows us to save the information locally on our devices. In this case, the name, image, requirements and university ID. In this way, we also guarantee that when the user does not have an internet connection they can continue using this functionality without problem.
 
 # Multi-threading Strategy
 ## Kotlin
-- Authentication/Register:
+- Authentication/Register: For the authentication and registration functionalities, we decided to use a "thread" that runs these processes in a separate thread from the main UI thread. This is done to avoid blocking the main thread while performing heavier tasks such as authenticating with Firebase.
+Thread operation:
+Thread Start: When the user clicks the login button, a new Thread is started. This Thread is responsible for authenticating with Firebase.
+Executing Authentication: Within the Thread, we call the authentication function with firebase, to log in with the email and password provided by the user. This operation may take some time, especially if the network is slow.
+Result Handling: Once the authentication is completed (whether successful or failed), the result is handled in the Thread thread. If authentication is successful, the user is redirected to the main view. If authentication fails, an error message is displayed to the user.
 
 # Caching Strategy
 ## Kotlin
