@@ -166,3 +166,5 @@ This cache is regularly checked, and when the device connects to the internet, t
 Once a document is successfully uploaded, it is removed from the cache to free up storage and ensure data consistency.
 
 # Ethics
+
+https://youtu.be/MPKYuqZYf7M
