@@ -4,8 +4,6 @@
 
 - Flutter repository: [Flutter Android App](https://github.com/ISIS3510-202410-Team14/Flutter)
 
-# Design Decisions Towards Eventual Connectivity scenarios
-
 # List of Implemented Features 
 
 ## Kotlin
@@ -16,9 +14,10 @@
 -Forms: the forms activity allows students place comments about the university's the are interested, with a login, this can activity can access by anyone, this feature is combined with caching and local storage, since it keeps the messages that the user is sending even without internet
 - Microphone - Voice Search: The voice search activity allows users to search using voice commands instead of manually entering text. By accessing this functionality, users can activate their device's microphone to dictate the search they want to perform.
 - University Information: This function allows you to enter the details of each university, observing information such as the requirements to apply for the exchange and the possibility of accessing its website.
-- Comments System/University Chat:
+- Comments System:
 - Data analitycs - Counting people that ingress the app and counts people that access the requirements (BQ - Sprint 2):
 - Data analitycs - Counting time (BQ - Sprint 3)
+- Data analytics - Tracking University Favorites (BQ - Sprint 3)
 
 ## Flutter
 
@@ -29,7 +28,7 @@ Type 1 - App's Telemetry:
 How long is the login response time to enter the main screen of the application? (Juan Lora)
 
 Type 2 - Direct user experience improvement:
-How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates? (Angel Angarita)
+How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
 
 # Eventual Connectivity Strategies
 ## Kotlin
@@ -46,7 +45,7 @@ In the event that from the beginning of the application the user does not have a
 
 - Microphone Search: For voice search with the activation of the device's microphone sensor, this use is done through integration with Google services, therefore when the user does not have a connection they can see on the screen that this condition is marked and therefore so you can't use the same one. In this way, to address the eventual connectivity scenario, in this case it goes hand in hand with the list offered of universities to go on exchange, which is displayed in the same search bar of the microphone. This information remains loaded despite not having an internet connection because these university names are saved locally thanks to the Android API used to activate this sensor.
 
-- Comments System/University Chat:
+- Comments System:
 # Local Storage Strategy
 
 ## Kotlin
@@ -59,8 +58,6 @@ Thread operation:
 Thread Start: When the user clicks the login button, a new Thread is started. This Thread is responsible for authenticating with Firebase.
 Executing Authentication: Within the Thread, we call the authentication function with firebase, to log in with the email and password provided by the user. This operation may take some time, especially if the network is slow.
 Result Handling: Once the authentication is completed (whether successful or failed), the result is handled in the Thread thread. If authentication is successful, the user is redirected to the main view. If authentication fails, an error message is displayed to the user.
-
-- Comments System/University Chat:
 
 # Caching Strategy
 ## Kotlin
