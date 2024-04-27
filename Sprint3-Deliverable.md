@@ -32,17 +32,25 @@ Overall, the app's primary service of providing university information is expect
 
 ## Kotlin
 
-- Authentication: The application implements an authentication system using Firebase Authentication on Android, providing security and convenience for users. This integration guarantees a robust login process adapted to different platforms. By using Firebase Authentication, the app ensures the protection of sensitive user data and simplifies the login flow, thereby improving the overall user experience.
-- Register: The registration activity allows users to create new accounts in the application. By filling out the form with their name, email address, and password, users can register a personalized account that is uploaded to the Firebase database.
-- Map with live location: The map shows markers for various relevant locations, such as universities and educational centers in different parts of the world. In addition, the map activity incorporates functionalities related to the user's location. By activating the location option, users can see their current position on the map
--Forms: the forms activity allows students place comments about the university's the are interested, with a login, this can activity can access by anyone, this feature is combined with caching and local storage, since it keeps the messages that the user is sending even without internet
-- Microphone - Voice Search: The voice search activity allows users to search using voice commands instead of manually entering text. By accessing this functionality, users can activate their device's microphone to dictate the search they want to perform.
-- University Information: This function allows you to enter the details of each university, observing information such as the requirements to apply for the exchange and the possibility of accessing its website.
-- Comments System:
-- Data analitycs - Counting people that ingress the app and counts people that access the requirements (BQ - Sprint 2):
-- Data analitycs - Counting time response average for the login (BQ - Sprint 3)
-- Data analytics - Tracking University Favorites (BQ - Sprint 3)
+- **Authentication:** The application implements an authentication system using Firebase Authentication on Android, providing security and convenience for users. This integration guarantees a robust login process adapted to different platforms. By using Firebase Authentication, the app ensures the protection of sensitive user data and simplifies the login flow, thereby improving the overall user experience.
 
+- **Register:** The registration activity allows users to create new accounts in the application. By filling out the form with their name, email address, and password, users can register a personalized account that is uploaded to the Firebase database.
+
+- **Map with Live Location:** The map shows markers for various relevant locations, such as universities and educational centers in different parts of the world. In addition, the map activity incorporates functionalities related to the user's location. By activating the location option, users can see their current position on the map.
+
+- **Forms:** The forms activity allows students to place comments about the universities they are interested in. With a login, this activity can be accessed by anyone. This feature is combined with caching and local storage, keeping the messages that the user is sending even without internet.
+
+- **Microphone - Voice Search:** The voice search activity allows users to search using voice commands instead of manually entering text. By accessing this functionality, users can activate their device's microphone to dictate the search they want to perform.
+
+- **University Information:** This function allows you to enter the details of each university, observing information such as the requirements to apply for the exchange and the possibility of accessing its website.
+
+- **Comments System:**
+
+- **Data Analytics - Counting App Access and Requirement Views (BQ - Sprint 2):**
+
+- **Data Analytics - Counting Average Response Time for Login (BQ - Sprint 3):**
+
+- **Data Analytics - Tracking University Favorites (BQ - Sprint 3):**
 ## Flutter
 Sprint 2 Features
 - Login: Implemented with Firebase Authentication in Flutter, providing secure and convenient user authentication. The feature includes error handling for failed login attempts and feedback on the UI for ongoing login processes.
