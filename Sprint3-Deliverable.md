@@ -67,8 +67,26 @@ Sprint 3 Additions
 Type 1 - App's Telemetry:
 How long is the login response time to enter the main screen of the application? (Juan Lora)
 
+Type 1 - App's Telemetry
+
+What is the average response time for the app when users access the map that uses google services, and does it meet the predefined goal of providing a swift and seamless experience?
+
 Type 2 - Direct user experience improvement:
 How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
+## Flutter
+
+Type 1 - App's Telemetry
+
+What is the average daily crash rate of the app as reported by Firebase Crashlytics, and how does this rate compare to our predefined stability target?( Santiago Rodriguez Bernal)
+
+Type 3 - Features analysis
+What is the impact on user engagement frequency and retention rates of "Personalized Recommendation" feature compared to the current "Search" functionality ? (Juan Camilo Gonzales)
+
+Type 4 - Benefits from Data:
+
+How can the data collected through the chatbot interactions in the app be leveraged to provide valuable insights, particularly focusing on the most frequently asked questions, to support the internationalization department's objectives? ( Juan Camilo Pacheco)
+
+
 
 # Eventual Connectivity Strategies
 ## Kotlin
