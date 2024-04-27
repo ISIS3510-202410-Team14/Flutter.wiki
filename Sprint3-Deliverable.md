@@ -35,11 +35,11 @@ Sprint 2 Features
 - Voice Search: Integrates device microphone capabilities to accept voice input for searches, converting speech to text using speech recognition services.
 
 Sprint 3 Additions
-Caching User Data: Stores user profiles locally in Flutter using the SharedPreferences plugin. This allows the app to load user data quickly, even when offline, and sync back to Firebase when online.
-University Data Caching: Caches detailed information about universities using local storage mechanisms in Flutter, which helps reduce data usage and improves load times.
-Favorite Universities Caching: Allows users to mark universities as favorites, which are then stored locally and can be accessed without an internet connection.
-Asynchronous Processes: Utilizes Dart's asynchronous features (like Futures and Streams) to manage data requests, ensuring the UI remains responsive.
-Local File Storage: Temporarily stores files locally before they are uploaded to Firebase. This is useful for handling large files or when operating in low connectivity environments.
+- Caching User Data: Stores user profiles locally in Flutter using the SharedPreferences plugin. This allows the app to load user data quickly, even when offline, and sync back to Firebase when online.
+- University Data Caching: Caches detailed information about universities using local storage mechanisms in Flutter, which helps reduce data usage and improves load times.
+- Favorite Universities Caching: Allows users to mark universities as favorites, which are then stored locally and can be accessed without an internet connection.
+- Asynchronous Processes: Utilizes Dart's asynchronous features (like Futures and Streams) to manage data requests, ensuring the UI remains responsive.
+- Local File Storage: Temporarily stores files locally before they are uploaded to Firebase. This is useful for handling large files or when operating in low connectivity environments.
 
 # Business Questions
 ## Kotlin
