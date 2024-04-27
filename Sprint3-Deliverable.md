@@ -39,7 +39,7 @@ Overall, the app's primary service of providing university information is expect
 Sprint 2 Features
 - Login: Implemented with Firebase Authentication in Flutter, providing secure and convenient user authentication. The feature includes error handling for failed login attempts and feedback on the UI for ongoing login processes.
 - Registration: Users can create accounts via a form that collects name, email, and password. This data is stored securely in Firebase, and the app handles both successful registrations and errors (such as duplicate emails).
-- Home Page: The main interface post-login that serves as a dashboard, displaying features such as the map, search, and university details accessible to the user.
+- Home Page: The main interface post-login that serves as a dashboard, displaying university information, also equip with a home tab in which the user can access features such as the map, search, and university details accessible to the user.
 - Map: Utilizes Google Maps Flutter plugin to display interactive maps with markers for universities. Users can see their live location and details about different educational centers.
 - Search: A search bar that allows users to query university names stored in Firebase. Results are updated in real-time and displayed in a user-friendly list format.
 - University Details: Shows detailed information fetched from Firebase about each university, such as application requirements and direct links to university websites.
