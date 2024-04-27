@@ -4,6 +4,8 @@
 
 - Flutter repository: [Flutter Android App](https://github.com/ISIS3510-202410-Team14/Flutter)
 
+# Design Decisions Towards Eventual Connectivity scenarios
+
 # List of Implemented Features 
 
 ## Kotlin
