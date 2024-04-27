@@ -39,7 +39,7 @@ Sprint 3 Additions
 - University Data Caching: Caches detailed information about universities using local storage mechanisms in Flutter, which helps reduce data usage and improves load times.
 - Favorite Universities Caching: Allows users to mark universities as favorites, which are then stored locally and can be accessed without an internet connection.
 - Asynchronous Processes: Utilizes Dart's asynchronous features (like Futures and Streams) to manage data requests, ensuring the UI remains responsive.
-- Local File Storage: Temporarily stores files locally before they are uploaded to Firebase. This is useful for handling large files or when operating in low connectivity environments.
+- PDF Document Storage and Upload: This feature allows users to save PDF documents within the application and automatically uploads them to Firebase when a connection is available. It's designed to ensure document integrity and accessibility regardless of the user's internet connectivity.
 
 # Business Questions
 ## Kotlin
@@ -65,10 +65,35 @@ In the event that from the beginning of the application the user does not have a
 - Microphone Search: For voice search with the activation of the device's microphone sensor, this use is done through integration with Google services, therefore when the user does not have a connection they can see on the screen that this condition is marked and therefore so you can't use the same one. In this way, to address the eventual connectivity scenario, in this case it goes hand in hand with the list offered of universities to go on exchange, which is displayed in the same search bar of the microphone. This information remains loaded despite not having an internet connection because these university names are saved locally thanks to the Android API used to activate this sensor.
 
 - Comments System:
+
+## Flutter
+-Authentication and Registration: The application adopts a resilient design to ensure usability even in offline conditions. By employing a cache-first strategy using SharedPreferences, the app enables users to access it and complete registration processes without an immediate internet connection. Here's how it works:
+
+-Authentication: Upon logging in with an internet connection, the user's session data (such as tokens and user preferences) is cached locally. In subsequent app launches, the app checks for this cached data before attempting to connect to Firebase. If the data is present, the user can continue to navigate within the app without needing an immediate connection. This is particularly useful in scenarios with spotty connectivity.
+-Registration: When a new user registers, the input data (name, email, and password) is first stored locally if there's no internet connection. The app then monitors for network availability. As soon as connectivity is restored, it automatically syncs the new registration information with Firebase. This ensures that user registration is seamless and resilient, mitigating the frustration of having to re-enter data or delay account creation due to connectivity issues.
+-University Information: While general browsing of university information requires an internet connection to fetch the latest data from Firebase, the app enhances user experience by enabling offline access to favorited universities:
+When a user marks a university as a favorite, detailed information about the university (including images, requirements, and other critical data) is saved locally. This allows users to access and review their favorite universities anytime, without needing an active internet connection. The app periodically updates this local data when the device connects to the internet to ensure it remains accurate and current.
+
+- PDF Document Handling: The app intelligently manages the storage and upload of PDF documents by leveraging local storage and network awareness:
+When users choose to save a PDF document, the app first checks for an active internet connection.
+If online, the document is uploaded directly to Firebase.
+If offline, the document is saved locally and queued for upload. The app continuously monitors the network status, and as soon as connectivity is restored, it automatically uploads the document to Firebase.
+This strategy ensures that no data is lost and that all documents are securely stored in the cloud once a connection becomes available, thus providing a seamless user experience.
+
 # Local Storage Strategy
 
 ## Kotlin
 - University Information: In the DefaultApp class of the application, Room database is initialized to manage local storage of favorited university data, ensuring robust offline access and improved performance. By storing details such as university names, images and IDs, the app allows users to access and interact with this data even without an internet connection. Changes made to data, like updating favorite statuses, are persisted locally, ensuring data integrity and consistency across app sessions. To keep the local data up-to-date with the backend, implementing a synchronization mechanism that aligns the local database with remote updates whenever the device is online could further optimize the user experience. This strategic use of Room as part of the local storage solution significantly contributes to the app’s functionality, especially in environments with unreliable internet connectivity.
+
+## Flutter
+- University Favorites: To support offline access to favorited universities, the app utilizes sqflite, a SQLite plugin for Flutter. This approach offers robust, platform-independent local database storage, allowing structured data storage and retrieval:
+
+The local database stores essential information such as university names, descriptions, images, and any pertinent details the user might need. This data is then available for instant retrieval within the app, enhancing the user experience by providing fast, reliable access to key information, regardless of connectivity status.
+
+- Temporary Local Storage for PDF Documents: To support offline functionality, the app uses the device's local storage capabilities to temporarily store PDF files:
+PDF documents are stored in a secure, isolated storage space on the device using Flutter's built-in file system libraries.
+Metadata about each document (such as file name, size, and intended Firebase path) is also stored to facilitate efficient management and synchronization.
+This local storage solution is essential for managing documents when the app is used in offline modes, ensuring users can work with their files without interruption.
 
 # Multi-threading Strategy
 ## Kotlin
@@ -77,10 +102,32 @@ Thread operation:
 Thread Start: When the user clicks the login button, a new Thread is started. This Thread is responsible for authenticating with Firebase.
 Executing Authentication: Within the Thread, we call the authentication function with firebase, to log in with the email and password provided by the user. This operation may take some time, especially if the network is slow.
 Result Handling: Once the authentication is completed (whether successful or failed), the result is handled in the Thread thread. If authentication is successful, the user is redirected to the main view. If authentication fails, an error message is displayed to the user.
+## Flutter
+- Authentication and Registration: To ensure a smooth and responsive user interface, the authentication and registration processes are executed on separate threads:
+
+Using Flutter's asynchronous programming model, these processes are delegated to Dart's isolates (independent workers). This means the main UI thread remains unblocked while potentially time-consuming operations, such as network requests or data encryption for login and registration, are performed. Users experience no lag or freezing, contributing to a fluid, seamless interaction with the app.
+
+- University and User Data Fetching: In a data-centric application like yours, fetching user-specific and university-related data from Firebase can be resource-intensive. To manage this efficiently without impacting user experience:
+Asynchronous Data Fetching: The app utilizes Flutter’s powerful asynchronous features, such as Futures, Streams, and asynchronous await patterns. When a user accesses the app, requests to fetch user profiles or university data are sent asynchronously. This allows the main UI thread to remain responsive, letting users interact with other elements of the app while the data is being loaded.
+
+- Background Processing for PDF Management: Handling of PDF files, especially their storage and synchronization, is performed on separate threads:
+
+The saving and loading of PDF documents to and from local storage are executed in background threads, ensuring that these potentially time-consuming operations do not interfere with the user interface.
+Similarly, the upload process to Firebase is handled asynchronously in a background thread, which checks for internet connectivity and completes the upload task without affecting the app's responsiveness.
 
 # Caching Strategy
 ## Kotlin
 - Authentication Feature: To manage the temporary cache during authentication, the shared preferences structure is used where we store the name, email and password of the user in question to maintain the session in case the internet connection is lost. Additionally, we use a function to verify when the network is available or not, to proceed with saving the data in the cache and also deleting it when the internet connection exists.
 - Register Feature: Following the same logic applied with authentication, here we also use the shared preferences structure to save the values of the name, email and password fields of the form that the user sends. As soon as the registration button is pressed, the same function is activated to check the availability of the connection through the ConnectivityManager instance and the check is returned. If this network access capacity does not exist, the information is then saved in the temporary cache and the user is notified that it will be processed for registration as soon as the Internet connection is resumed.
+
+## Flutter
+
+- Authentication Caching: Right after a successful login, user credentials along with session data are cached using SharedPreferences. This local cache acts as a fallback mechanism to authenticate the user on subsequent app starts without needing an immediate network check.
+- Registration Caching: For registration, user data is temporarily held in local storage. The app uses a connectivity watcher to detect when the internet becomes available and then promptly syncs this data with Firebase. This ensures the user's registration progresses smoothly as soon as the network is available, optimizing the user experience during intermittent connectivity.
+
+- Caching PDF Documents for Upload: In addition to storing PDFs locally, the app implements a caching strategy to manage uploads effectively:
+A local cache is maintained that keeps track of all PDF documents that need to be uploaded.
+This cache is regularly checked, and when the device connects to the internet, the documents are uploaded in the order they were saved.
+Once a document is successfully uploaded, it is removed from the cache to free up storage and ensure data consistency.
 
 # Ethics
