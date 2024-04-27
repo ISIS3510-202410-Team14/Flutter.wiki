@@ -108,7 +108,7 @@ In the event that from the beginning of the application the user does not have a
 ## Flutter
 - University Favorites: To support offline access to favorited universities, the app utilizes sqflite, a SQLite plugin for Flutter. This approach offers robust, platform-independent local database storage, allowing structured data storage and retrieval:
 
-The local database stores essential information such as university names, descriptions, images, and any pertinent details the user might need. This data is then available for instant retrieval within the app, enhancing the user experience by providing fast, reliable access to key information, regardless of connectivity status.
+The local database stores all text information of all universities, but Favorited Universities essential information such as university names, descriptions, images, and any pertinent details the user might need as the Fact Sheet are stored locally. This data is then available for instant retrieval within the app, enhancing the user experience by providing fast, reliable access to key information, regardless of connectivity status.
 
 - Temporary Local Storage for PDF Documents: To support offline functionality, the app uses the device's local storage capabilities to temporarily store PDF files:
 PDF documents are stored in a secure, isolated storage space on the device using Flutter's built-in file system libraries.
