@@ -93,6 +93,8 @@ If online, the document is uploaded directly to Firebase.
 If offline, the document is saved locally and queued for upload. The app continuously monitors the network status, and as soon as connectivity is restored, it automatically uploads the document to Firebase.
 This strategy ensures that no data is lost and that all documents are securely stored in the cloud once a connection becomes available, thus providing a seamless user experience.
 
+- Map and Chatbot: As these services depend on requests to external providers such as Google and OpenAI, rendering them unable to function offline, we implement a strategy to avoid anti-patterns. In this regard, when users attempt to access these features without an internet connection, we provide a generic fallback message, thereby preventing them from encountering frustrating dead ends.
+
 # Local Storage Strategy
 
 ## Kotlin
