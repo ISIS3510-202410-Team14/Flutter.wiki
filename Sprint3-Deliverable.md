@@ -7,6 +7,7 @@
 # Design Decisions Towards Eventual Connectivity scenarios
 Move on Uniandes is designed to seamlessly operate across various connectivity scenarios, including No Connectivity, Intermittent Connectivity, Delayed Connectivity, and Limited Connectivity.
 
+
 Considering that the app's primary function is to display university data, it's important to note that this information remains static in the database and can only be modified by administrators. This lack of frequent data changes allows for the implementation of robust connectivity strategies without being constrained by outdated information.
 
 In scenarios where there is no connectivity, the app relies on previously cached user authentication data stored locally. Users can access all app features and view information offline, excluding functionalities such as the Chatbot, Forum, and Map, which require an internet connection. Any attempts by users to save application documents are stored in cache and queued for transmission once connectivity is restored.
@@ -28,9 +29,11 @@ Overall, the app's primary service of providing university information is expect
 
 
 
+
 # List of Implemented Features 
 
 ## Kotlin
+
 
 - **Authentication:** The application implements an authentication system using Firebase Authentication on Android, providing security and convenience for users. This integration guarantees a robust login process adapted to different platforms. By using Firebase Authentication, the app ensures the protection of sensitive user data and simplifies the login flow, thereby improving the overall user experience.
 
@@ -38,7 +41,7 @@ Overall, the app's primary service of providing university information is expect
 
 - **Map with Live Location:** The map shows markers for various relevant locations, such as universities and educational centers in different parts of the world. In addition, the map activity incorporates functionalities related to the user's location. By activating the location option, users can see their current position on the map.
 
-- **Forms:** The forms activity allows students to place comments about the universities they are interested in. With a login, this activity can be accessed by anyone. This feature is combined with caching and local storage, keeping the messages that the user is sending even without internet.
+- **Forms:** The forms activity allows students to place comments about the universities they are interested in. With a login, this activity can be accessed by anyone. This feature is combined with caching and local storage, keeping the messages that the user is sending even without internet .
 
 - **Microphone - Voice Search:** The voice search activity allows users to search using voice commands instead of manually entering text. By accessing this functionality, users can activate their device's microphone to dictate the search they want to perform.
 
