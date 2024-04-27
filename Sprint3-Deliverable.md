@@ -5,6 +5,19 @@
 - Flutter repository: [Flutter Android App](https://github.com/ISIS3510-202410-Team14/Flutter)
 
 # Design Decisions Towards Eventual Connectivity scenarios
+Move on Uniandes is designed to seamlessly operate across various connectivity scenarios, including No Connectivity, Intermittent Connectivity, Delayed Connectivity, and Limited Connectivity.
+
+Considering that the app's primary function is to display university data, it's important to note that this information remains static in the database and can only be modified by administrators. This lack of frequent data changes allows for the implementation of robust connectivity strategies without being constrained by outdated information.
+
+In scenarios where there is no connectivity, the app relies on previously cached user authentication data stored locally. Users can access all app features and view information offline, excluding functionalities such as the Chatbot, Forum, and Map, which require an internet connection. Any attempts by users to save application documents are stored in cache and queued for transmission once connectivity is restored.
+
+For intermittent connectivity, the app saves forum data that users have previously viewed in cache, allowing them to access it offline. The Chatbot will respond if there is connectivity; otherwise, it will display an error message. Other services, such as images, are not displayed when there is no connection.
+
+In cases of delayed connectivity, uploading documents may encounter issues and will notify the user to try again later.
+
+In scenarios with limited connectivity, services like the map and chatbot may experience delays due to the need to request information. However, other services such as accessing information, forums, and images prioritize loading from the local database.
+
+Overall, the app's primary service of providing university information is expected to function smoothly in offline mode, ensuring that internet connection issues do not hinder user experience. Additionally, other services implement various strategies to maintain functionality and enhance user satisfaction.
 
 
 # List of Implemented Features 
