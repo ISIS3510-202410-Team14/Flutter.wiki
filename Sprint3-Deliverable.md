@@ -78,7 +78,11 @@ How long is the login response time to enter the main screen of the application?
 
 Type 2 - Direct user experience improvement:
 How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
+
+
+
 Type 2 - Direct user experience improvement:
+
 
 By analyzing the user's preferred filters and past interactions, can the app provide personalized notifications or reminders about upcoming application deadlines or relevant events for their chosen universities? (Santiago Vela)
 
