@@ -67,9 +67,6 @@ Sprint 3 Additions
 Type 1 - App's Telemetry:
 How long is the login response time to enter the main screen of the application? (Juan Lora)
 
-Type 1 - App's Telemetry
-
-What is the average response time for the app when users access the map that uses google services, and does it meet the predefined goal of providing a swift and seamless experience?
 
 Type 2 - Direct user experience improvement:
 How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
