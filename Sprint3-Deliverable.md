@@ -19,6 +19,14 @@ In scenarios with limited connectivity, services like the map and chatbot may ex
 
 Overall, the app's primary service of providing university information is expected to function smoothly in offline mode, ensuring that internet connection issues do not hinder user experience. Additionally, other services implement various strategies to maintain functionality and enhance user satisfaction.
 
+| ID | Connectivity Scenario | Event Description | System Response | Possible Antipatterns | Caching + Retrieving Strategy | Storage Type | Stored Data Type |
+|----|-----------------------|-------------------|-----------------|------------------------|-------------------------------|--------------|------------------|
+| 1  | No Connectivity       | User is offline and opens the app. | App displays cached data; Limited functionality for features requiring internet. | Stuck at loading screen; Incomplete or outdated information. | Smart caching of frequently accessed data; Retrieving data from local storage. | Local storage on user's device | University information, user authentication status. |
+| 2  | Intermittent Connectivity | User experiences fluctuating internet connection. | App attempts to sync data when connection is available; Forum data is cached for offline access. | Incomplete sync; Loss of unsynced data. | Caching forum data for offline access; Queueing data for sync. | Local storage on user's device, Firebase for sync data | University information, forum data. |
+| 3  | Delayed Connectivity  | User temporarily loses internet connection. | App attempts to upload queued documents once connection is restored. | Failed document uploads; Loss of user-submitted data. | Queueing data for upload upon connection restoration. | Local storage on user's device, Firebase for document uploads | Queued document data. |
+| 4  | Limited Connectivity  | User has access to slow or limited internet. | App prioritizes loading essential information; Delayed response for features requiring real-time data. | Slow loading times; User frustration due to delayed response. | Prioritizing loading of critical data; Minimizing real-time data requests. | Local storage on user's device | University information, forum data, images. |
+
+
 
 # List of Implemented Features 
 
