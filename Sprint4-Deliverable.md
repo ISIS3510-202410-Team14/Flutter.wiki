@@ -27,11 +27,11 @@ Send 3 suggestions in Settings view
 10. The execution of all the tests performed in the application is carried out on the same device. The following are the technical specifications of this to a large extent:
 
 #### Android Device
-- Device: Alcatel Pixi 2
-- Ram: 2 GB LPDDR4X RAM
-- Storage: 64 GB
+- Device: Piexel 4 A
+- Ram: 2 GB RAM
+- Storage: 512 MB
 - Processor: Dual-core 1.0 GHz
-- OS: Android 14
+- OS: Android 9.0
 
 ## Kotlin
 ### Initial Performance Evaluation
