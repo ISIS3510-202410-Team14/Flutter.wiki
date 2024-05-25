@@ -45,7 +45,9 @@ To maintain uniformity and consistency in our tests both before and after implem
 
 #### GPU Rendering
 
-<img width="334" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/5c309c11-2692-43b8-8fac-d63f59206a12">
+<img width="334" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/5c309c11-2692-43b8-8fac-d63f59206a12"> 
+<img width="333" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/f8345c97-8230-4606-ac0b-b0eae496a11a">
+
 
 
 ## Flutter
