@@ -174,6 +174,26 @@ How can the data collected through the chatbot interactions in the app be levera
 
 # 6. Local Storage
 
+### Kotlin
+### Sprint 3
+- **University Information:** Within the `DefaultApp` class of the application, a Room database is initialized to manage the local storage of favorited university data. This ensures robust offline access and improved performance. By storing details such as university names, images, and IDs, the app allows users to access and interact with this data even without an internet connection. Changes made to the data, such as updating favorite statuses, are persisted locally, ensuring data integrity and consistency across app sessions. To keep the local data up-to-date with the backend, implementing a synchronization mechanism that aligns the local database with remote updates whenever the device is online could further optimize the user experience. This strategic use of Room as part of the local storage solution significantly contributes to the app’s functionality,
+
+- **Forms and Comments per University:** The code leverages SharedPreferences to implement the strategy of local storage. SharedPreferences is an Android class that allows the persistent storage of primitive data in key-value pairs. In this case, it is used to store messages in the cache when there is no internet connection available to send them to the server. This technique optimizes user experience by ensuring that messages are not lost due to intermittent connectivity issues. Additionally, it improves app reliability and usability by allowing smooth operation even in environments with unreliable internet connections. The use of SharedPreferences is strategically limited to avoid excessive use of device resources, and cached messages are deleted once successfully sent to the server.
+
+### Sprint 4
+
+## Flutter
+### Sprint 3
+- University Favorites: To support offline access to favorited universities, the app utilizes sqflite, a SQLite plugin for Flutter. This approach offers robust, platform-independent local database storage, allowing structured data storage and retrieval:
+
+The local database stores all text information of all universities, but Favorited Universities essential information such as university names, descriptions, images, and any pertinent details the user might need as the Fact Sheet are stored locally. This data is then available for instant retrieval within the app, enhancing the user experience by providing fast, reliable access to key information, regardless of connectivity status.
+
+- Temporary Local Storage for PDF Documents: To support offline functionality, the app uses the device's local storage capabilities to temporarily store PDF files:
+PDF documents are stored in a secure, isolated storage space on the device using Flutter's built-in file system libraries.
+Metadata about each document (such as file name, size, and intended Firebase path) is also stored to facilitate efficient management and synchronization.
+This local storage solution is essential for managing documents when the app is used in offline modes, ensuring users can work with their files without interruption.
+
+### Sprint 4
 # 7. Multithreading
 
 ## Kotlin
