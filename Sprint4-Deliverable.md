@@ -15,21 +15,22 @@ To maintain uniformity and consistency in our tests both before and after implem
 
 #### Test Routine
 1. Open the application
-2. Register
-3. Log in with the newly created account
-4. Go to the tag section, create 5 new ones and then delete 2 of the recently created ones
-5. Create 5 new transactions by attaching a transaction photo to each of them
-6. Go to the History View and view the newly created transaction, enter one of them to see all the transaction details. Finally go back and remove 2 of the newly created transactions
-7. Go to the budget view and create 3 new ones
-8. Consult the information contained in the Summary View, including the predictive analysis
-Send 3 suggestions in Settings view
-9. Close login
-10. The execution of all the tests performed in the application is carried out on the same device. The following are the technical specifications of this to a large extent:
+2. Register with a new account
+3. Log in with the new account
+4. Scroll the universites in the home menu
+5. Go to the details for one university and display the information of each section
+6. Access to the chat of the university and send an opinion
+7. Go to the voice search and search for one university
+8. Go to the details for one residence and display information of each section
+9. Go to the web site for the residence seller
+10. Go to the Map View and go to the live location 
+11. Go to the profile view, edit the user information and save it
+12. Go to the main view and log off
 
 #### Android Device
-- Device: Piexel 4 A
+- Device: Pixel 4 A
 - Ram: 2 GB RAM
-- Storage: 512 MB
+- Storage: 64 GB
 - Processor: Dual-core 1.0 GHz
 - OS: Android 9.0
 
