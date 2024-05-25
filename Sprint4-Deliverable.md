@@ -50,11 +50,8 @@ Finally, after examining the code and the console outputs, it was evident that s
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/dba53e60-a646-47f7-be2c-e0de0c443022)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/e09c18bd-5f6e-4be5-a386-ec3121beb483)
 
-**Analysis of Memory Usage and Allocations**
 
 The Android Studio profiling tools are instrumental in observing and diagnosing memory usage and efficiency within applications. The following analysis focuses on specific time frames that represent significant memory usage, particularly during interactions that demand higher resource consumption, such as loading detailed views of universities and residences.
-
-**Detailed Memory Usage Overview**
 
 The memory usage data shows peaks reaching up to 272 MB, which is substantial but not necessarily problematic, depending on the complexity and functionality of the app. Notably, these peaks occur when the app performs data-intensive operations, such as retrieving and displaying detailed information from the university and residence databases.
 
