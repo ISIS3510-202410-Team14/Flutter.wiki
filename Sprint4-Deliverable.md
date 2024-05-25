@@ -27,7 +27,7 @@ To maintain uniformity and consistency in our tests both before and after implem
 11. Go to the profile view, edit the user information and save it
 12. Go to the main view and log off
 
-#### Android Device
+#### Android Device for Kotlin
 - Device: Pixel 4 A
 - Ram: 2 GB RAM
 - Storage: 64 GB
@@ -122,7 +122,8 @@ How many universities has the user favorited within the app, and can we use this
 Type 3 - Features analysis:
 Which sections of the main page are the most used by users? (Juan Camilo)
 
-Which specific functionalities related to the University view, such as university requirements, links, etc., are most utilized?
+Type 3 - Features analysis
+Which specific functionalities related to the University view, such as university requirements, links, etc., are most utilized? (Juan Pacheco)
 ### Sprint 3 BQ's
 
 Type 1 - App's Telemetry:
