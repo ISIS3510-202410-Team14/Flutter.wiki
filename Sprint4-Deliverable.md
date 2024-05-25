@@ -19,7 +19,6 @@
 ## Kotlin
 
 ### Sprint 2 Features
-
 - **Authentication:** The application implements an authentication system using Firebase Authentication on Android, providing security and convenience for users. This integration guarantees a robust login process adapted to different platforms. By using Firebase Authentication, the app ensures the protection of sensitive user data and simplifies the login flow, thereby improving the overall user experience.
 
 - **Register:** The registration activity allows users to create new accounts in the application. By filling out the form with their name, email address, and password, users can register a personalized account that is uploaded to the Firebase database.
@@ -31,7 +30,6 @@
 - **University Information:** This function allows you to enter the details of each university, observing information such as the requirements to apply for the exchange and the possibility of accessing its website.
 
 ### Sprint 3 Features
-
 - **Forms:** The forms activity allows students to place comments about the universities they are interested in. With a login, this activity can be accessed by anyone. This feature is combined with caching and local storage, keeping the messages that the user is sending even without internet .
 
 - **Local Storage:** It is possible to save photos on files in any of the platforms. In this way, it is possible to access these no matter how good is internet connection.
@@ -52,7 +50,7 @@
 - **Chatbot:** A conversational UI component that interacts with users, providing answers to frequently asked questions and guidance on using the app, usian the GPT API.
 - **Voice Search:** Integrates device microphone capabilities to accept voice input for searches, converting speech to text using speech recognition services.
 
-### Sprint 3 Additions
+### Sprint 3 Features
 - **Caching User Data:** Stores user profiles locally in Flutter using the SharedPreferences plugin. This allows the app to load user data quickly, even when offline, and sync back to Firebase when online.
 - **University Data Caching:** Caches detailed information about universities using local storage mechanisms in Flutter, which helps reduce data usage and improves load times.
 - **Favorite Universities Caching:** Allows users to mark universities as favorites, which are then stored locally and can be accessed without an internet connection.
