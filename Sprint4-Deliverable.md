@@ -14,6 +14,7 @@
 #### Threading (Time Profiler)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/bd9a3642-a7fd-4030-83cb-1aa774d854c3)
 
+### Memory Usage (Allocations)
 ## Flutter
 
 # 3. List of Implemented Features 
