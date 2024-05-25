@@ -57,8 +57,9 @@ To maintain uniformity and consistency in our tests both before and after implem
 ### Micro-optimization Implementations
 
 ### Final Results with the Changes
-
-
+#### Threading (Time Profiler)
+#### Memory Usage and Allocations
+#### GPU Rendering
 ## Flutter
 
 ### Initial Performance Evaluation
@@ -72,6 +73,10 @@ To maintain uniformity and consistency in our tests both before and after implem
 ### Micro-optimization Implementations
 
 ### Final Results with the Changes
+
+#### Threading (Time Profiler)
+#### Memory Usage and Allocations
+#### GPU Rendering
 
 # 3. List of Implemented Features 
 
