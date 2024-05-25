@@ -36,6 +36,8 @@ To maintain uniformity and consistency in our tests both before and after implem
 
 ## Kotlin
 ### Initial Performance Evaluation
+To analyze the performance of the application, the test routine will be executed repeatedly using various tools such as Time Profiler and Allocations, aiming to evaluate how the application behaves in different environments. Below are some images showing the results of these tests, along with the interpretation and analysis of the findings.
+
 #### Threading (Time Profiler)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/bd9a3642-a7fd-4030-83cb-1aa774d854c3)
 
