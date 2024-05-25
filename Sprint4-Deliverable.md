@@ -227,6 +227,10 @@ In the event that from the beginning of the application the user does not have a
 
 - Map and Chatbot: As these services depend on requests to external providers such as Google and OpenAI, rendering them unable to function offline, we implement a Network only strategy to ensure they operate correctly. To avoid anti-patterns such as blocked app behavior or non-informative error messages, when users attempt to access these features without an internet connection, we provide a Generic fallback strategy. This approach involves displaying a specific fallback message, thereby preventing users from encountering frustrating dead ends. This fallback message clearly communicates the need for an internet connection to access these features, ensuring transparency and maintaining a positive user experience even in the absence of connectivity.
 
+- Profile Update Feature: For updating the user profile, an "offline-first" strategy is implemented, backed by a caching mechanism using Shared Preferences. When users attempt to update their profile without an internet connection, their modified data is cached locally. This cached data includes text fields like area of study and university details, as well as the URI of a selected profile image. Upon re-establishing an internet connection, the application automatically syncs this cached data with Firebase, updating the database and ensuring the user's changes are preserved. During this process, visual feedback via a progress dialog and Toast messages keeps the user informed about the status of their data synchronization. If initial attempts to update the profile fail due to network issues, the application provides an option to retry the submission, enhancing user experience by managing intermittent connectivity effectively.
+
+
+
 ### Sprint 4
 # 6. Local Storage
 ### Kotlin
