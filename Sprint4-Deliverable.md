@@ -177,3 +177,29 @@ How can the data collected through the chatbot interactions in the app be levera
 # 7. Multithreading
 
 # 8. Caching Strategies
+
+## Kotlin
+### Sprint 3 
+- Authentication Feature: To manage the temporary cache during authentication, the shared preferences structure is used where we store the name, email and password of the user in question to maintain the session in case the internet connection is lost. Additionally, we use a function to verify when the network is available or not, to proceed with saving the data in the cache and also deleting it when the internet connection exists.
+- Register Feature: Following the same logic applied with authentication, here we also use the shared preferences structure to save the values of the name, email and password fields of the form that the user sends. As soon as the registration button is pressed, the same function is activated to check the availability of the connection through the ConnectivityManager instance and the check is returned. If this network access capacity does not exist, the information is then saved in the temporary cache and the user is notified that it will be processed for registration as soon as the Internet connection is resumed.
+- Sending Form Feature:The caching strategy technique used in the code is known as "Local Caching". In this strategy, messages are temporarily stored on the user's local device when the internet connection is not available. This helps the code by preserving the data the user is trying to send, even in situations of intermittent or no connectivity, thus improving the user experience by not throttling them due to a lack of connection. Additionally, it reduces data loss by ensuring that messages are temporarily cached locally, allowing them to be automatically sent to the server as soon as the connection is reestablished, providing effective management of intermittent connectivity and ensuring a smooth experience for the user.
+
+### Sprint 4
+
+## Flutter
+### Sprint 3 
+
+- Authentication Caching: Right after a successful login, user credentials along with session data are cached using SharedPreferences. This local cache acts as a fallback mechanism to authenticate the user on subsequent app starts without needing an immediate network check.
+- Registration Caching: For registration, user data is temporarily held in local storage. The app uses a connectivity watcher to detect when the internet becomes available and then promptly syncs this data with Firebase. This ensures the user's registration progresses smoothly as soon as the network is available, optimizing the user experience during intermittent connectivity.
+
+- Caching PDF Documents for Upload: In addition to storing PDFs locally, the app implements a caching strategy to manage uploads effectively:
+A local cache is maintained that keeps track of all PDF documents that need to be uploaded.
+This cache is regularly checked, and when the device connects to the internet, the documents are uploaded in the order they were saved.
+Once a document is successfully uploaded, it is removed from the cache to free up storage and ensure data consistency.
+
+### Sprint 4
+
+# 9. Ethics
+
+
+
