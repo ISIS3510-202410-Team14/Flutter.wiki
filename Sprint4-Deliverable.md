@@ -13,6 +13,26 @@ Before starting to design and implement micro-optimizations, it's crucial to fir
 
 To maintain uniformity and consistency in our tests both before and after implementing the micro-optimizations, we will establish a testing routine. This routine will include running the application's most critical functions as well as those that are most likely to affect its performance. It's important to note that all tests were conducted on an actual device to ensure that the starting conditions were as consistent as possible.
 
+Test Routine
+Open the application
+Register
+Log in with the newly created account
+Go to the tag section, create 5 new ones and then delete 2 of the recently created ones
+Create 5 new transactions by attaching a transaction photo to each of them
+Go to the History View and view the newly created transaction, enter one of them to see all the transaction details. Finally go back and remove 2 of the newly created transactions
+Go to the budget view and create 3 new ones
+Consult the information contained in the Summary View, including the predictive analysis
+Send 3 suggestions in Settings view
+Close login
+The execution of all the tests performed in the application is carried out on the same device. The following are the technical specifications of this to a large extent:
+
+Android Device
+Device: Alcatel Pixi 2
+Ram: 2 GB LPDDR4X RAM
+Storage: 64 GB
+Processor: Dual-core 1.0 GHz
+OS: Android 14
+
 ## Kotlin
 ### Initial Performance Evaluation
 #### Threading (Time Profiler)
