@@ -10,7 +10,8 @@
 # 2. Micro-optimization 
 
 ## Kotlin
-
+### Initial Performance Evaluation
+#### Threading (Time Profiler)
 
 ## Flutter
 
