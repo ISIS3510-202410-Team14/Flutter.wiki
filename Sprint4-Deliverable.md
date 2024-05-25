@@ -42,6 +42,10 @@ Send 3 suggestions in Settings view
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/dba53e60-a646-47f7-be2c-e0de0c443022)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/e09c18bd-5f6e-4be5-a386-ec3121beb483)
 
+#### GPU Rendering
+
+<img width="334" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/5c309c11-2692-43b8-8fac-d63f59206a12">
+
 
 ## Flutter
 
