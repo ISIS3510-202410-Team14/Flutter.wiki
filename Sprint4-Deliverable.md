@@ -176,6 +176,28 @@ How can the data collected through the chatbot interactions in the app be levera
 
 # 7. Multithreading
 
+## Kotlin
+### Sprint 3
+- Authentication/Register: For the authentication and registration functionalities, we decided to use a "thread" that runs these processes in a separate thread from the main UI thread. This is done to avoid blocking the main thread while performing heavier tasks such as authenticating with Firebase.
+Thread operation:
+Thread Start: When the user clicks the login button, a new Thread is started. This Thread is responsible for authenticating with Firebase.
+Executing Authentication: Within the Thread, we call the authentication function with firebase, to log in with the email and password provided by the user. This operation may take some time, especially if the network is slow.
+Result Handling: Once the authentication is completed (whether successful or failed), the result is handled in the Thread thread. If authentication is successful, the user is redirected to the main view. If authentication fails, an error message is displayed to the user.
+
+### Sprint 4
+
+## Flutter
+### Sprint 3
+- Authentication and Registration: To ensure a smooth and responsive user interface, the authentication and registration processes are executed on separate threads:
+Using Flutter's asynchronous programming model, these processes are delegated to Dart's isolates (independent workers). This means the main UI thread remains unblocked while potentially time-consuming operations, such as network requests or data encryption for login and registration, are performed. Users experience no lag or freezing, contributing to a fluid, seamless interaction with the app.
+- University and User Data Fetching: In a data-centric application like yours, fetching user-specific and university-related data from Firebase can be resource-intensive. To manage this efficiently without impacting user experience:
+Asynchronous Data Fetching: The app utilizes Flutter’s powerful asynchronous features, such as Futures, Streams, and asynchronous await patterns. When a user accesses the app, requests to fetch user profiles or university data are sent asynchronously. This allows the main UI thread to remain responsive, letting users interact with other elements of the app while the data is being loaded.
+- Background Processing for PDF Management: Handling of PDF files, especially their storage and synchronization, is performed on separate threads:
+The saving and loading of PDF documents to and from local storage are executed in background threads, ensuring that these potentially time-consuming operations do not interfere with the user interface.
+Similarly, the upload process to Firebase is handled asynchronously in a background thread, which checks for internet connectivity and completes the upload task without affecting the app's responsiveness.
+
+### Sprint 4
+
 # 8. Caching Strategies
 
 ## Kotlin
