@@ -288,6 +288,8 @@ Similarly, the upload process to Firebase is handled asynchronously in a backgro
 
 ### Sprint 4
 
+- Profile Update Feature: For the profile update functionality, we employ a caching strategy using the Shared Preferences framework to enhance the application's resilience to connectivity issues. This approach ensures that users can update their profile information even when offline. Key data such as the user's area of study, home university, target university, and languages are temporarily stored in Shared Preferences if an internet connection is unavailable at the time of the update attempt. This cached data is securely held until network connectivity is restored. Upon re-establishing a network connection, a BroadcastReceiver, which actively monitors network changes, triggers the synchronization process. The cached data is then automatically uploaded to the Firebase database, ensuring that no user modifications are lost due to connectivity issues. In addition to textual data, the strategy encompasses handling image uploads. While image files are not directly stored in Shared Preferences due to their size, the URI of the selected image is managed locally and uploaded to Firebase Storage once the user is back online. This comprehensive caching strategy not only safeguards user data but also enhances the overall user experience by providing seamless data synchronization and ensuring that updates made during offline periods are reflected in the cloud database without user intervention.
+
 ## Flutter
 ### Sprint 3 
 
