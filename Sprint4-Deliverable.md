@@ -50,6 +50,34 @@ Finally, after examining the code and the console outputs, it was evident that s
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/dba53e60-a646-47f7-be2c-e0de0c443022)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/e09c18bd-5f6e-4be5-a386-ec3121beb483)
 
+**Analysis of Memory Usage and Allocations**
+
+The Android Studio profiling tools are instrumental in observing and diagnosing memory usage and efficiency within applications. The following analysis focuses on specific time frames that represent significant memory usage, particularly during interactions that demand higher resource consumption, such as loading detailed views of universities and residences.
+
+**Detailed Memory Usage Overview**
+
+The memory usage data shows peaks reaching up to 272 MB, which is substantial but not necessarily problematic, depending on the complexity and functionality of the app. Notably, these peaks occur when the app performs data-intensive operations, such as retrieving and displaying detailed information from the university and residence databases.
+
+**Memory Distribution: Java Heap and Native Memory**
+
+- Java Heap: The Java heap memory usage is stable around 28.2 MB. This component of memory usage is largely influenced by routine operations within the app, involving object creation and manipulation.
+
+- Native Memory: A significant amount of memory usage is attributed to native memory, peaking at 166.3 MB. This suggests that the app relies heavily on native libraries, possibly for image processing or handling complex data structures, which are common in apps dealing with media or extensive datasets.
+
+**Analysis of Memory Peaks and Trends**
+
+The profiling timeline points to specific periods where memory usage spikes:
+
+- Initial Load and Main Activities: Memory usage escalates as the app initializes and loads the main interactive elements, such as the university and housing lists. This is expected as the app fetches, processes, and displays large amounts of data.
+
+- Transition Between Activities: As users navigate between different parts of the app, such as moving from the list of universities to detailed views, there is a noticeable increase in memory usage. This could be due to the loading of high-resolution images and detailed information which are memory intensive.
+
+**Memory Allocations Insights**
+
+- Frequent Allocations: Classes such as byte[] and int[] are frequently allocated, reflecting the app's extensive data handling, possibly related to image processing or temporary data buffers.
+
+- Potential Memory Leaks: The allocation patterns reveal that certain objects, like String and Object[], have higher allocations with fewer deallocations. This could indicate potential memory leaks where objects are not being properly released after use.
+
 #### GPU Rendering
 <img width="327" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/51fc35fa-a3b7-43d0-b10b-3ee45c6fa0c5">
 <img width="325" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/a07b700e-5c50-4243-b2a0-a968f3824150">
