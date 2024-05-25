@@ -40,6 +40,11 @@ To analyze the performance of the application, the test routine will be executed
 
 #### Threading (Time Profiler)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/bd9a3642-a7fd-4030-83cb-1aa774d854c3)
+For this initial test, we utilized the native Time Profiler tool, which assists in analyzing CPU usage for each thread of the application according to an execution time scale. The image above shows the results obtained for the most critical threads. According to the tool, the main thread has a load of 58% and exhibits the highest peak CPU usage, along with some delays in specific cases that slightly hinder the user experience. It is common for the main thread to bear more load as it manages the views; however, the percentage is not very high, but it would be beneficial to delegate more tasks to other threads and implement more asynchrony to avoid some bottlenecks.
+
+Using the Android Studio profiler, we identified that the application correctly utilizes multithreading and the suspension and resumption of threads with coroutines. Additionally, the CPU usage percentage does not exceed 35% for most of the application's functions, which is a positive aspect. Related to this, the function that exceeds this score and generate the peak of usage is the Map View with the live location.
+
+Finally, after examining the code and the console outputs, it was evident that some slowdowns were also caused by bugs. For instance, when attempting to log in, several restrictions cannot be met in the view, causing a slight delay during this process.
 
 #### Memory Usage and Allocations
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/dba53e60-a646-47f7-be2c-e0de0c443022)
