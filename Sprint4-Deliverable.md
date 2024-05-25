@@ -54,10 +54,24 @@ To maintain uniformity and consistency in our tests both before and after implem
 <img width="333" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/f8345c97-8230-4606-ac0b-b0eae496a11a"> 
 <img width="328" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/2bcd5212-42dd-4b80-a2e7-45919fa3859c">
 
+### Micro-optimization Implementations
 
+### Final Results with the Changes
 
 
 ## Flutter
+
+### Initial Performance Evaluation
+
+#### Threading (Time Profiler)
+
+#### Memory Usage and Allocations
+
+#### GPU Rendering
+
+### Micro-optimization Implementations
+
+### Final Results with the Changes
 
 # 3. List of Implemented Features 
 
