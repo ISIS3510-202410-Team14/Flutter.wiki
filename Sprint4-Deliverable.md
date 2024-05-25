@@ -38,7 +38,11 @@ Send 3 suggestions in Settings view
 #### Threading (Time Profiler)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/bd9a3642-a7fd-4030-83cb-1aa774d854c3)
 
-### Memory Usage (Allocations)
+#### Memory Usage (Allocations)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/dba53e60-a646-47f7-be2c-e0de0c443022)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/e09c18bd-5f6e-4be5-a386-ec3121beb483)
+
+
 ## Flutter
 
 # 3. List of Implemented Features 
