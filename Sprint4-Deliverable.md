@@ -55,25 +55,27 @@ To maintain uniformity and consistency in our tests both before and after implem
 
 #### 1. Login and Registration Screens:
 
-Overdraw: These screens exhibit considerable overdraw where multiple layers are painted over each other. The use of solid color backgrounds along with overlaid text inputs contributes to this. Excessive overdraw can be observed particularly around the input fields and buttons, where multiple layers (background, input fields, buttons, and texts) overlap.
-GPU Rendering: The login and registration forms involve rendering basic UI components, but the gradients and shadows might be putting unnecessary load on GPU rendering. Simplifying these elements could help reduce the workload on the GPU.
+**Overdraw:** These screens exhibit considerable overdraw where multiple layers are painted over each other. The use of solid color backgrounds along with overlaid text inputs contributes to this. Excessive overdraw can be observed particularly around the input fields and buttons, where multiple layers (background, input fields, buttons, and texts) overlap.
+
+**GPU Rendering:** The login and registration forms involve rendering basic UI components, but the gradients and shadows might be putting unnecessary load on GPU rendering. Simplifying these elements could help reduce the workload on the GPU.
 
 #### 2. Main Navigation Screen:
 
-Overdraw: The primary navigation screen with icons for different sections (like 'Find your exchange') shows minimal overdraw, which is good. However, care should be taken with the use of transparency and overlapping elements in the UI design to keep this in check.
+**Overdraw:** The primary navigation screen with icons for different sections (like 'Find your exchange') shows minimal overdraw, which is good. However, care should be taken with the use of transparency and overlapping elements in the UI design to keep this in check.
 
-GPU Rendering: Given the simplistic design, the GPU load is expected to be low on this screen. However, animations or transitions between screens should be optimized to avoid spikes in GPU usage.
+**GPU Rendering:** Given the simplistic design, the GPU load is expected to be low on this screen. However, animations or transitions between screens should be optimized to avoid spikes in GPU usage.
 
 #### 3. Detail Screens (Universities and Housing):
 
-Overdraw: The detailed view of universities and housing options shows images and overlaid texts. If these elements are not properly managed, they can cause significant overdraw, especially when text overlays on images which might have varying opacities.
-GPU Rendering: Image rendering, especially if high-resolution images are used, can be demanding on the GPU. Efficient image loading and caching mechanisms should be implemented to optimize performance.
+**Overdraw:** The detailed view of universities and housing options shows images and overlaid texts. If these elements are not properly managed, they can cause significant overdraw, especially when text overlays on images which might have varying opacities.
+
+**GPU Rendering:** Image rendering, especially if high-resolution images are used, can be demanding on the GPU. Efficient image loading and caching mechanisms should be implemented to optimize performance.
 
 #### 4. User Profile:
 
-Overdraw: The profile screen with user information and options to edit or upload documents might suffer from overdraw due to multiple text layers and buttons overlapping with the background. Using less layering or merging layers can reduce overdraw.
+**Overdraw:** The profile screen with user information and options to edit or upload documents might suffer from overdraw due to multiple text layers and buttons overlapping with the background. Using less layering or merging layers can reduce overdraw.
 
-GPU Rendering: Similar to other text-heavy screens, the challenge lies in optimizing text rendering. Keeping font rendering sharp and minimizing the use of custom fonts or heavy text shadows can reduce GPU strain.
+**GPU Rendering:** Similar to other text-heavy screens, the challenge lies in optimizing text rendering. Keeping font rendering sharp and minimizing the use of custom fonts or heavy text shadows can reduce GPU strain.
 
 ### Micro-optimization Implementations
 
