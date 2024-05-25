@@ -9,6 +9,10 @@
 
 # 2. Micro-optimization 
 
+Before starting to design and implement micro-optimizations, it's crucial to first assess the application's current performance across areas like memory management, GPU rendering, and threading. We will employ the profiling tools covered in the course for this evaluation.
+
+To maintain uniformity and consistency in our tests both before and after implementing the micro-optimizations, we will establish a testing routine. This routine will include running the application's most critical functions as well as those that are most likely to affect its performance. It's important to note that all tests were conducted on an actual device to ensure that the starting conditions were as consistent as possible.
+
 ## Kotlin
 ### Initial Performance Evaluation
 #### Threading (Time Profiler)
