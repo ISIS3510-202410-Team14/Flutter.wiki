@@ -58,3 +58,57 @@
 - **PDF Document Storage and Upload:** This feature allows users to save PDF documents within the application and automatically uploads them to Firebase when a connection is available. It's designed to ensure document integrity and accessibility regardless of the user's internet connectivity.
 
 ### Sprint 4 Features
+
+# 4. Business Questions
+
+### Sprint 2 BQ's
+Type 1 - App's Telemetry:
+How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices? (Santiago Vela)
+
+Type 1 - App's Telemetry:
+What is the average response time for the app when users access universities through home, and does it meet the predefined goal of providing a swift and seamless experience? - (Juan Lora)
+
+Type 2 - Direct user experience improvement:
+How many times the user has abandoned the exchange program search process before completion? (Completion is clicking on requirements) - (Luis Angel)
+
+Type 2 - Direct user experience improvement:
+How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates?(Santiago Bernal)
+
+Type 3 - Features analysis:
+Which sections of the main page are the most used by users? (Juan Camilo)
+
+Which specific functionalities related to the University view, such as university requirements, links, etc., are most utilized?
+### Sprint 3 BQ's
+
+Type 1 - App's Telemetry:
+How long is the login response time to enter the main screen of the application? (Juan Lora)
+
+
+Type 2 - Direct user experience improvement:
+How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
+
+
+Type 2 - Direct user experience improvement:
+
+By analyzing the user's preferred filters and past interactions, can the app provide personalized notifications or reminders about upcoming application deadlines or relevant events for their chosen universities? (Santiago Vela)
+
+Type 1 - App's Telemetry
+
+What is the average daily crash rate of the app as reported by Firebase Crashlytics, and how does this rate compare to our predefined stability target?( Santiago Rodriguez Bernal)
+
+Type 3 - Features analysis
+What is the impact on user engagement frequency and retention rates of "Personalized Recommendation" feature compared to the current "Search" functionality ? (Juan Camilo Gonzales)
+
+Type 4 - Benefits from Data:
+
+How can the data collected through the chatbot interactions in the app be leveraged to provide valuable insights, particularly focusing on the most frequently asked questions, to support the internationalization department's objectives? ( Juan Camilo Pacheco)
+
+### Sprint 4 BQ's
+
+# 5. Eventual Connectivity Strategies
+
+# 6. Local Storage
+
+# 7. Multithreading
+
+# 8. Caching Strategies
