@@ -44,6 +44,9 @@ To maintain uniformity and consistency in our tests both before and after implem
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/e09c18bd-5f6e-4be5-a386-ec3121beb483)
 
 #### GPU Rendering
+<img width="327" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/51fc35fa-a3b7-43d0-b10b-3ee45c6fa0c5">
+<img width="325" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/a07b700e-5c50-4243-b2a0-a968f3824150">
+
 
 <img width="334" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/5c309c11-2692-43b8-8fac-d63f59206a12"> 
 <img width="329" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/75f6c015-3fcf-43b7-a35d-ab0f405831e8">
