@@ -282,6 +282,22 @@ otra cosa para poner
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/47d356a4-1418-4c16-a9b2-edda217ae673)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/16af8f31-4766-4bc0-a92c-b88877f7d02b)
 
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/42e52726-3773-4387-9272-87b8e0bb468c)
+
+After applying micro-optimizations, the overall memory usage of the application shows a significant improvement. The total memory now peaks at approximately 184.8 MB, which is a decrease from the previous peak of 189.2 MB. This reduction suggests that the optimizations have effectively minimized the resources required by the application. Additionally, the Java Heap usage has decreased substantially from about 23 MB to 14.4 MB. This reduction is particularly important as it indicates a more efficient management of Java objects, possibly through better garbage collection strategies or by eliminating unnecessary object retention.
+
+One noticeable change in the memory profile is the smoother transitions between different memory states. Previously, sharp spikes were evident during activity transitions, indicating abrupt changes in memory demand. Now, these transitions appear smoother, suggesting a more controlled and gradual allocation and deallocation of memory resources. This is beneficial for maintaining a stable application performance, especially during user interactions that involve switching between different activities.
+
+However, there is a slight increase in Native memory usage, from 108.5 MB to about 123.6 MB. This increase might be worth investigating further. It could be necessary due to the optimization process itself, perhaps due to more extensive use of native libraries or frameworks that handle certain data or graphical elements more efficiently at the cost of higher native memory consumption.
+
+**Heap Allocations Analysis**
+
+The heap allocations show a more disciplined management of memory post-optimization. The allocation and deallocation patterns across various classes have become more balanced, suggesting that the application is handling object creation and destruction more efficiently. This is evident from the improved ratios of allocations to deallocations, particularly in classes such as String and char[], which previously hinted at potential memory leaks. Now, these show a healthier balance, indicating that memory leak issues might have been addressed.
+
+Furthermore, the allocation details reflect a concerted effort to clean up resources effectively. The presence of classes like NativeAllocationRegistry$CleanerThunk and NativeAllocationRegistry$CleanerRunner in the allocations list points to mechanisms put in place to ensure thorough cleanup of native resources, which could explain the increase in native memory usage. These classes are typically involved in the cleanup of native code resources, ensuring that memory is not left allocated after it is no longer needed.
+
+**Conclusion**
+The optimizations have clearly had a positive impact on the memory management of the application. The reduction in Java Heap usage and the smoother memory usage profile are indicative of successful optimization efforts. However, the increase in Native memory usage should be monitored to ensure it does not lead to inefficiencies or potential new memory issues.
 
 
 #### GPU Rendering
@@ -308,6 +324,8 @@ Following the implementation of micro-optimization strategies in your app, the u
 **Main Interface and Navigation:** The main interface, including the navigation between different sections (like finding exchanges or housing), shows a smoother rendering experience. The optimizations seem to have streamlined the transitions and animations, making the user interactions more fluid.
 
 **Image Loading and Display:** The rendering of images, particularly in the detailed view sections, has been optimized. This is likely due to improved image handling techniques such as better image compression and optimized loading processes, which help in reducing the memory footprint and GPU load.
+
+**Conclusion**
 
 The micro-optimizations implemented in our app have effectively addressed critical performance issues related to GPU rendering and overdraw. These enhancements help in delivering a more polished and performance-efficient application. 
 ## Flutter
