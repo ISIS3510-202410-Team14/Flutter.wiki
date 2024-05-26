@@ -414,49 +414,37 @@ The micro-optimizations implemented in our app have effectively addressed critic
 # 4. Business Questions
 
 ### Sprint 2 BQ's
-Type 1 - App's Telemetry:
-How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices? (Santiago Vela)
+Type 1 - App's Telemetry: How frequently does our exchange program app experience crashes or slowdowns on the most commonly used student devices? (Santiago Vela)
 
-Type 1 - App's Telemetry:
-What is the average response time for the app when users access universities through home, and does it meet the predefined goal of providing a swift and seamless experience? - (Juan Lora)
+Type 1 - App's Telemetry: What is the average response time for the app when users access universities through home, and does it meet the predefined goal of providing a swift and seamless experience? - (Juan Lora)
 
-Type 2 - Direct user experience improvement:
-How many times the user has abandoned the exchange program search process before completion? (Completion is clicking on requirements) - (Luis Angel)
+Type 2 - Direct user experience improvement: How many times the user has abandoned the exchange program search process before completion? (Completion is clicking on requirements) - (Luis Angel)
 
-Type 2 - Direct user experience improvement:
-How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates?(Santiago Bernal)
+Type 2 - Direct user experience improvement: How many universities has the user favorited within the app, and can we use this information to tailor recommendations or provide personalized updates?(Santiago Bernal)
 
-Type 3 - Features analysis:
-Which sections of the main page are the most used by users? (Juan Camilo)
+Type 3 - Features analysis: Which sections of the main page are the most used by users? (Juan Camilo)
 
-Type 3 - Features analysis
-Which specific functionalities related to the University view, such as university requirements, links, etc., are most utilized? (Juan Pacheco)
+Type 3 - Features analysis: Which specific functionalities related to the University view, such as university requirements, links, etc., are most utilized? (Juan Pacheco)
+
 ### Sprint 3 BQ's
 
-Type 1 - App's Telemetry:
-How long is the login response time to enter the main screen of the application? (Juan Lora)
+Type 1 - App's Telemetry: How long is the login response time to enter the main screen of the application? (Juan Lora)
 
-Type 2 - Direct user experience improvement:
-How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
+Type 2 - Direct user experience improvement: How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
 
-Type 2 - Direct user experience improvement:
+Type 2 - Direct user experience improvement: By analyzing the user's preferred filters and past interactions, can the app provide personalized notifications or reminders about upcoming application deadlines or relevant events for their chosen universities? (Santiago Vela)
 
-By analyzing the user's preferred filters and past interactions, can the app provide personalized notifications or reminders about upcoming application deadlines or relevant events for their chosen universities? (Santiago Vela)
+Type 1 - App's Telemetry: What is the average daily crash rate of the app as reported by Firebase Crashlytics, and how does this rate compare to our predefined stability target? (Santiago Rodriguez Bernal)
 
-Type 1 - App's Telemetry
+Type 3 - Features analysis: What is the impact on user engagement frequency and retention rates of "Personalized Recommendation" feature compared to the current "Search" functionality? (Juan Camilo Gonzales)
 
-What is the average daily crash rate of the app as reported by Firebase Crashlytics, and how does this rate compare to our predefined stability target?( Santiago Rodriguez Bernal)
-
-Type 3 - Features analysis
-What is the impact on user engagement frequency and retention rates of "Personalized Recommendation" feature compared to the current "Search" functionality ? (Juan Camilo Gonzales)
-
-Type 4 - Benefits from Data:
-
-How can the data collected through the chatbot interactions in the app be leveraged to provide valuable insights, particularly focusing on the most frequently asked questions, to support the internationalization department's objectives? ( Juan Camilo Pacheco)
+Type 4 - Benefits from Data: How can the data collected through the chatbot interactions in the app be leveraged to provide valuable insights, particularly focusing on the most frequently asked questions, to support the internationalization department's objectives? (Juan Camilo Pacheco)
 
 ### Sprint 4 BQ's
 
 Type 3 - Features analysis: How often do users update their profile information, and what specific sections of the profile are updated most frequently? (Angel Angarita)
+
+Type 4 - Benefits from Data: Which universities have the highest number of positive interactions (favorites, positive comments), and how can we use this information to recommend nearby residences? (Juan Lora)
 
 # 5. Eventual Connectivity Strategies
 ## Kotlin
@@ -506,12 +494,9 @@ In the event that from the beginning of the application the user does not have a
 
 ## Flutter
 ### Sprint 3
-- University Favorites: To support offline access to favorited universities, the app utilizes sqflite, a SQLite plugin for Flutter. This approach offers robust, platform-independent local database storage, allowing structured data storage and retrieval:
+- University Favorites: To support offline access to favorited universities, the app utilizes sqflite, a SQLite plugin for Flutter. This approach offers robust, platform-independent local database storage, allowing structured data storage and retrieval: The local database stores all text information of all universities, but Favorited Universities essential information such as university names, descriptions, images, and any pertinent details the user might need as the Fact Sheet are stored locally. This data is then available for instant retrieval within the app, enhancing the user experience by providing fast, reliable access to key information, regardless of connectivity status.
 
-The local database stores all text information of all universities, but Favorited Universities essential information such as university names, descriptions, images, and any pertinent details the user might need as the Fact Sheet are stored locally. This data is then available for instant retrieval within the app, enhancing the user experience by providing fast, reliable access to key information, regardless of connectivity status.
-
-- Temporary Local Storage for PDF Documents: To support offline functionality, the app uses the device's local storage capabilities to temporarily store PDF files:
-PDF documents are stored in a secure, isolated storage space on the device using Flutter's built-in file system libraries.
+- Temporary Local Storage for PDF Documents: To support offline functionality, the app uses the device's local storage capabilities to temporarily store PDF files: PDF documents are stored in a secure, isolated storage space on the device using Flutter's built-in file system libraries.
 Metadata about each document (such as file name, size, and intended Firebase path) is also stored to facilitate efficient management and synchronization.
 This local storage solution is essential for managing documents when the app is used in offline modes, ensuring users can work with their files without interruption.
 
