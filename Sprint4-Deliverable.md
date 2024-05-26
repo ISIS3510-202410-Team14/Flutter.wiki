@@ -117,6 +117,9 @@ The profiling timeline points to specific periods where memory usage spikes:
 #### Threading (Time Profiler)
 #### Memory Usage and Allocations
 #### GPU Rendering
+<img width="350" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/eb94cc88-f131-46e5-8f4e-f24bc832cd87">
+<img width="350" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/f55c2714-4ccc-4329-8f9b-f2f3e1653fc9">
+
 ## Flutter
 
 ### Initial Performance Evaluation
