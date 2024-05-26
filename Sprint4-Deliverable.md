@@ -234,6 +234,9 @@ How can the data collected through the chatbot interactions in the app be levera
 
 ### Sprint 4 BQ's
 
+Type 3 - Features analysis: How often do users update their profile information, and what specific sections of the profile are updated most frequently? (Angel Angarita)
+
+
 # 5. Eventual Connectivity Strategies
 ## Kotlin
 
