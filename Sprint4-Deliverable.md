@@ -34,6 +34,8 @@ To maintain uniformity and consistency in our tests both before and after implem
 - Processor: Dual-core 1.0 GHz
 - OS: Android 9.0
 
+#### Android Device for Flutter
+
 ## Kotlin
 ### Initial Performance Evaluation
 To analyze the performance of the application, the test routine will be executed repeatedly using various tools such as Time Profiler and Allocations, aiming to evaluate how the application behaves in different environments. Below are some images showing the results of these tests, along with the interpretation and analysis of the findings.
