@@ -160,6 +160,7 @@ The profiling timeline points to specific periods where memory usage spikes:
 ### Sprint 4 Features
 - **Residence/Housing Information:** This functionality allows you to browse the various student housing options, enter the details of each one, and view their general description, services offered, price, location, and distance from the university. It also provides access to the official website to start the process if the student is interested in renting it.
 - **User Profile:** This functionality allows the registered user to enter more personal information, including their field of study, the university they are currently attending, the university they aspire to for the exchange, the languages they speak, and a profile photo.
+- **Document Upload:** This functionality allows the user to access the files on their phone and upload them to the application, making it easier to send these documents according to the requirements of the university they are interested in for the exchange.
 
 ## Flutter
 
@@ -182,6 +183,9 @@ The profiling timeline points to specific periods where memory usage spikes:
 - **PDF Document Storage and Upload:** This feature allows users to save PDF documents within the application and automatically uploads them to Firebase when a connection is available. It's designed to ensure document integrity and accessibility regardless of the user's internet connectivity.
 
 ### Sprint 4 Features
+- **Residence/Housing Information:** This functionality allows you to browse the various student housing options, enter the details of each one, and view their general description, services offered, price, location, and distance from the university. It also provides access to the official website to start the process if the student is interested in renting it.
+- **User Profile:** This functionality allows the registered user to enter more personal information, including their field of study, the university they are currently attending, the university they aspire to for the exchange, the languages they speak, and a profile photo.
+- **Document Upload:** This functionality allows the user to access the files on their phone and upload them to the application, making it easier to send these documents according to the requirements of the university they are interested in for the exchange.
 
 # 4. Business Questions
 
