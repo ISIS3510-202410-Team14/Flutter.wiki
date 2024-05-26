@@ -120,6 +120,11 @@ The profiling timeline points to specific periods where memory usage spikes:
 <img width="350" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/eb94cc88-f131-46e5-8f4e-f24bc832cd87">
 <img width="350" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/f55c2714-4ccc-4329-8f9b-f2f3e1653fc9">
 
+<img width="360" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/515c4e55-537a-4ad4-b21e-f902a91e171c">
+<img width="349" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/f3e14d17-9a90-43e9-b899-44147e28467a">
+
+<img width="353" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/2085092c-688f-45ea-b3cc-f7abbf8bbf09">
+
 ## Flutter
 
 ### Initial Performance Evaluation
