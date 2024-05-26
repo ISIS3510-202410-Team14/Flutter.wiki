@@ -280,7 +280,8 @@ otra cosa para poner
 #### Memory Usage and Allocations
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/47d356a4-1418-4c16-a9b2-edda217ae673)
-![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/2e5fe409-9e83-4f78-a9c0-9f1431968ff4)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/16af8f31-4766-4bc0-a92c-b88877f7d02b)
+
 
 
 #### GPU Rendering
