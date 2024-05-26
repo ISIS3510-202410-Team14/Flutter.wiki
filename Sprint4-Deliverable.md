@@ -113,7 +113,10 @@ The profiling timeline points to specific periods where memory usage spikes:
 
 ## Micro-optimization Implementations
 
-To apply micro-optimization strategies in the `ResidenceActivity` code, we can focus on the following areas: minimizing work on the main thread, reducing the number of unnecessary Firebase references, and improving listener management. Here are some specific adjustments and improvements you can make:
+### 1 Micro-optimization:
+
+
+In the `ResidenceActivity` code, we can focus on the following areas: minimizing work on the main thread, reducing the number of unnecessary Firebase references, and improving listener management. Here are some specific adjustments and improvements you can make:
 
 1. **Reducing Work on the Main Thread**
    - Avoid performing heavy or long-lasting operations on the main thread, such as Firebase queries. You can move some of these operations to a background thread if necessary.
@@ -134,7 +137,7 @@ To apply micro-optimization strategies in the `ResidenceActivity` code, we can f
 <img width="1070" alt="Captura de pantalla 2024-05-25 a la(s) 9 15 54 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/df5b603b-0440-467e-86f5-3e1e29685785">
 
 
-## Summary of Improvements
+### Explanations of Improvements:
 
 ### Reducing Work on the Main Thread:
 - Firebase queries are handled with `addListenerForSingleValueEvent` to retrieve data only once.
@@ -148,9 +151,9 @@ To apply micro-optimization strategies in the `ResidenceActivity` code, we can f
 ### Better Listener Management:
 - Initialization and handling of favorites have been moved to specific methods to improve code clarity and organization.
 
+### 2 Micro-optimization:
 
-
-Here are the suggestions for micro-optimization in the `ProfileActivity` Kotlin code:
+In the `ProfileActivity` we found code that can be optimized:
 
 1. **Avoiding Repeated References to Firebase**
    Store Firebase references in local variables to avoid repetitive calls.
@@ -184,7 +187,10 @@ Here are the suggestions for micro-optimization in the `ProfileActivity` Kotlin 
 
 - **Local Functions for Reusability:** A local function `getValueOrFallback` is used to handle null or empty values more efficiently and reusable.
 
-To optimize the AdapterChat code, you can apply several micro-optimization strategies. Here are some of them:
+
+### 3 Micro-optimization:
+
+In the `AdapterChat` we found several micro-optimization strategies that were implemented
 
 1. **Proper ViewHolder Usage**
    The MyViewHolder class is already used correctly, but some improvements can be made.
@@ -222,11 +228,10 @@ The getItemCount function is simplified using an expression instead of a block.
 
 Unnecessary imports such as Intent and Picasso are removed, as they are not used in this specific code.
 
+### 4 Micro-optimization:
 
+In the `ChatActivity2` we found several micro-optimization strategies that were implemented
 
-
-
-otra cosa para poner
 
 1. **Object Creation Reduction**
    Avoid repeated creation of objects that can be reused, such as SharedPreferences.Editor.
