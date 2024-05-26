@@ -1,4 +1,4 @@
-# Repositories
+1. # Repositories
 
 - Kotlin repository: [Android-App](https://github.com/ISIS3510-202410-Team14/Kotlin)
 
@@ -466,6 +466,9 @@ In the event that from the beginning of the application the user does not have a
 - Profile Update Feature: For updating the user profile, an "offline-first" strategy is implemented, backed by a caching mechanism using Shared Preferences. When users attempt to update their profile without an internet connection, their modified data is cached locally. This cached data includes text fields like area of study and university details, as well as the URI of a selected profile image. Upon re-establishing an internet connection, the application automatically syncs this cached data with Firebase, updating the database and ensuring the user's changes are preserved. During this process, visual feedback via a progress dialog and Toast messages keeps the user informed about the status of their data synchronization. If initial attempts to update the profile fail due to network issues, the application provides an option to retry the submission, enhancing user experience by managing intermittent connectivity effectively.
 
 - Residences Information Feature: This functionality adopts an always-online approach, as the information about residences and their images is retrieved from the database for the application's home screen and each residence's detailed view. Considering this, we've decided to add a favorites list linked to the registered user. When a user marks a residence as a favorite, the related information is stored locally on the device. This ensures that if the user loses connection at any point, they can still access the information of the residences they've marked as favorites without any issues. Once the connection is restored, all available residences for the exchange will be reloaded.
+
+
+- PDF upload feature: The eventual connectivity strategy is reinforced by the caching system implemented for file uploads to Firebase Storage. When the user attempts to upload a file and there is no Internet connection available, instead of aborting the operation, the file is saved locally in the device's memory along with any associated messages. This tactic allows the application to remain functional even in fluctuating or intermittent network conditions. When internet connectivity is restored, the app automatically checks for files in the cache and uploads them to Firebase Storage asynchronously. This ensures that user data is processed and uploaded as soon as the connection is available again, minimizing the possibility of data loss and delivering a more robust and reliable user experience. Additionally, maintaining a local copy of the selected files improves the efficiency and speed of the application as there is no need to reselect files in the event of an initial upload failure. In summary, the implemented caching system reinforces the eventual connectivity strategy by allowing the application to maintain its functionality and efficiency even in environments with variable connectivity.
 
 ## Flutter
 ### Sprint 3 
