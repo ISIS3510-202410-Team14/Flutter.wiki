@@ -300,10 +300,10 @@ From a maintenance perspective, removing dead code improves code readability and
 
 Lastly, eliminating redundant and unused code promotes best practices in software development, encouraging a minimalist and efficient approach to programming. This not only optimizes the current application but also sets a strong foundation for future development, ensuring that new features are integrated cleanly and efficiently without adding unnecessary complexity.
 
-
-
 ### Final Results with the Changes
 #### Threading (Time Profiler)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/e552e636-6a18-4d65-9fff-d812462d4876)
+
 #### Memory Usage and Allocations
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/47d356a4-1418-4c16-a9b2-edda217ae673)
@@ -475,6 +475,7 @@ Type 3 - Features analysis: How often do users update their profile information,
 
 # 5. Eventual Connectivity Strategies
 ## Kotlin
+### Sprint 3
 
 - Authenticaction Feature: For login, an online first strategy is implemented, followed by a cache implementation based on the shared preferences structure. Basically, when you start the application and log in with an internet connection, this user session is saved in the cache. When the connection is lost, the user can continue browsing their session without having to log in again thanks to the information being temporarily stored in the cache. Once the connection is recovered, the user's login information is removed from the cache with the same shared preferences model.
 In the event that from the beginning of the application the user does not have an internet connection, if he tries to log in he will see a "network error" message but will have the possibility of using the next time button to navigate the application without problem.
