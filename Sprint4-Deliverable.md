@@ -226,6 +226,49 @@ Unnecessary imports such as Intent and Picasso are removed, as they are not used
 
 
 
+otra cosa para poner
+
+1. **Object Creation Reduction**
+   Avoid repeated creation of objects that can be reused, such as SharedPreferences.Editor.
+
+2. **SharedPreferences Usage**
+   SharedPreferences management can be improved to avoid repetitive calls to edit and apply.
+
+3. **Usage of Local Variables**
+   Store the results of functions or properties that are used multiple times in local variables to avoid repeated calculations.
+
+4. **Optimization of Send Button Listener**
+   Minimize operations within the OnClickListener of the send message button.
+
+5. **Usage of Coroutines**
+   Using coroutines for network and database operations can improve performance and code readability.
+
+6. **Optimization of isInternetAvailable Function**
+   Reuse the ConnectivityManager object instead of fetching it every time the function is called.
+
+<img width="879" alt="Captura de pantalla 2024-05-25 a la(s) 9 49 51 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/9ae80582-f753-4f67-87d3-60639639b0e0">
+
+<img width="923" alt="Captura de pantalla 2024-05-25 a la(s) 9 50 21 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/f4cdacac-7037-40b3-823d-6b5f42857fc3">
+
+
+<img width="743" alt="Captura de pantalla 2024-05-25 a la(s) 9 50 54 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/3b1b5f4e-26eb-48d6-912b-936fe2cd8bf1">
+
+### Explanations of Improvements:
+
+**Initialization of ConnectivityManager:**
+   connectivityManager is initialized only once in onCreate and reused in isInternetAvailable.
+
+**Usage of Coroutines:**
+   Network and database operations are performed on a Dispatchers.IO to avoid blocking the main thread. lifecycleScope is used to safely launch coroutines.
+
+**Optimization of Send Button Listener:**
+   Operations within the OnClickListener are minimized, and network operations are handled asynchronously with coroutines.
+
+**SharedPreferences Management:**
+   SharedPreferences editing is optimized using apply() instead of commit(), which is more efficient.
+
+
+
 
 
 
