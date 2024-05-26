@@ -158,6 +158,9 @@ The profiling timeline points to specific periods where memory usage spikes:
 - **Multithreading:** It is possible to save photos on files in any of the platforms. In this way, it is possible to access these no matter how good is internet connection.
 
 ### Sprint 4 Features
+- **Residence/Housing Information:** This functionality allows you to browse the various student housing options, enter the details of each one, and view their general description, services offered, price, location, and distance from the university. It also provides access to the official website to start the process if the student is interested in renting it.
+- **User Profile:** This functionality allows the registered user to enter more personal information, including their field of study, the university they are currently attending, the university they aspire to for the exchange, the languages they speak, and a profile photo.
+
 ## Flutter
 
 ### Sprint 2 Features
@@ -256,10 +259,8 @@ In the event that from the beginning of the application the user does not have a
 
 - Map and Chatbot: As these services depend on requests to external providers such as Google and OpenAI, rendering them unable to function offline, we implement a Network only strategy to ensure they operate correctly. To avoid anti-patterns such as blocked app behavior or non-informative error messages, when users attempt to access these features without an internet connection, we provide a Generic fallback strategy. This approach involves displaying a specific fallback message, thereby preventing users from encountering frustrating dead ends. This fallback message clearly communicates the need for an internet connection to access these features, ensuring transparency and maintaining a positive user experience even in the absence of connectivity.
 
-
-
-
 ### Sprint 4
+
 # 6. Local Storage
 ### Kotlin
 ### Sprint 3
