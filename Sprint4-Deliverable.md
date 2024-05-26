@@ -286,6 +286,8 @@ Lastly, eliminating redundant and unused code promotes best practices in softwar
 #### Threading (Time Profiler)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/e552e636-6a18-4d65-9fff-d812462d4876)
 
+According to the reevaluation of the application's performance using time profiling, the micro-optimizations applied have resulted in a substantial reduction in CPU usage and improved thread management. Specifically, the peak CPU usage decreased from 58% to 41%, and the overall CPU usage reduced from 35% to 28%. Additionally, the load on the main thread was reduced, indicating enhanced performance. The reduction in the number of active threads from 129 to 105 indicates better thread management and reduced concurrency overhead. The streamlined thread activities and fewer concurrency spikes contribute to a smoother and more responsive application. This analysis supports the conclusion that the micro-optimizations were successful, leading to improved performance metrics and a better overall user experience.
+
 #### Memory Usage and Allocations
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/47d356a4-1418-4c16-a9b2-edda217ae673)
