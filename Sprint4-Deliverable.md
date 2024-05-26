@@ -150,6 +150,45 @@ To apply micro-optimization strategies in the `ResidenceActivity` code, we can f
 
 
 
+Here are the suggestions for micro-optimization in the `ProfileActivity` Kotlin code:
+
+1. **Avoiding Repeated References to Firebase**
+   Store Firebase references in local variables to avoid repetitive calls.
+
+2. **Using Local Variables**
+   Store the current user and their ID in local variables to avoid multiple accesses to Firebase Auth.
+
+3. **Using Lambda Expressions**
+   Utilize lambda expressions to avoid repetitions and improve readability.
+
+4. **Optimizing Images with Picasso**
+   Reduce the number of calls to Picasso by setting the default image outside the URL check.
+
+
+
+<img width="758" alt="Captura de pantalla 2024-05-25 a la(s) 9 37 50 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/932ba57e-8df3-4bf5-869c-de971c9f4586">
+
+<img width="569" alt="Captura de pantalla 2024-05-25 a la(s) 9 40 32 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/15b5b231-81ba-479a-b495-06bbca622c71">
+
+
+
+### Explanations of Improvements:
+
+- **Setting Click Listeners in a Separate Method:** To keep `onCreate` clean and organized, button listeners are set up in a separate method (`setupClickListeners`).
+
+- **Using apply for Bundles and Intents:** `apply` is used to initialize the Bundle and Intent more concisely and readable.
+
+- **Using Local Variables:** References to FirebaseAuth and FirebaseDatabase are stored in local variables to avoid multiple calls.
+
+- **Picasso Optimization:** Default image setup in case the image URL is empty or null.
+
+- **Local Functions for Reusability:** A local function `getValueOrFallback` is used to handle null or empty values more efficiently and reusable.
+
+
+
+
+
+
 
 
 
