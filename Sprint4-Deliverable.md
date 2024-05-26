@@ -278,6 +278,11 @@ otra cosa para poner
 ### Final Results with the Changes
 #### Threading (Time Profiler)
 #### Memory Usage and Allocations
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/47d356a4-1418-4c16-a9b2-edda217ae673)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/2e5fe409-9e83-4f78-a9c0-9f1431968ff4)
+
+
 #### GPU Rendering
 <img width="350" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/eb94cc88-f131-46e5-8f4e-f24bc832cd87">
 <img width="350" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/f55c2714-4ccc-4329-8f9b-f2f3e1653fc9">
