@@ -212,10 +212,8 @@ Which specific functionalities related to the University view, such as universit
 Type 1 - App's Telemetry:
 How long is the login response time to enter the main screen of the application? (Juan Lora)
 
-
 Type 2 - Direct user experience improvement:
 How many times has each university been favorited by users within the app, and can we use this data to tailor recommendations or provide personalized updates? (Angel Angarita)
-
 
 Type 2 - Direct user experience improvement:
 
@@ -250,6 +248,7 @@ In the event that from the beginning of the application the user does not have a
 - Map: In the case of the map, this is a functionality that uses the Google Maps API, therefore, the strategy in this case is that once the user enters the application with an internet connection and accesses the map, the locations of The universities are saved in the temporary cache and likewise with the current location, the last one that was when the user had a connection was recorded. By losing the internet then, the user can access the map again and view the locations without any problem. Once the connection is restored, all the information in the temporary cache is deleted. In this case there is no particular cache structure, since being the Google Maps API there is an integration that allows the data to be saved.
 
 - Microphone Search: For voice search with the activation of the device's microphone sensor, this use is done through integration with Google services, therefore when the user does not have a connection they can see on the screen that this condition is marked and therefore so you can't use the same one. In this way, to address the eventual connectivity scenario, in this case it goes hand in hand with the list offered of universities to go on exchange, which is displayed in the same search bar of the microphone. This information remains loaded despite not having an internet connection because these university names are saved locally thanks to the Android API used to activate this sensor.
+
 ### Sprint 4
 
 - Profile Update Feature: For updating the user profile, an "offline-first" strategy is implemented, backed by a caching mechanism using Shared Preferences. When users attempt to update their profile without an internet connection, their modified data is cached locally. This cached data includes text fields like area of study and university details, as well as the URI of a selected profile image. Upon re-establishing an internet connection, the application automatically syncs this cached data with Firebase, updating the database and ensuring the user's changes are preserved. During this process, visual feedback via a progress dialog and Toast messages keeps the user informed about the status of their data synchronization. If initial attempts to update the profile fail due to network issues, the application provides an option to retry the submission, enhancing user experience by managing intermittent connectivity effectively.
@@ -277,6 +276,8 @@ In the event that from the beginning of the application the user does not have a
 
 ### Sprint 4
 
+- **Residence Information:** In the DefaultApp class of the application, a Room database is set up to manage the local storage of favorited residence data, ensuring reliable offline access and enhanced performance. By storing details such as residence names, images, and IDs, the app allows users to access and interact with this data even without an internet connection. Any changes made to the data, like updating favorite statuses, are saved locally, ensuring data integrity and consistency across app sessions. To keep the local data synchronized with the backend, implementing a mechanism that updates the local database with remote changes whenever the device is online could further enhance the user experience. This strategic use of Room as part of the local storage solution significantly contributes to the app’s functionality.
+
 ## Flutter
 ### Sprint 3
 - University Favorites: To support offline access to favorited universities, the app utilizes sqflite, a SQLite plugin for Flutter. This approach offers robust, platform-independent local database storage, allowing structured data storage and retrieval:
@@ -289,6 +290,7 @@ Metadata about each document (such as file name, size, and intended Firebase pat
 This local storage solution is essential for managing documents when the app is used in offline modes, ensuring users can work with their files without interruption.
 
 ### Sprint 4
+
 # 7. Multithreading
 
 ## Kotlin
@@ -302,6 +304,7 @@ Result Handling: Once the authentication is completed (whether successful or fai
 ### Sprint 4
 
 ## Flutter
+
 ### Sprint 3
 - Authentication and Registration: To ensure a smooth and responsive user interface, the authentication and registration processes are executed on separate threads:
 Using Flutter's asynchronous programming model, these processes are delegated to Dart's isolates (independent workers). This means the main UI thread remains unblocked while potentially time-consuming operations, such as network requests or data encryption for login and registration, are performed. Users experience no lag or freezing, contributing to a fluid, seamless interaction with the app.
