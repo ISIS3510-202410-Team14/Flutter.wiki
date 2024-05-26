@@ -274,9 +274,31 @@ In the `ChatActivity2` we found several micro-optimization strategies that were 
 
 
 
+### 5 Micro-optimization, Deleting code that is not been used:
 
 
+The decision to delete unused code in our Kotlin application has been crucial for optimizing its performance and efficiency. During the cleanup process, we removed obsolete and redundant code fragments from various activities, including BúsquedaDeVozActivity, ChatActivity2, EditActivity, ListadoActivity2, MainActivity, and MapActivity. This deletion encompassed not only functional code but also associated imports that were no longer necessary. Additionally, we completely removed the classes UniversityActivity2, UniversityActivity3, and UniversityActivity4 due to the implementation of an adapter that consolidated their functionalities, resulting in a significant reduction of the total codebase.
 
+Eliminating unnecessary code has multiple benefits in terms of performance and CPU usage. First, it reduces the size of the final APK file, which in turn decreases installation time and storage consumption on users' devices. A smaller file size also translates to lower RAM usage, enhancing the application's speed and reducing the likelihood of crashes due to memory shortages.
+
+<img width="729" alt="Captura de pantalla 2024-05-25 a la(s) 7 29 43 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/54b9a46e-2567-4b37-aef5-9404a5b378ff">
+
+
+<img width="592" alt="Captura de pantalla 2024-05-25 a la(s) 7 30 54 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/4bcde31b-d436-4c29-bec0-1e9436d9ba5a">
+
+In terms of processing, reducing the amount of code means that the compiler and runtime have fewer instructions to handle. This results in faster compilation times and more efficient code execution, as the CPU does not need to process code paths that are never used. Moreover, cleaning up the codebase makes it easier to identify and optimize critical dependencies, allowing the CPU to focus its resources on executing only the necessary and optimized tasks.
+
+From a maintenance perspective, removing dead code improves code readability and maintainability. Developers can work more efficiently with a clean and organized codebase, reducing the chance of errors and facilitating the implementation of new features. Additionally, cleaner and more concise code is easier to review and audit, enhancing the security and quality of the software.
+
+
+<img width="749" alt="Captura de pantalla 2024-05-25 a la(s) 7 32 38 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/824ea0c2-22c2-40d4-abfe-a0606c63dee8">
+
+
+<img width="1440" alt="Captura de pantalla 2024-05-25 a la(s) 7 35 22 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/a334eab3-d579-41f5-9f5c-3854b734fe52">
+
+<img width="834" alt="Captura de pantalla 2024-05-25 a la(s) 7 36 37 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/ef15de3f-5d19-4c1a-ad83-d38b3fe37d70">
+
+Lastly, eliminating redundant and unused code promotes best practices in software development, encouraging a minimalist and efficient approach to programming. This not only optimizes the current application but also sets a strong foundation for future development, ensuring that new features are integrated cleanly and efficiently without adding unnecessary complexity.
 
 
 
