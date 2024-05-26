@@ -283,6 +283,9 @@ From a maintenance perspective, removing dead code improves code readability and
 Lastly, eliminating redundant and unused code promotes best practices in software development, encouraging a minimalist and efficient approach to programming. This not only optimizes the current application but also sets a strong foundation for future development, ensuring that new features are integrated cleanly and efficiently without adding unnecessary complexity.
 
 ### Final Results with the Changes
+
+The following are the results for the proposed test scenario. This section aims to reassess performance and determine the effectiveness of the applied micro-optimizations.
+
 #### Threading (Time Profiler)
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/e552e636-6a18-4d65-9fff-d812462d4876)
 
