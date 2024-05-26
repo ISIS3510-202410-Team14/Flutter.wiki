@@ -130,12 +130,9 @@ In the `ResidenceActivity` code, we can focus on the following areas: minimizing
 4. **Avoiding Code Repetition**
    - Reuse code whenever possible to avoid duplication and improve readability.
 
-
-
 <img width="1084" alt="Captura de pantalla 2024-05-25 a la(s) 9 14 45 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/b5a18f81-9034-4cd8-9970-e85e77218f6b">
 
 <img width="1070" alt="Captura de pantalla 2024-05-25 a la(s) 9 15 54 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/df5b603b-0440-467e-86f5-3e1e29685785">
-
 
 ### Explanations of Improvements:
 
@@ -167,13 +164,9 @@ In the `ProfileActivity` we found code that can be optimized:
 4. **Optimizing Images with Picasso**
    Reduce the number of calls to Picasso by setting the default image outside the URL check.
 
-
-
 <img width="758" alt="Captura de pantalla 2024-05-25 a la(s) 9 37 50 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/932ba57e-8df3-4bf5-869c-de971c9f4586">
 
 <img width="569" alt="Captura de pantalla 2024-05-25 a la(s) 9 40 32 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/15b5b231-81ba-479a-b495-06bbca622c71">
-
-
 
 ### Explanations of Improvements:
 
@@ -186,7 +179,6 @@ In the `ProfileActivity` we found code that can be optimized:
 - **Picasso Optimization:** Default image setup in case the image URL is empty or null.
 
 - **Local Functions for Reusability:** A local function `getValueOrFallback` is used to handle null or empty values more efficiently and reusable.
-
 
 ### 3 Micro-optimization:
 
@@ -204,9 +196,7 @@ In the `AdapterChat` we found several micro-optimization strategies that were im
 4. **Use let for Safe Assignments**
    Use let to perform assignments only if the values are not null.
 
-
 <img width="963" alt="Captura de pantalla 2024-05-25 a la(s) 9 44 30 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/bc0495be-20c6-410c-893b-55b521597f6e">
-
 
 ### Explanations of Improvements:
 
@@ -232,7 +222,6 @@ Unnecessary imports such as Intent and Picasso are removed, as they are not used
 
 In the `ChatActivity2` we found several micro-optimization strategies that were implemented
 
-
 1. **Object Creation Reduction**
    Avoid repeated creation of objects that can be reused, such as SharedPreferences.Editor.
 
@@ -255,7 +244,6 @@ In the `ChatActivity2` we found several micro-optimization strategies that were 
 
 <img width="923" alt="Captura de pantalla 2024-05-25 a la(s) 9 50 21 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/f4cdacac-7037-40b3-823d-6b5f42857fc3">
 
-
 <img width="743" alt="Captura de pantalla 2024-05-25 a la(s) 9 50 54 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/3b1b5f4e-26eb-48d6-912b-936fe2cd8bf1">
 
 ### Explanations of Improvements:
@@ -272,10 +260,7 @@ In the `ChatActivity2` we found several micro-optimization strategies that were 
 **SharedPreferences Management:**
    SharedPreferences editing is optimized using apply() instead of commit(), which is more efficient.
 
-
-
 ### 5 Micro-optimization, Deleting code that is not been used:
-
 
 The decision to delete unused code in our Kotlin application has been crucial for optimizing its performance and efficiency. During the cleanup process, we removed obsolete and redundant code fragments from various activities, including BúsquedaDeVozActivity, ChatActivity2, EditActivity, ListadoActivity2, MainActivity, and MapActivity. This deletion encompassed not only functional code but also associated imports that were no longer necessary. Additionally, we completely removed the classes UniversityActivity2, UniversityActivity3, and UniversityActivity4 due to the implementation of an adapter that consolidated their functionalities, resulting in a significant reduction of the total codebase.
 
@@ -283,16 +268,13 @@ Eliminating unnecessary code has multiple benefits in terms of performance and C
 
 <img width="729" alt="Captura de pantalla 2024-05-25 a la(s) 7 29 43 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/54b9a46e-2567-4b37-aef5-9404a5b378ff">
 
-
 <img width="592" alt="Captura de pantalla 2024-05-25 a la(s) 7 30 54 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/4bcde31b-d436-4c29-bec0-1e9436d9ba5a">
 
 In terms of processing, reducing the amount of code means that the compiler and runtime have fewer instructions to handle. This results in faster compilation times and more efficient code execution, as the CPU does not need to process code paths that are never used. Moreover, cleaning up the codebase makes it easier to identify and optimize critical dependencies, allowing the CPU to focus its resources on executing only the necessary and optimized tasks.
 
 From a maintenance perspective, removing dead code improves code readability and maintainability. Developers can work more efficiently with a clean and organized codebase, reducing the chance of errors and facilitating the implementation of new features. Additionally, cleaner and more concise code is easier to review and audit, enhancing the security and quality of the software.
 
-
 <img width="749" alt="Captura de pantalla 2024-05-25 a la(s) 7 32 38 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/824ea0c2-22c2-40d4-abfe-a0606c63dee8">
-
 
 <img width="1440" alt="Captura de pantalla 2024-05-25 a la(s) 7 35 22 p  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/a334eab3-d579-41f5-9f5c-3854b734fe52">
 
@@ -325,7 +307,6 @@ Furthermore, the allocation details reflect a concerted effort to clean up resou
 
 **Conclusion**
 The optimizations have clearly had a positive impact on the memory management of the application. The reduction in Java Heap usage and the smoother memory usage profile are indicative of successful optimization efforts. However, the increase in Native memory usage should be monitored to ensure it does not lead to inefficiencies or potential new memory issues.
-
 
 #### GPU Rendering
 <img width="350" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/eb94cc88-f131-46e5-8f4e-f24bc832cd87">
@@ -389,11 +370,11 @@ The micro-optimizations implemented in our app have effectively addressed critic
 - **University Information:** This function allows you to enter the details of each university, observing information such as the requirements to apply for the exchange and the possibility of accessing its website.
 
 ### Sprint 3 Features
-- **Forms:** The forms activity allows students to place comments about the universities they are interested in. With a login, this activity can be accessed by anyone. This feature is combined with caching and local storage, keeping the messages that the user is sending even without internet .
+- **University Review:** The forms/opinion activity allows students to place comments about the universities they are interested in. With a login, this activity can be accessed by anyone. This feature is combined with caching and local storage, keeping the messages that the user is sending even without internet .
 
-- **Local Storage:** It is possible to save photos on files in any of the platforms. In this way, it is possible to access these no matter how good is internet connection.
+- **User Favorites:** For the information related to universities, a favorites feature was implemented. This feature allows users to mark a university as a favorite, which saves all related information locally. This way, users can access this information at any time, even without an internet connection.
 
-- **Multithreading:** It is possible to save photos on files in any of the platforms. In this way, it is possible to access these no matter how good is internet connection.
+- **Multithreading:** A thread was added to the authentication and registration activities to prevent the main thread from being blocked while verifying user information with Firebase and loading new data into the database. This keeps the application fast and responsive, informing the user of the loading process at all times with a loading icon.
 
 ### Sprint 4 Features
 - **Residence/Housing Information:** This functionality allows you to browse the various student housing options, enter the details of each one, and view their general description, services offered, price, location, and distance from the university. It also provides access to the official website to start the process if the student is interested in renting it.
@@ -471,7 +452,6 @@ How can the data collected through the chatbot interactions in the app be levera
 ### Sprint 4 BQ's
 
 Type 3 - Features analysis: How often do users update their profile information, and what specific sections of the profile are updated most frequently? (Angel Angarita)
-
 
 # 5. Eventual Connectivity Strategies
 ## Kotlin
