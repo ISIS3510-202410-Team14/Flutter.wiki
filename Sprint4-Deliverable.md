@@ -111,7 +111,51 @@ The profiling timeline points to specific periods where memory usage spikes:
 
 **GPU Rendering:** Similar to other text-heavy screens, the challenge lies in optimizing text rendering. Keeping font rendering sharp and minimizing the use of custom fonts or heavy text shadows can reduce GPU strain.
 
-### Micro-optimization Implementations
+## Micro-optimization Implementations
+
+To apply micro-optimization strategies in the `ResidenceActivity` code, we can focus on the following areas: minimizing work on the main thread, reducing the number of unnecessary Firebase references, and improving listener management. Here are some specific adjustments and improvements you can make:
+
+1. **Reducing Work on the Main Thread**
+   - Avoid performing heavy or long-lasting operations on the main thread, such as Firebase queries. You can move some of these operations to a background thread if necessary.
+
+2. **Optimizing Firebase Listener Usage**
+   - Use `addListenerForSingleValueEvent` instead of `addValueEventListener` when you only need a one-time data update instead of listening for real-time changes.
+
+3. **Using `let` and Lambda Expressions**
+   - Use `let` to make the code cleaner and safer regarding null values.
+
+4. **Avoiding Code Repetition**
+   - Reuse code whenever possible to avoid duplication and improve readability.
+
+
+
+<img width="1084" alt="Captura de pantalla 2024-05-25 a la(s) 9 14 45 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/b5a18f81-9034-4cd8-9970-e85e77218f6b">
+
+<img width="1070" alt="Captura de pantalla 2024-05-25 a la(s) 9 15 54 p  m" src="https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/74679743/df5b603b-0440-467e-86f5-3e1e29685785">
+
+
+## Summary of Improvements
+
+### Reducing Work on the Main Thread:
+- Firebase queries are handled with `addListenerForSingleValueEvent` to retrieve data only once.
+
+### Using `let` and Lambda Expressions:
+- `let` is used to load the residence image and set the URL in the `OnClickListener`.
+
+### Avoiding Code Repetition:
+- Button setup has been simplified using a `showInfoText` function to display specific information.
+
+### Better Listener Management:
+- Initialization and handling of favorites have been moved to specific methods to improve code clarity and organization.
+
+
+
+
+
+
+
+
+
 
 ### Final Results with the Changes
 #### Threading (Time Profiler)
