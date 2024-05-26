@@ -208,6 +208,23 @@ Here are the suggestions for micro-optimization in the `ProfileActivity` Kotlin 
 
 <img width="353" alt="image" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/2085092c-688f-45ea-b3cc-f7abbf8bbf09">
 
+Following the implementation of micro-optimization strategies in your app, the updated screenshots reflect significant improvements in both GPU rendering and overdraw issues. Here’s an analysis highlighting these enhancements:
+
+#### GPU Rendering and Overdraw Optimization:
+
+**Reduction in Overdraw:**
+
+**Login and Registration Screens:** The previous versions of these screens showed significant overdraw, where elements such as background colors and overlays were redundantly rendered. With the optimizations, the visuals indicate a reduced level of overdraw. This is evident from the cleaner layering and more efficient use of background and overlay elements, which minimizes the rendering workload on the GPU.
+
+**Detailed Views:** In the detailed views of universities and housing options, the overdraw has been notably decreased. The images and text overlays are now optimized to prevent unnecessary layer stacking, reducing the strain on the GPU and improving the performance on lower-end devices.
+
+#### Enhanced GPU Rendering Performance:
+
+**Main Interface and Navigation:** The main interface, including the navigation between different sections (like finding exchanges or housing), shows a smoother rendering experience. The optimizations seem to have streamlined the transitions and animations, making the user interactions more fluid.
+
+**Image Loading and Display:** The rendering of images, particularly in the detailed view sections, has been optimized. This is likely due to improved image handling techniques such as better image compression and optimized loading processes, which help in reducing the memory footprint and GPU load.
+
+The micro-optimizations implemented in our app have effectively addressed critical performance issues related to GPU rendering and overdraw. These enhancements help in delivering a more polished and performance-efficient application. 
 ## Flutter
 
 ### Initial Performance Evaluation
