@@ -517,6 +517,7 @@ This local storage solution is essential for managing documents when the app is 
 ### Sprint 4
 
 - Upload Documents: Local storage is used to save the URLs of the uploaded documents. This design choice ensures that the app can provide a consistent and seamless user experience, even when the user navigates away from the screen or the app is closed and reopened. By storing the document URLs locally using the shared_preferences package, the app can quickly retrieve and display the status of each uploaded document without needing to re-fetch the information from the server. This approach not only improves the app's responsiveness and performance but also ensures that users have immediate access to the status of their uploaded documents, fostering reliability and trust in the upload process.
+
 # 7. Multithreading
 
 ## Kotlin
@@ -546,6 +547,8 @@ Similarly, the upload process to Firebase is handled asynchronously in a backgro
 
 ### Sprint 4
 
+- Upload Document: Asynchronous features are utilized to ensure that the main thread remains unblocked during document uploads, providing a smooth and responsive user experience. When a user uploads a document, the file handling and upload processes are managed asynchronously using Dart's Future and async/await patterns. This allows the app to perform potentially time-consuming operations, such as file reading and network requests, in the background without freezing the user interface.
+Moreover, the implementation of a progress bar further enhances the user experience by providing real-time feedback on the upload status. As the document upload progresses, the progress bar dynamically updates to reflect the percentage of completion. This visual indicator helps users understand that their upload is in progress and reassures them that the app is functioning correctly. The combination of asynchronous processing and a progress bar ensures that the document upload process is both efficient and user-friendly, maintaining a responsive interface and providing clear feedback on the upload status.
 
 
 # 8. Caching Strategies
