@@ -376,9 +376,122 @@ The micro-optimizations implemented in our app have effectively addressed critic
 ## Flutter
 
 ### Initial Performance Evaluation
+This report presents a comprehensive analysis of the Move On app, focusing on its performance, memory management, and rendering efficiency. The objective is to identify potential bottlenecks and optimize the app to ensure a smooth and responsive user experience. Through detailed testing and profiling, we will evaluate key aspects such as GPU rendering, memory usage, and asynchronous operations. This analysis aims to provide actionable insights and recommendations for improving the app's overall performance and stability, ultimately enhancing the user experience.
 
+**Analysis for Sign-In View:**
+#### GPU Rendering
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/42965795-b73f-430f-a3c4-78a6d69105c1)
+
+The GPU rendering time analysis for the Sign-In view in the Move On app indicates several layers contributing to the overall rendering time, with varying levels of impact. The most significant contributor is Layer 23, which has a rendering time of 9.1 ms, accounting for 27.81% of the total rendering time. This suggests that this layer involves complex operations or heavy visual elements that require optimization to enhance performance.
+Other notable layers include Layer 19 and Layer 17, each with a rendering time of 6.1 ms, contributing 18.67% and 18.46% respectively. These layers, while less impactful than Layer 23, still represent substantial portions of the rendering workload. Optimizing these layers can lead to improved overall performance, particularly by reducing the complexity of the visual elements or optimizing the drawing operations.
+The remaining layers, such as Layer 32 (2.9 ms, 8.71%), Layer 25 (2.7 ms, 8.16%), Layer 41 (2.5 ms, 7.52%), Layer 34 (2.4 ms, 7.49%), and Layer 15 (1.1 ms, 3.20%), contribute less individually but collectively add up to a significant portion of the rendering time. These layers, while individually less impactful, should also be reviewed for potential optimizations. Reducing the rendering times across these layers can cumulatively enhance the performance of the Sign-In view, leading to a smoother and more responsive user experience.
+Overall, the analysis indicates that while the Sign-In view is moderately optimized, there is room for improvement. Focusing on the high-impact layers, such as Layer 23, and addressing inefficiencies in the other contributing layers will help achieve a more efficient rendering process, ultimately improving the app's responsiveness and performance during the Sign-In operation.
+
+**Overdrawing:**
+
+It is important to note that the analysis shows no evidence of overdraw in the Sign-In view. Each pixel is drawn only once, ensuring efficient use of GPU resources. This absence of overdraw contributes to the overall rendering efficiency, as the GPU is not burdened with redundant drawing operations. By maintaining this efficient rendering process and further optimizing the significant layers, the app can achieve a smoother and more responsive user experience during the Sign-In operation.
+
+
+**Analysis for Sign-Up View:**
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/ebfb3fba-8f9b-4a09-b564-fe1bf4ad7d92)
 
 #### GPU Rendering
+The GPU rendering time analysis for the Sign-Up view in the Move On app highlights several layers that contribute to the overall rendering performance. The most significant layer is Layer 192, which has a rendering time of 6.7 ms, accounting for 17.67% of the total rendering time. This indicates that this layer plays a critical role in the rendering process, potentially involving complex visual elements or operations that need optimization to improve performance.
+Other notable layers include Layer 283 and Layer 202, with rendering times of 6.3 ms (16.56%) and 4.1 ms (10.87%) respectively. These layers, while less impactful than Layer 192, still represent substantial portions of the rendering workload. Optimizing these layers by simplifying visual elements or enhancing the efficiency of their drawing operations can lead to improved overall performance.
+The remaining layers, such as Layer 195 (3.9 ms, 10.61%), Layer 193 (3.5 ms, 9.25%), and Layer 97 (3.5 ms, 9.13%), contribute less individually but collectively add up to a considerable portion of the rendering time. Additionally, layers like Layer 88 (3.2 ms, 8.51%), Layer 194 (2.7 ms, 7.11%), Layer 79 (2.7 ms, 7.06%), and Layer 218 (1.2 ms, 3.29%) also contribute to the overall performance. These layers, while individually less impactful, should also be reviewed for potential optimizations. Reducing rendering times across these layers can cumulatively enhance the performance of the Sign-Up view, leading to a smoother and more responsive user experience.
+Overall, the analysis shows that while the Sign-Up view is relatively optimized, there is still room for improvement. Focusing on the high-impact layers and addressing inefficiencies in the other contributing layers will help achieve a more efficient rendering process, ultimately improving the app's responsiveness and performance during the Sign-Up operation. Importantly, the analysis indicates that there is no evidence of overdraw in this view, ensuring efficient use of GPU resources.
+
+**Overdrawing:**
+
+It is important to note that the analysis shows no evidence of overdraw in the Sign-In view. Each pixel is drawn only once, ensuring efficient use of GPU resources. This absence of overdraw contributes to the overall rendering efficiency, as the GPU is not burdened with redundant drawing operations. By maintaining this efficient rendering process and further optimizing the significant layers, the app can achieve a smoother and more responsive user experience during the Sign-In operation.
+
+**Analysis for Home View:**
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c18d87cb-edbb-47dc-8639-793175b2423b)
+
+### GPU Rendering
+
+The GPU rendering time analysis for the Home view in the Move On app highlights several layers contributing to the overall rendering performance. The most significant layer is Layer 3880, with a rendering time of 5.8 ms, accounting for 12.56% of the total rendering time. This suggests that this layer involves complex visual elements or operations that need optimization to improve performance.
+Other notable layers include Layer 3878 and Layer 3866, each with rendering times of 3.8 ms, contributing 9.59% and 9.52% respectively. These layers, while less impactful than Layer 3880, still represent substantial portions of the rendering workload. Optimizing these layers by simplifying visual elements or enhancing the efficiency of their drawing operations can lead to improved overall performance.
+The remaining layers, such as Layer 3884 (3.8 ms, 9.48%), Layer 3854 (3.4 ms, 8.41%), and Layer 3882 (3.2 ms, 8.07%), contribute less individually but collectively add up to a considerable portion of the rendering time. Additionally, layers like Layer 3864 (3.0 ms, 6.94%), Layer 3926 (2.8 ms, 6.94%), Layer 3868 (2.7 ms, 6.83%), and Layer 3925 (2.7 ms, 6.59%) also contribute to the overall performance. These layers, while individually less impactful, should also be reviewed for potential optimizations. Reducing rendering times across these layers can cumulatively enhance the performance of the Home view, leading to a smoother and more responsive user experience.
+
+Overall, the analysis shows that while the Home view is moderately optimized, there is still room for improvement. Focusing on the high-impact layers and addressing inefficiencies in the other contributing layers will help achieve a more efficient rendering process, ultimately improving the app's responsiveness and performance during the Home view operation. Importantly, the analysis indicates that there is no evidence of overdraw in this view, ensuring efficient use of GPU resources.
+
+**Overdrawing:**
+
+There is moderate overdrawing as we paint some blank pixels more than once as show in the images
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/f674a957-4c8d-4377-92d2-4dfa4a608599)
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/e8f17cae-b231-4894-8933-606744738c2d)
+
+**University Detail Analysis**
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/ef4d39b4-a8a3-495b-9939-2637982c7832)
+
+### GPU Rendering Time
+
+The GPU rendering time analysis for the University Detail view in the Move On app identifies several layers contributing to the rendering performance. The most significant layer is Layer 4061, which has a rendering time of 7.2 ms, accounting for 25.57% of the total rendering time. This substantial impact suggests that this layer involves complex visual elements or operations, which may require optimization to enhance the overall performance of the view.
+Other notable layers include Layer 4065 and Layer 4063, with rendering times of 5.4 ms (18.95%) and 4.9 ms (17.33%), respectively. These layers, while less impactful than Layer 4061, still represent significant portions of the rendering workload. Optimizing these layers by reducing the complexity of the visual elements or improving the efficiency of their drawing operations can lead to noticeable performance improvements in the University Detail view.
+Additional layers, such as Layer 4067 (3.9 ms, 13.94%), Layer 4068 (2.8 ms, 9.99%), Layer 4057 (1.3 ms, 4.56%), and Layer 4053 (0.6 ms, 2.22%), contribute less individually but collectively add up to a considerable portion of the rendering time. These layers, while having a lower individual impact, should also be reviewed for potential optimizations. By reducing rendering times across these layers, the overall performance of the University Detail view can be enhanced, leading to a smoother and more responsive user experience.
+
+Overall, the analysis indicates that the University Detail view has several layers with moderate to high impact on the rendering performance. By focusing on optimizing the high-impact layers and addressing inefficiencies in the lower-impact layers, the app can achieve a more efficient rendering process, ultimately improving responsiveness and performance during the University Detail view operation. Additionally, it is important to note that there is no evidence of overdraw in this view, ensuring efficient use of GPU resources.
+
+### Overdrawing
+
+There is no visible overdraw in the University Detail view. Each pixel is rendered only once, which ensures efficient use of GPU resources and contributes to the overall rendering efficiency. This absence of overdraw, combined with targeted optimizations of the high-impact layers, will help achieve a smoother and more responsive user experience during the University Detail view operation.
+
+**University Requirements View Analysis**
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/1e530fd1-3d02-498c-b08b-29637bf6b3e1)
+
+###GPU Rendering Time
+
+The GPU rendering time analysis for the University Requirements view in the Move On app highlights several layers that contribute to the rendering performance. The most significant layer is Layer 4061, with a rendering time of 7.2 ms, accounting for 25.57% of the total rendering time. This substantial impact suggests that this layer involves complex visual elements or operations, which may require optimization to enhance the overall performance of the view.
+
+Other notable layers include Layer 4065 and Layer 4063, with rendering times of 5.4 ms (18.95%) and 4.9 ms (17.33%), respectively. These layers, while less impactful than Layer 4061, still represent significant portions of the rendering workload. Optimizing these layers by reducing the complexity of the visual elements or improving the efficiency of their drawing operations can lead to noticeable performance improvements in the University Requirements view.
+Additional layers, such as Layer 4067 (3.9 ms, 13.94%), Layer 4069 (2.8 ms, 9.99%), Layer 4068 (2.1 ms, 7.44%), Layer 4057 (1.3 ms, 4.56%), and Layer 4053 (0.6 ms, 2.22%), contribute less individually but collectively add up to a considerable portion of the rendering time. These layers, while having a lower individual impact, should also be reviewed for potential optimizations. By reducing rendering times across these layers, the overall performance of the University Requirements view can be enhanced, leading to a smoother and more responsive user experience.
+Overall, the analysis indicates that the University Requirements view has several layers with moderate to high impact on the rendering performance. By focusing on optimizing the high-impact layers and addressing inefficiencies in the lower-impact layers, the app can achieve a more efficient rendering process, ultimately improving responsiveness and performance during the University Requirements view operation. Importantly, the analysis shows no visible overdraw in this view, ensuring efficient use of GPU resources.
+
+### Overdrawing
+
+There is no overdrawing present on this view
+
+**University Search View Analysis:**
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/a8d03d8e-68ef-4604-b968-87371ff44307)
+
+###GPU Rendering Time
+
+The GPU rendering time analysis for the University Search view in the Move On app reveals several key layers contributing to the overall rendering performance. The most significant layer is Layer 6414, with a rendering time of 6.1 ms, accounting for 12.67% of the total rendering time. This indicates that this layer involves complex operations or visual elements that require optimization to improve performance. Addressing the inefficiencies in this layer can significantly enhance the rendering efficiency of the University Search view.
+Other notable layers include Layer 6143 and Layer 6486, with rendering times of 5.3 ms (10.96%) and 5.2 ms (10.88%), respectively. These layers also represent substantial portions of the rendering workload. Optimizing these layers by simplifying the visual elements or improving the efficiency of their drawing operations can lead to noticeable performance improvements. Additionally, Layer 6420 and Layer 6412 contribute 4.8 ms (8.24%) and 3.7 ms (7.73%), respectively, to the rendering time, highlighting the need for further optimization in these areas.
+The remaining layers, such as Layer 6142 (3.6 ms, 7.44%) and Layer 6418 (3.1 ms, 6.72%), contribute less individually but collectively add up to a significant portion of the rendering time. These layers, while having a lower individual impact, should also be reviewed for potential optimizations. By reducing rendering times across these layers, the overall performance of the University Search view can be enhanced, leading to a smoother and more responsive user experience. Importantly, the analysis shows no visible overdraw in this view, ensuring efficient use of GPU resources and contributing to an overall optimized rendering process.
+
+**ChatBot View Analysis:**
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/f0498a63-50a8-4d7b-b160-3a80cdfa07eb)
+
+###GPU Rendering Time
+
+The GPU rendering time analysis for the Chatbot view in the Move On app indicates several key layers contributing to the overall rendering performance. The most significant layer is Layer 7081, with a rendering time of 3.6 ms, accounting for 15.93% of the total rendering time. This suggests that this layer involves critical visual elements or operations that require optimization to enhance performance. Addressing inefficiencies in this layer can lead to significant improvements in the rendering efficiency of the Chatbot view.
+Other notable layers include Layer 7111 and Layer 7083, with rendering times of 2.6 ms (13.89%) and 2.2 ms (11.65%), respectively. These layers, while less impactful than Layer 7081, still represent substantial portions of the rendering workload. Optimizing these layers by simplifying visual elements or enhancing the efficiency of their drawing operations can result in noticeable performance gains. Additionally, layers such as Layer 7189 (2.2 ms, 11.43%) and Layer 7186 (2.1 ms, 11.15%) further contribute to the rendering time, highlighting areas for potential optimization.
+The FPS (frames per second) graph indicates significant variability in the frame times, with several frames exceeding the 16.67 ms mark, which corresponds to the ideal 60 FPS target. The average frame rate is 23 FPS, which is well below the optimal level for smooth performance. The presence of numerous frames marked in red indicates instances of jank, where frames take longer than 16.67 ms to render, resulting in noticeable lag and stuttering in the user interface. High shader compilation times further exacerbate the performance issues, leading to delays in rendering complex visual effects.
+Overall, the analysis shows that while the Chatbot view has some optimization, there is still considerable room for improvement. By focusing on optimizing the high-impact layers and addressing the causes of jank and slow frames, the app can achieve a more efficient rendering process. This will lead to improved FPS and a smoother, more responsive user experience during the Chatbot view operation. Importantly, the analysis shows no visible overdraw in this view, ensuring efficient use of GPU resources.
+
+**Upload Documents View:**
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/5de3e8b4-372e-4016-b1a4-0b58bfa5c458)
+
+The GPU rendering time analysis for the Documents view in the Move On app indicates a few key layers that significantly impact the overall rendering performance. The most significant layer is Layer 7214, with a rendering time of 4.1 ms, accounting for a substantial 48.71% of the total rendering time. This layer's high impact suggests that it involves complex visual elements or operations, which require optimization to improve the overall performance of the Documents view.
+Other notable layers include Layer 7169 and Layer 7171, with rendering times of 2.3 ms (27.29%) and 2.0 ms (23.07%), respectively. These layers, while less impactful than Layer 7214, still represent significant portions of the rendering workload. Optimizing these layers by simplifying the visual elements or improving the efficiency of their drawing operations can lead to noticeable performance improvements in the Documents view. Addressing inefficiencies in these layers will contribute to a smoother and more responsive user experience.
+
+The FPS (frames per second) graph shows variability in frame times, with several frames exceeding the 16.67 ms mark, corresponding to the ideal 60 FPS target. The average frame rate is 23 FPS, which is below the optimal level for smooth performance. The presence of numerous frames marked in red indicates instances of jank, where frames take longer than 16.67 ms to render, resulting in noticeable lag and stuttering in the user interface. High shader compilation times further contribute to the performance issues, leading to delays in rendering complex visual effects. Optimizing the high-impact layers and addressing the causes of jank and slow frames will help achieve a more efficient rendering process, ultimately improving the Documents view's responsiveness and performance. Importantly, the analysis shows no visible overdraw in this view, ensuring efficient use of GPU resources.
+
+### Overdrawing:
+There is no overdrawing as there are few layers as its visible on the depicted picture
+
+
+
+
+
 
 ### Micro-optimization Implementations
 
