@@ -516,6 +516,7 @@ This local storage solution is essential for managing documents when the app is 
 
 ### Sprint 4
 
+- Upload Documents: Local storage is used to save the URLs of the uploaded documents. This design choice ensures that the app can provide a consistent and seamless user experience, even when the user navigates away from the screen or the app is closed and reopened. By storing the document URLs locally using the shared_preferences package, the app can quickly retrieve and display the status of each uploaded document without needing to re-fetch the information from the server. This approach not only improves the app's responsiveness and performance but also ensures that users have immediate access to the status of their uploaded documents, fostering reliability and trust in the upload process.
 # 7. Multithreading
 
 ## Kotlin
@@ -544,6 +545,8 @@ The saving and loading of PDF documents to and from local storage are executed i
 Similarly, the upload process to Firebase is handled asynchronously in a background thread, which checks for internet connectivity and completes the upload task without affecting the app's responsiveness.
 
 ### Sprint 4
+
+
 
 # 8. Caching Strategies
 
