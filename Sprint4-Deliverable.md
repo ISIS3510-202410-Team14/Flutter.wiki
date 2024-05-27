@@ -3,6 +3,7 @@
 - Kotlin repository: [Android-App](https://github.com/ISIS3510-202410-Team14/Kotlin)
 
 - Flutter repository: [Flutter Android App](https://github.com/ISIS3510-202410-Team14/Flutter)
+- Flutter Release: https://appdistribution.firebase.google.com/testerapps/1:531711512615:android:94bbf82fb035aab749be02/releases/5dlb1vl9t3kmo?utm_source=firebase-console
 
 # 1. Value Proposition
 
