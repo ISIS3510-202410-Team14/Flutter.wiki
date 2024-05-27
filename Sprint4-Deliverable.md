@@ -537,11 +537,43 @@ In conclusion, the Move On app exhibits exceptional memory management, as eviden
 
 ### Micro-optimization Implementations
 
-### Final Results with the Changes
+In the development of our Flutter application, we have implemented a series of micro-optimizations that have resulted in significant improvements in code performance and efficiency. These optimizations focus on resource management, user interface, and data handling.
 
-#### Threading (Time Profiler)
-#### Memory Usage and Allocations
-#### GPU Rendering
+#### Image Service Optimization
+![WhatsApp Image 2024-05-26 at 23 17 17_b7a6cab6](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/38e1ea60-1234-4490-aab1-798dbdfe4ecc)
+
+In our image management service, we've optimized the handling of image downloads and storage to reduce the load on the main thread and enhance image caching:
+
+- Image Caching: We implemented a dictionary to cache already downloaded images, reducing unnecessary HTTP requests and improving image loading speed in the application.
+
+- Asynchronous Download and Storage: Network operations are performed on a thread different from the main one, avoiding interruptions in the user interface and enhancing the user experience.
+
+#### University Search Improvement
+![WhatsApp Image 2024-05-26 at 23 19 23_d8fde38b](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/f10d51fa-6010-4bfb-ac61-e31cf5e1bd38)
+
+We have optimized the search function to avoid unnecessary processing and improve response to user queries:
+
+- Input Validation: Before performing a search, we validate that the input field is not empty, preventing unnecessary executions of the search algorithm.
+
+- Efficient Filtering: We use modern filtering techniques to ensure that only relevant entries are processed, thus improving response time.
+
+#### Favorites Management with SharedPreferences
+![WhatsApp Image 2024-05-26 at 23 20 22_05834799](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/16fd7696-4143-436b-989a-c2b967b9aa2a)
+For managing favorite universities, we have implemented significant improvements to ensure efficient and secure data management:
+
+- Duplicate Detection: Before adding a university to favorites, we check if it already exists, avoiding duplicates and optimizing storage space use.
+
+- Efficient Serialization: University objects are serialized into JSON for storage, simplifying the process of retrieving and managing these objects.
+
+#### Code and Unused File Cleanup
+
+We have conducted an extensive cleanup of the code and removed unused files, resulting in a lighter and more manageable codebase:
+
+- Dead Code Removal: Lines of code and files that did not contribute functionality to the project were eliminated, thus reducing code size and improving compilation times.
+
+- Optimization of Imports: Unnecessary imports were reviewed and removed, ensuring that only those necessary for the application's functionality are maintained.
+
+These micro-optimizations have not only improved the performance of the application but also contributed to a more sustainable and efficient codebase, facilitating maintenance and future scalability of the project.
 
 # 3. List of Implemented Features 
 
