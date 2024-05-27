@@ -664,6 +664,15 @@ Type 4 - Benefits from Data: Which universities have the highest number of posit
 
 Type 2 - Direct user experience improvement: What is the average time a user spends in the chat or forum in each session? (Santiago Vela)
 
+Type 4 - How can the data on the number of students with an English certificate be utilized to create valuable partnerships with language certification providers? ( Santiago Rodriguez )
+
+Type 4 - How can user interaction data with the experience forum be utilized to enhance content partnerships with educational content providers? (Juan Camilo Pacheco)
+
+Type 5 - How can data on the most frequently consulted residences (Type 4) be leveraged to inform partnerships with housing providers (Type 3) and the implementation of a favorites feature ( Juan Camilo Gonzales)
+
+
+
+
 
 # 5. Eventual Connectivity Strategies
 ## Kotlin
