@@ -58,7 +58,14 @@ To maintain uniformity and consistency in our tests both before and after implem
 12. Go to the Map View and go to the live location 
 13. Go to the profile view, edit the user information and save it
 14. log off
+
 #### Android Device for Flutter
+
+- Device: Pixel 6 API 34
+- RAM: 
+- Storage: 8 GB
+- Processor:
+- O.S: 
 
 
 ## Kotlin
@@ -370,9 +377,6 @@ The micro-optimizations implemented in our app have effectively addressed critic
 
 ### Initial Performance Evaluation
 
-#### Threading (Time Profiler)
-
-#### Memory Usage and Allocations
 
 #### GPU Rendering
 
