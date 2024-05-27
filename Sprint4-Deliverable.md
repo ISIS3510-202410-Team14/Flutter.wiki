@@ -726,6 +726,8 @@ This local storage solution is essential for managing documents when the app is 
 
 - Upload Documents: Local storage is used to save the URLs of the uploaded documents. This design choice ensures that the app can provide a consistent and seamless user experience, even when the user navigates away from the screen or the app is closed and reopened. By storing the document URLs locally using the shared_preferences package, the app can quickly retrieve and display the status of each uploaded document without needing to re-fetch the information from the server. This approach not only improves the app's responsiveness and performance but also ensures that users have immediate access to the status of their uploaded documents, fostering reliability and trust in the upload process.
 
+- Profile Information: Local storage is used to store user information such as email, GPA, and English certificate in shared preferences. This ensures that the profile information can be quickly accessed without the need for continuous network requests. When the user edits their profile, the changes are immediately saved to the local cache, providing a seamless user experience. Additionally, these changes are synchronized with Firebase, leveraging Firebase's built-in caching capabilities to ensure data consistency and availability even when offline. This dual-layer caching strategy ensures that users experience minimal delays and have access to their most recent profile data at all times.
+
 # 7. Multithreading
 
 ## Kotlin
@@ -758,6 +760,8 @@ Similarly, the upload process to Firebase is handled asynchronously in a backgro
 - Upload Document: Asynchronous features are utilized to ensure that the main thread remains unblocked during document uploads, providing a smooth and responsive user experience. When a user uploads a document, the file handling and upload processes are managed asynchronously using Dart's Future and async/await patterns. This allows the app to perform potentially time-consuming operations, such as file reading and network requests, in the background without freezing the user interface.
 Moreover, the implementation of a progress bar further enhances the user experience by providing real-time feedback on the upload status. As the document upload progresses, the progress bar dynamically updates to reflect the percentage of completion. This visual indicator helps users understand that their upload is in progress and reassures them that the app is functioning correctly. The combination of asynchronous processing and a progress bar ensures that the document upload process is both efficient and user-friendly, maintaining a responsive interface and providing clear feedback on the upload status.
 
+-Residence View: Multithreading is implemented through Futures and async functions to avoid blocking the main thread while loading residence images and information. This approach ensures that data fetching and processing occur in the background, allowing the user interface to remain responsive. By using asynchronous programming, the residence view efficiently handles large amounts of data and images, providing a smooth and seamless browsing experience for users even when navigating through multiple residence options.
+
 
 # 8. Caching Strategies
 
@@ -773,6 +777,7 @@ Moreover, the implementation of a progress bar further enhances the user experie
 - Saving Document: We implement a caching system to store files locally on the device when no internet connection is available during file uploads to Firebase Storage. This caching mechanism allows user-selected files to be saved locally on the device instead of being lost in the event of an intermittent or non-existent connection. When the user attempts to upload a file and there is no Internet connection, instead of aborting the operation, the file is saved to the local cache along with any associated messages. This functionality is implemented by storing file URIs in a list, which is then saved to the device's shared preferences. When internet connectivity is restored, the app automatically checks for files in the cache and uploads them to Firebase Storage asynchronously. This caching approach ensures that files selected by the user are processed and uploaded as soon as the Internet connection is available again, without requiring additional user interaction. This improves the user experience by reducing frustration caused by data loss due to intermittent connectivity issues and ensures that the application remains functional even under adverse network conditions. Additionally, maintaining a local copy of selected files improves the efficiency and speed of the application by avoiding the need to reselect files in the event of an initial upload failure.
 
 ## Flutter
+
 ### Sprint 3 
 
 - Authentication Caching: Right after a successful login, user credentials along with session data are cached using SharedPreferences. This local cache acts as a fallback mechanism to authenticate the user on subsequent app starts without needing an immediate network check.
@@ -784,6 +789,10 @@ This cache is regularly checked, and when the device connects to the internet, t
 Once a document is successfully uploaded, it is removed from the cache to free up storage and ensure data consistency.
 
 ### Sprint 4
+
+- Profile View: The caching strategy for the profile view involves saving the user's data in the local cache. This ensures that the profile information can be quickly accessed without the need for continuous network requests. When the user edits their profile, the changes are immediately saved to the local cache, providing a seamless user experience. Additionally, these changes are synchronized with Firebase, leveraging Firebase's built-in caching capabilities to ensure data consistency and availability even when offline. This dual-layer caching strategy ensures that users experience minimal delays and have access to their most recent profile data at all times.
+
+- Residence View: In the residence view, the caching strategy is designed to store detailed information about each residence in the local cache. This approach ensures that users can browse residence details quickly and efficiently, even without an active internet connection. Firebase caching is also utilized to keep the local cache updated with the latest information from the server. By caching the details of each residence, the app reduces the need for repeated network requests, thus enhancing performance and providing a smoother user experience when navigating through the residence options.
 
 # 9. Ethics
 
