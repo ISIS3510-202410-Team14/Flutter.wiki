@@ -446,6 +446,9 @@ Type 3 - Features analysis: How often do users update their profile information,
 
 Type 4 - Benefits from Data: Which universities have the highest number of positive interactions (favorites, positive comments), and how can we use this information to recommend nearby residences? (Juan Lora)
 
+Type 2 - Direct user experience improvement: What is the average time a user spends in the chat or forum in each session? (Santiago Vela)
+
+
 # 5. Eventual Connectivity Strategies
 ## Kotlin
 ### Sprint 3
