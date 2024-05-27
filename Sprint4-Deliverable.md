@@ -446,7 +446,7 @@ There is no visible overdraw in the University Detail view. Each pixel is render
 **University Requirements View Analysis**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/1e530fd1-3d02-498c-b08b-29637bf6b3e1)
 
-####GPU Rendering Time
+#### GPU Rendering Time
 
 The GPU rendering time analysis for the University Requirements view in the Move On app highlights several layers that contribute to the rendering performance. The most significant layer is Layer 4061, with a rendering time of 7.2 ms, accounting for 25.57% of the total rendering time. This substantial impact suggests that this layer involves complex visual elements or operations, which may require optimization to enhance the overall performance of the view.
 
@@ -461,7 +461,7 @@ There is no overdrawing present on this view
 **University Search View Analysis:**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/a8d03d8e-68ef-4604-b968-87371ff44307)
 
-####GPU Rendering Time
+#### GPU Rendering Time
 
 The GPU rendering time analysis for the University Search view in the Move On app reveals several key layers contributing to the overall rendering performance. The most significant layer is Layer 6414, with a rendering time of 6.1 ms, accounting for 12.67% of the total rendering time. This indicates that this layer involves complex operations or visual elements that require optimization to improve performance. Addressing the inefficiencies in this layer can significantly enhance the rendering efficiency of the University Search view.
 Other notable layers include Layer 6143 and Layer 6486, with rendering times of 5.3 ms (10.96%) and 5.2 ms (10.88%), respectively. These layers also represent substantial portions of the rendering workload. Optimizing these layers by simplifying the visual elements or improving the efficiency of their drawing operations can lead to noticeable performance improvements. Additionally, Layer 6420 and Layer 6412 contribute 4.8 ms (8.24%) and 3.7 ms (7.73%), respectively, to the rendering time, highlighting the need for further optimization in these areas.
@@ -470,7 +470,7 @@ The remaining layers, such as Layer 6142 (3.6 ms, 7.44%) and Layer 6418 (3.1 ms,
 **ChatBot View Analysis:**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/f0498a63-50a8-4d7b-b160-3a80cdfa07eb)
 
-####GPU Rendering Time
+#### GPU Rendering Time
 
 The GPU rendering time analysis for the Chatbot view in the Move On app indicates several key layers contributing to the overall rendering performance. The most significant layer is Layer 7081, with a rendering time of 3.6 ms, accounting for 15.93% of the total rendering time. This suggests that this layer involves critical visual elements or operations that require optimization to enhance performance. Addressing inefficiencies in this layer can lead to significant improvements in the rendering efficiency of the Chatbot view.
 Other notable layers include Layer 7111 and Layer 7083, with rendering times of 2.6 ms (13.89%) and 2.2 ms (11.65%), respectively. These layers, while less impactful than Layer 7081, still represent substantial portions of the rendering workload. Optimizing these layers by simplifying visual elements or enhancing the efficiency of their drawing operations can result in noticeable performance gains. Additionally, layers such as Layer 7189 (2.2 ms, 11.43%) and Layer 7186 (2.1 ms, 11.15%) further contribute to the rendering time, highlighting areas for potential optimization.
@@ -492,7 +492,7 @@ There is no overdrawing as there are few layers as its visible on the depicted p
 **Map View Analysis:**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/f5f445fc-9b29-48a8-b7c8-e48dbf90664c)
 
-####GPU Rendering time
+#### GPU Rendering time
 
 The GPU rendering time analysis for the Map view in the Move On app reveals a few critical layers significantly impacting the overall rendering performance. The most substantial layer is Layer 7324, with a rendering time of 3.2 ms, accounting for 55.79% of the total rendering time. This high impact suggests that this layer involves complex visual elements or operations, which require optimization to enhance the performance of the Map view.
 Other notable layers include Layer 7317 and Layer 7321, with rendering times of 1.4 ms (25.13%) and 1.1 ms (19.89%), respectively. These layers, while less impactful than Layer 7324, still represent significant portions of the rendering workload. Optimizing these layers by simplifying the visual elements or improving the efficiency of their drawing operations can result in noticeable performance gains. Addressing inefficiencies in these layers will contribute to a smoother and more responsive user experience.
@@ -501,7 +501,7 @@ The FPS (frames per second) graph shows variability in frame times, with several
 **Profile View Analysis:**
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/b019ac12-6b63-4454-a4e0-2e2ba4c11b7f)
 
-####GPU Rendering Time
+#### GPU Rendering Time
 The GPU rendering time analysis for the Profile view in the Move On app identifies several layers that significantly impact the overall rendering performance. The most substantial layer is Layer 9465, with a rendering time of 5.4 ms, accounting for 34.66% of the total rendering time. This layer's high impact suggests that it involves complex visual elements or operations, which require optimization to enhance the performance of the Profile view.
 Other notable layers include Layer 9473 and Layer 9471, with rendering times of 3.5 ms (22.66%) and 2.3 ms (14.71%), respectively. These layers, while less impactful than Layer 9465, still represent significant portions of the rendering workload. Optimizing these layers by simplifying the visual elements or improving the efficiency of their drawing operations can result in noticeable performance gains. Addressing inefficiencies in these layers will contribute to a smoother and more responsive user experience.
 Additional layers such as Layer 9472 (2.2 ms, 14.33%) and Layer 9469 (2.1 ms, 13.78%) also contribute to the rendering time. Although these layers have a lower individual impact, they collectively add up to a considerable portion of the rendering time. By reducing rendering times across these layers, the overall performance of the Profile view can be enhanced. The FPS (frames per second) graph shows variability in frame times, with several frames marked in red, indicating instances of jank where frames take longer than 16.67 ms to render, resulting in noticeable lag and stuttering. Optimizing the high-impact layers and addressing the causes of jank will help achieve a more efficient rendering process, ultimately improving the Profile view's responsiveness and performance. Importantly, the analysis shows no visible overdraw in this view, ensuring efficient use of GPU resources.
@@ -510,7 +510,7 @@ Additional layers such as Layer 9472 (2.2 ms, 14.33%) and Layer 9469 (2.1 ms, 13
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/d2193471-1059-4710-8dde-e242eed2200e)
 
-####GPU Rendering Time:
+#### GPU Rendering Time:
 
 The GPU rendering time analysis for the Residence view in the Move On app highlights several layers that significantly impact the overall rendering performance. The most substantial layer is Layer 10729, with a rendering time of 3.5 ms, accounting for 34.67% of the total rendering time. This layer's high impact suggests that it involves complex visual elements or operations, which require optimization to enhance the performance of the Residence view.
 Other notable layers include Layer 10730 and Layer 10715, with rendering times of 2.2 ms (21.68%) and 2.0 ms (20.08%), respectively. These layers, while less impactful than Layer 10729, still represent significant portions of the rendering workload. Optimizing these layers by simplifying the visual elements or improving the efficiency of their drawing operations can result in noticeable performance gains. Addressing inefficiencies in these layers will contribute to a smoother and more responsive user experience.
@@ -518,6 +518,21 @@ Additional layers such as Layer 10717 (1.5 ms, 15.02%) and Layer 10726 (0.9 ms, 
 
 **Overdrawing:**
 There are many blank layers that are being overdrawn on this screen
+
+### Memory Management Through the app
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/9e7fde2f-657c-4d55-8e53-2965ebfa3c12)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/b9cc9387-fac0-41de-9e66-c574565d9ede)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/8eda93a3-e739-4a4b-a788-2f6e26e2e664)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/12200096-f830-4890-992d-5a52f62b9699)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/433b976f-8a72-4878-bf9e-585c174cd909)
+
+The memory management analysis demonstrates excellent memory management capabilities. The memory usage graphs consistently show stable and efficient memory allocation, with no significant spikes or erratic behavior. The blue circles representing automatic garbage collection (GC) events and the purple triangles for manual GC events are regularly spaced, indicating a well-functioning GC system that efficiently reclaims unused memory and prevents memory leaks.
+
+Throughout the analysis period, the Resident Set Size (RSS) remains stable, suggesting that the app maintains a balanced and efficient memory footprint. The absence of significant memory spikes or drops further reinforces the idea that the app handles memory allocation and deallocation smoothly. This stability in memory usage is critical for ensuring the app's performance and reliability, particularly during intensive operations or prolonged usage.
+
+The regular occurrence of GC events, both automatic and manual, is a strong indicator of the app's proactive approach to memory management. The automatic GC events ensure that the app can reclaim memory as needed, preventing the accumulation of unused objects that could lead to memory bloat. The manual GC events, likely triggered by the developers during specific operations, help maintain optimal memory usage and contribute to the app's overall efficiency.
+
+In conclusion, the Move On app exhibits exceptional memory management, as evidenced by the absence of memory leaks and the consistent presence of garbage collection events. This efficient memory handling ensures that the app remains responsive and performs well under various usage scenarios. By maintaining a stable memory footprint and proactively managing memory allocation, the app delivers a smooth and reliable user experience, highlighting the effectiveness of its memory management strategies.
 
 
 ### Micro-optimization Implementations
