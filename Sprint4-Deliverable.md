@@ -63,10 +63,10 @@ To maintain uniformity and consistency in our tests both before and after implem
 #### Android Device for Flutter
 
 - Device: Pixel 6 API 34
-- RAM: 
+- RAM: 4 GB RAM
 - Storage: 8 GB
-- Processor:
-- O.S: 
+- Processor: Dual-core 1.2 GHz
+- O.S: Android 10.0
 
 
 ## Kotlin
