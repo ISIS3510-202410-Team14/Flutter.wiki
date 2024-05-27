@@ -703,6 +703,14 @@ In the event that from the beginning of the application the user does not have a
 
 ### Sprint 4
 
+- Upload Documents View: The "Upload Documents" view employs a robust connectivity strategy to ensure seamless document handling, even when users experience intermittent or no internet connectivity. When a user attempts to upload a document, the app first checks for an active internet connection. If no connection is available, the document is temporarily saved in the device’s local storage using the path_provider and shared_preferences packages. This ensures that the user's upload progress is not lost and can be resumed once connectivity is restored. The app uses the connectivity_plus package to continuously monitor the network status and automatically initiates the upload of any pending documents stored locally when the device regains internet access.
+
+- Profile Update: The profile update feature in our application ensures that user changes are reliably handled, even in the event of intermittent or no internet connectivity. When a user updates their profile information, such as email, GPA, or English certificate, these changes are immediately saved in the local cache using shared_preferences. This ensures that the updated information is quickly accessible and provides a seamless user experience, regardless of the current network status.
+
+The app continuously monitors the network connection using the connectivity_plus package. When connectivity is restored, any changes made to the user's profile while offline are automatically synchronized with Firebase. This synchronization process occurs in the background, ensuring that the main UI thread remains responsive and the user experience is not disrupted. By caching profile updates locally and syncing with Firebase when the internet is available, the app ensures data consistency and reliability, providing a smooth and uninterrupted user experience.
+
+- Residence View: The residence view feature in our application ensures that residence information is reliably accessible, even in the event of intermittent or no internet connectivity. When a user views the details of a residence, this information is immediately saved in cache. This ensures that the residence details are quickly accessible and provides a seamless user experience, regardless of the current network status.
+
 # 6. Local Storage
 ### Kotlin
 ### Sprint 3
@@ -760,7 +768,7 @@ Similarly, the upload process to Firebase is handled asynchronously in a backgro
 - Upload Document: Asynchronous features are utilized to ensure that the main thread remains unblocked during document uploads, providing a smooth and responsive user experience. When a user uploads a document, the file handling and upload processes are managed asynchronously using Dart's Future and async/await patterns. This allows the app to perform potentially time-consuming operations, such as file reading and network requests, in the background without freezing the user interface.
 Moreover, the implementation of a progress bar further enhances the user experience by providing real-time feedback on the upload status. As the document upload progresses, the progress bar dynamically updates to reflect the percentage of completion. This visual indicator helps users understand that their upload is in progress and reassures them that the app is functioning correctly. The combination of asynchronous processing and a progress bar ensures that the document upload process is both efficient and user-friendly, maintaining a responsive interface and providing clear feedback on the upload status.
 
--Residence View: Multithreading is implemented through Futures and async functions to avoid blocking the main thread while loading residence images and information. This approach ensures that data fetching and processing occur in the background, allowing the user interface to remain responsive. By using asynchronous programming, the residence view efficiently handles large amounts of data and images, providing a smooth and seamless browsing experience for users even when navigating through multiple residence options.
+- Residence View: Multithreading is implemented through Futures and async functions to avoid blocking the main thread while loading residence images and information. This approach ensures that data fetching and processing occur in the background, allowing the user interface to remain responsive. By using asynchronous programming, the residence view efficiently handles large amounts of data and images, providing a smooth and seamless browsing experience for users even when navigating through multiple residence options.
 
 
 # 8. Caching Strategies
