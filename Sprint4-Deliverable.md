@@ -6,6 +6,14 @@
 
 # 1. Value Proposition
 
+The current internationalization university platform faces significant challenges in providing a seamless user experience and sufficient information for students seeking exchange opportunities. Navigating through numerous tabs and extensive fact sheets is time-consuming and overwhelming, while the interactive map is laggy and not user-friendly. Moreover, the platform lacks cultural insights and real-life experiences from past exchange students, making it difficult for students to make well-informed decisions. Addressing these issues is crucial to enhancing the overall effectiveness and user satisfaction of the internationalization platform.
+
+The application that we developed known as Move On offers a comprehensive solution by integrating several key features designed to streamline and enrich the user experience. User-friendly search tools facilitate a customized search experience, empowering students to tailor their preferences and find the best-fit universities efficiently. The experience forum provides invaluable insights through guides, videos, audio notes, and comments from past exchange students, offering cultural insights and real-life experiences. A robust feedback system encourages a collaborative environment, benefiting both students and universities by fostering continuous improvement.
+
+In addition to these features, the application introduces a seamless document upload function, enabling students to upload essential documents directly through the app with progress tracking and secure storage. This feature supports offline document handling, ensuring that students can continue their application process without interruption. The app also includes a GPT-powered chatbot, providing quick answers to frequently asked questions and personalized recommendations, enhancing user engagement and satisfaction. Voice search capabilities further improve accessibility, allowing students to perform searches using speech-to-text functionality.
+
+Advanced caching strategies ensure offline access to user profiles, university information, and favorite universities, reducing data usage and improving load times. Document caching temporarily stores PDF documents and syncs them to the cloud when connectivity is restored. Multithreading ensures a smooth and responsive user interface by managing data requests and document handling in the background, keeping the main UI thread free from performance bottlenecks. These enhancements collectively transform the platform into a more efficient, informative, and user-friendly tool, making the search for exchange opportunities more efficient, informed, and enjoyable for students.
+
 
 # 2. Micro-optimization 
 
