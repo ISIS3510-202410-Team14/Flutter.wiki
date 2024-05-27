@@ -42,7 +42,24 @@ To maintain uniformity and consistency in our tests both before and after implem
 - Processor: Dual-core 1.0 GHz
 - OS: Android 9.0
 
+### Flutter
+
+#### Test Routine
+1. Open the application
+2. Register with a new account
+4. Scroll the universites in the home menu
+5. Go to the details for one university and display the information of each section
+6. Access to the chatbot and send a message
+7. Go to the voice search and search for one university
+8. Go to the residence view and scroll
+9. Enter to residence details
+10. Go to document view and upload a doc
+11. Remove a document
+12. Go to the Map View and go to the live location 
+13. Go to the profile view, edit the user information and save it
+14. log off
 #### Android Device for Flutter
+
 
 ## Kotlin
 ### Initial Performance Evaluation
